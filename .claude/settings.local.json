@@ -57,7 +57,12 @@
       "Read(/var/folders/8r/4zmsffwx49l44yh313c08pwm0000gn/T/TemporaryItems/NSIRD_screencaptureui_qk3kOT/**)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(gh repo create:*)",
+      "Bash(gh auth login:*)",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []

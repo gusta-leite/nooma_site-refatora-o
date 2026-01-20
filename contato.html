@@ -83,7 +83,13 @@
                         <p>Compartilhe seu contexto conosco para entendermos como podemos ajudar a construir a solução mais adequada.</p>
                     </div>
                     
-                    <form class="modern-form" onsubmit="handleFormSubmit(event)">
+                    <form class="modern-form" name="contato" method="POST" action="/sucesso.html" data-netlify="true" data-netlify-honeypot="bot-field">
+                        <!-- Anti-spam honeypot -->
+                        <input type="hidden" name="form-name" value="contato">
+                        <p style="display:none;">
+                            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                        </p>
+
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="name">Nome completo *</label>

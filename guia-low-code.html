@@ -274,7 +274,13 @@
                 <h2>Baixe Agora Gratuitamente</h2>
                 <p>Preencha o formulário e receba em seu e-mail</p>
                 
-                <form id="lead-form" onsubmit="handleLeadForm(event)">
+                <form id="lead-form" name="guia-lowcode" method="POST" action="/sucesso.html" data-netlify="true" data-netlify-honeypot="bot-field">
+                    <!-- Anti-spam honeypot -->
+                    <input type="hidden" name="form-name" value="guia-lowcode">
+                    <p style="display:none;">
+                        <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                    </p>
+
                     <div class="form-group">
                         <label for="name">Nome completo *</label>
                         <input type="text" id="name" name="name" required>
