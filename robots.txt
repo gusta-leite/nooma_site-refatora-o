@@ -1,0 +1,25 @@
+# Robots.txt for Nooma Digital
+# https://nooma.digital
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Crawl-delay for bots
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://nooma.digital/sitemap.xml
+
+# Google Bot specific
+User-agent: Googlebot
+Allow: /
+Allow: /*.js
+Allow: /*.css
+Crawl-delay: 0
+
+# Bing Bot specific  
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://nooma.digital/</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://nooma.digital/img/01 Logo Nooma Rosa.png</image:loc>
+      <image:title>Nooma Digital Logo</image:title>
+    </image:image>
+  </url>
+  
+  <!-- Soluções -->
+  <url>
+    <loc>https://nooma.digital/solucoes.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://nooma.digital/img/lanc_rapido.png</image:loc>
+      <image:title>Lançamento Rápido MVP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nooma.digital/img/emp_soluc.png</image:loc>
+      <image:title>Solução Empresarial</image:title>
+    </image:image>
+  </url>
+  
+  <!-- Carreiras -->
+  <url>
+    <loc>https://nooma.digital/carreiras.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Contato -->
+  <url>
+    <loc>https://nooma.digital/contato.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Pricing -->
+  <url>
+    <loc>https://nooma.digital/pricing.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Case 6 Semanas -->
+  <url>
+    <loc>https://nooma.digital/case-6-semanas.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Guia Low Code -->
+  <url>
+    <loc>https://nooma.digital/guia-low-code.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Migração Low Code -->
+  <url>
+    <loc>https://nooma.digital/migracao-low-code.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Navegação Moderna -->
+  <url>
+    <loc>https://nooma.digital/navegacao-moderna.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+</urlset>

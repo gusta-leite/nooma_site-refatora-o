@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navegação Moderna - Conceitos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+            background: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* ============================================
+           CONCEITO 1: NAVEGAÇÃO LATERAL MINIMALISTA
+           ============================================ */
+        .concept-1 {
+            min-height: 100vh;
+            display: flex;
+        }
+
+        .side-nav {
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 80px;
+            background: rgba(28, 28, 30, 0.8);
+            backdrop-filter: blur(20px);
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 0;
+            z-index: 1000;
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .side-nav:hover {
+            width: 260px;
+        }
+
+        .side-nav .logo {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 3rem;
+        }
+
+        .side-nav .nav-item {
+            width: 100%;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .side-nav .nav-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 3px;
+            background: linear-gradient(180deg, #007AFF, #00D084);
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+        }
+
+        .side-nav .nav-item:hover::before,
+        .side-nav .nav-item.active::before {
+            transform: translateX(0);
+        }
+
+        .side-nav .nav-icon {
+            min-width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+        }
+
+        .side-nav .nav-label {
+            opacity: 0;
+            transform: translateX(-10px);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .side-nav:hover .nav-label {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .main-content-1 {
+            margin-left: 80px;
+            padding: 2rem;
+            width: calc(100% - 80px);
+        }
+
+        /* ============================================
+           CONCEITO 2: NAVEGAÇÃO FLUTUANTE MAGNÉTICA
+           ============================================ */
+        .concept-2 {
+            min-height: 100vh;
+            position: relative;
+        }
+
+        .floating-nav {
+            position: fixed;
+            top: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(28, 28, 30, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 0.5rem;
+            display: flex;
+            gap: 0.25rem;
+            z-index: 1000;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .floating-nav .nav-pill {
+            padding: 0.75rem 1.5rem;
+            border-radius: 18px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .floating-nav .nav-pill::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, #007AFF, #00D084);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            border-radius: 18px;
+        }
+
+        .floating-nav .nav-pill:hover {
+            transform: scale(1.05);
+        }
+
+        .floating-nav .nav-pill:hover::before,
+        .floating-nav .nav-pill.active::before {
+            opacity: 0.2;
+        }
+
+        .floating-nav .nav-pill span {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ============================================
+           CONCEITO 3: COMANDO PALETTE (CMD+K)
+           ============================================ */
+        .cmd-trigger {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            background: rgba(28, 28, 30, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.75rem 1.5rem;
+            border-radius: 12px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+
+        .cmd-trigger:hover {
+            background: rgba(40, 40, 42, 0.9);
+            transform: scale(1.02);
+        }
+
+        .cmd-palette {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.95);
+            width: 90%;
+            max-width: 600px;
+            background: rgba(28, 28, 30, 0.98);
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 0;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 2000;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .cmd-palette.active {
+            opacity: 1;
+            pointer-events: all;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .cmd-search {
+            padding: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .cmd-search input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 1.125rem;
+            outline: none;
+        }
+
+        .cmd-results {
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 0.5rem;
+        }
+
+        .cmd-item {
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.2s ease;
+        }
+
+        .cmd-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* ============================================
+           CONCEITO 4: ORBITAL NAVIGATION
+           ============================================ */
+        .orbital-nav {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1000;
+        }
+
+        .orbital-center {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #007AFF, #00D084);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0, 122, 255, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .orbital-center:hover {
+            transform: scale(1.1);
+        }
+
+        .orbital-items {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .orbital-items.active {
+            pointer-events: all;
+        }
+
+        .orbital-item {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background: rgba(28, 28, 30, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .orbital-items.active .orbital-item {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .orbital-item:nth-child(1) { top: -100px; left: 50%; transition-delay: 0.05s; }
+        .orbital-item:nth-child(2) { top: -70px; left: 120px; transition-delay: 0.1s; }
+        .orbital-item:nth-child(3) { top: 0; left: 150px; transition-delay: 0.15s; }
+        .orbital-item:nth-child(4) { top: 70px; left: 120px; transition-delay: 0.2s; }
+        .orbital-item:nth-child(5) { top: 100px; left: 50%; transition-delay: 0.25s; }
+
+        /* ============================================
+           CONCEITO 5: BOTTOM BAR DINÂMICO
+           ============================================ */
+        .bottom-bar {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(28, 28, 30, 0.95);
+            backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            z-index: 1000;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .bottom-bar .bar-item {
+            width: 50px;
+            height: 50px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+
+        .bottom-bar .bar-item::after {
+            content: attr(data-label);
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(28, 28, 30, 0.95);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+            font-size: 0.875rem;
+        }
+
+        .bottom-bar .bar-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateY(-5px);
+        }
+
+        .bottom-bar .bar-item:hover::after {
+            opacity: 1;
+            bottom: calc(100% + 10px);
+        }
+
+        .bottom-bar .bar-separator {
+            width: 1px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            margin: 0 0.5rem;
+        }
+
+        /* Indicador de seção atual */
+        .section-indicator {
+            position: fixed;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 999;
+        }
+
+        .indicator-dot {
+            width: 8px;
+            height: 8px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            margin: 1rem 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .indicator-dot.active {
+            width: 40px;
+            background: linear-gradient(90deg, #007AFF, #00D084);
+            border-radius: 4px;
+        }
+
+        /* Demo content */
+        .demo-section {
+            min-height: 100vh;
+            padding: 4rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .demo-title {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(135deg, #007AFF, #00D084);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 4rem auto;
+        }
+
+        .demo-card {
+            background: rgba(28, 28, 30, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .demo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 122, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="modern-nav">
+
+    <!-- CONCEITO 1: Navegação Lateral -->
+    <div class="concept-1" style="display: none;">
+        <nav class="side-nav">
+            <div class="logo">
+                <img src="img/03 Logo Nooma Branco.png" alt="N" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <div class="nav-item active">
+                <div class="nav-icon">🏠</div>
+                <span class="nav-label">Home</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">💼</div>
+                <span class="nav-label">Soluções</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">📊</div>
+                <span class="nav-label">Casos</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">👥</div>
+                <span class="nav-label">Carreiras</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">📧</div>
+                <span class="nav-label">Contato</span>
+            </div>
+        </nav>
+        <div class="main-content-1">
+            <h1>Navegação Lateral Minimalista</h1>
+            <p>Expande ao passar o mouse, sempre visível</p>
+        </div>
+    </div>
+
+    <!-- CONCEITO 2: Navegação Flutuante -->
+    <div class="concept-2" style="display: none;">
+        <nav class="floating-nav">
+            <div class="nav-pill active"><span>Home</span></div>
+            <div class="nav-pill"><span>Soluções</span></div>
+            <div class="nav-pill"><span>Casos</span></div>
+            <div class="nav-pill"><span>Sobre</span></div>
+            <div class="nav-pill"><span>Contato</span></div>
+        </nav>
+        <div style="padding: 8rem 2rem;">
+            <h1>Navegação Flutuante Magnética</h1>
+            <p>Fixa no topo, efeitos magnéticos ao hover</p>
+        </div>
+    </div>
+
+    <!-- CONCEITO 3: Command Palette -->
+    <div class="concept-3" style="display: none;">
+        <div class="cmd-trigger">
+            <span>Menu</span>
+            <kbd style="background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px;">⌘K</kbd>
+        </div>
+        
+        <div class="cmd-palette" id="cmdPalette">
+            <div class="cmd-search">
+                <input type="text" placeholder="Digite para navegar..." />
+            </div>
+            <div class="cmd-results">
+                <div class="cmd-item">
+                    <span>🏠</span>
+                    <span>Ir para Home</span>
+                </div>
+                <div class="cmd-item">
+                    <span>💼</span>
+                    <span>Ver Soluções</span>
+                </div>
+                <div class="cmd-item">
+                    <span>📊</span>
+                    <span>Casos de Sucesso</span>
+                </div>
+                <div class="cmd-item">
+                    <span>📧</span>
+                    <span>Entrar em Contato</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONCEITO 4: Orbital Navigation -->
+    <div class="concept-4" style="display: none;">
+        <div class="orbital-nav">
+            <div class="orbital-center" onclick="toggleOrbital()">
+                <span style="font-size: 24px;">☰</span>
+            </div>
+            <div class="orbital-items" id="orbitalItems">
+                <div class="orbital-item">🏠</div>
+                <div class="orbital-item">💼</div>
+                <div class="orbital-item">📊</div>
+                <div class="orbital-item">👥</div>
+                <div class="orbital-item">📧</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONCEITO 5: Bottom Bar + Indicadores -->
+    <div class="concept-5">
+        <nav class="bottom-bar">
+            <div class="bar-item" data-label="Home">
+                <span>🏠</span>
+            </div>
+            <div class="bar-item" data-label="Soluções">
+                <span>💼</span>
+            </div>
+            <div class="bar-item" data-label="Casos">
+                <span>📊</span>
+            </div>
+            <div class="bar-separator"></div>
+            <div class="bar-item" data-label="Sobre">
+                <span>ℹ️</span>
+            </div>
+            <div class="bar-item" data-label="Carreiras">
+                <span>👥</span>
+            </div>
+            <div class="bar-separator"></div>
+            <div class="bar-item" data-label="Contato">
+                <span>📧</span>
+            </div>
+        </nav>
+
+        <div class="section-indicator">
+            <div class="indicator-dot active"></div>
+            <div class="indicator-dot"></div>
+            <div class="indicator-dot"></div>
+            <div class="indicator-dot"></div>
+            <div class="indicator-dot"></div>
+        </div>
+
+        <!-- Demo Content -->
+        <div class="demo-section">
+            <div>
+                <h1 class="demo-title">Navegação Moderna</h1>
+                <p style="font-size: 1.5rem; opacity: 0.8; margin-bottom: 3rem;">
+                    5 Conceitos Diferentes para Escolher
+                </p>
+                
+                <div class="demo-grid">
+                    <div class="demo-card">
+                        <h3 style="color: #007AFF; margin-bottom: 1rem;">1. Lateral Minimalista</h3>
+                        <p style="opacity: 0.7;">Sempre visível, expande ao hover. Ideal para aplicações complexas.</p>
+                    </div>
+                    
+                    <div class="demo-card">
+                        <h3 style="color: #00D084; margin-bottom: 1rem;">2. Flutuante Magnética</h3>
+                        <p style="opacity: 0.7;">Pills flutuantes no topo. Clean e moderna.</p>
+                    </div>
+                    
+                    <div class="demo-card">
+                        <h3 style="color: #5856d6; margin-bottom: 1rem;">3. Command Palette</h3>
+                        <p style="opacity: 0.7;">Estilo Notion/Linear. Atalho CMD+K para navegação rápida.</p>
+                    </div>
+                    
+                    <div class="demo-card">
+                        <h3 style="color: #ff9500; margin-bottom: 1rem;">4. Orbital Menu</h3>
+                        <p style="opacity: 0.7;">Menu circular expansível. Inovador e interativo.</p>
+                    </div>
+                    
+                    <div class="demo-card">
+                        <h3 style="color: #007AFF; margin-bottom: 1rem;">5. Bottom Bar</h3>
+                        <p style="opacity: 0.7;">Estilo dock do macOS. Com indicadores de seção.</p>
+                    </div>
+                    
+                    <div class="demo-card">
+                        <h3 style="color: #00D084; margin-bottom: 1rem;">Híbrido</h3>
+                        <p style="opacity: 0.7;">Combinar 2 ou mais conceitos para experiência única.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Toggle Command Palette
+        document.addEventListener('keydown', (e) => {
+            if (e.metaKey && e.key === 'k') {
+                e.preventDefault();
+                document.getElementById('cmdPalette')?.classList.toggle('active');
+            }
+        });
+
+        // Toggle Orbital Menu
+        function toggleOrbital() {
+            document.getElementById('orbitalItems')?.classList.toggle('active');
+        }
+
+        // Smooth scroll indicator
+        window.addEventListener('scroll', () => {
+            const scrollPercentage = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
+            const dots = document.querySelectorAll('.indicator-dot');
+            const activeIndex = Math.floor(scrollPercentage * dots.length);
+            
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === activeIndex);
+            });
+        });
+
+        // Demo: Switch between concepts
+        const concepts = ['.concept-1', '.concept-2', '.concept-3', '.concept-4', '.concept-5'];
+        let currentConcept = 4; // Start with concept 5 (bottom bar)
+
+        // Show initial concept
+        document.querySelector(concepts[currentConcept]).style.display = 'block';
+    </script>
+
+</body>
+</html>

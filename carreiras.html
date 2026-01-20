@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreiras | Desenvolvimento de Sistemas - Nooma Digital</title>
+    <meta name="description" content="Faça parte de uma equipe que constrói sistemas digitais confiáveis para empresas. Trabalhe em projetos desafiadores com impacto real.">
+    <link rel="canonical" href="https://nooma.digital/carreiras.html">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nooma.digital/carreiras.html">
+    <meta property="og:title" content="Carreiras | Construa Sistemas Robustos - Nooma Digital">
+    <meta property="og:description" content="Faça parte de uma equipe que constrói sistemas digitais confiáveis para empresas. Trabalhe em projetos desafiadores com impacto real.">
+    <meta property="og:image" content="https://nooma.digital/img/03 Logo Nooma Branco.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nooma.digital/carreiras.html">
+    <meta property="twitter:title" content="Carreiras | Construa Sistemas Robustos - Nooma Digital">
+    <meta property="twitter:description" content="Faça parte de uma equipe que constrói sistemas digitais confiáveis para empresas. Trabalhe em projetos desafiadores com impacto real.">
+    <meta property="twitter:image" content="https://nooma.digital/img/03 Logo Nooma Branco.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/03 Logo Nooma Branco.png">
+    <link rel="apple-touch-icon" href="img/03 Logo Nooma Branco.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="theme-color" content="#5856D6">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modern-navigation.css">
+    <link rel="stylesheet" href="styles-extra.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="form-handler.js"></script>
+    <style>
+        .careers-hero {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+        }
+        
+        .values-section {
+            padding: 4rem 0;
+            background: var(--light-color);
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .value-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid var(--border-color);
+            color: var(--text-light);
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary-color);
+        }
+        
+        .value-card h3 {
+            color: var(--text-light);
+        }
+        
+        .value-card p {
+            color: var(--text-muted);
+        }
+        
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .benefits-section {
+            padding: 4rem 0;
+        }
+        
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .benefit-icon {
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+        }
+        
+        .positions-section {
+            padding: 4rem 0;
+            background: var(--light-color);
+        }
+        
+        .position-card {
+            background: var(--card-bg);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s;
+            cursor: pointer;
+            border: 1px solid var(--border-color);
+            color: var(--text-light);
+        }
+        
+        .position-card:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            transform: translateX(5px);
+            border-color: var(--primary-color);
+        }
+        
+        .position-card h3 {
+            color: var(--text-light);
+        }
+        
+        .position-card p {
+            color: var(--text-muted);
+        }
+        
+        .position-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+        }
+        
+        .position-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .position-tag {
+            background: var(--light-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 2rem;
+            font-size: 0.875rem;
+        }
+        
+        .culture-section {
+            padding: 4rem 0;
+        }
+        
+        .culture-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .culture-visual {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 1rem;
+            padding: 3rem;
+            color: white;
+            text-align: center;
+        }
+        
+        .apply-section {
+            padding: 4rem 0;
+            background: var(--light-color);
+        }
+        
+        .apply-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border-color);
+        }
+        
+        .apply-form label {
+            color: var(--text-light);
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .apply-form input,
+        .apply-form select,
+        .apply-form textarea {
+            width: 100%;
+            padding: 0.75rem;
+            background: var(--dark-bg);
+            color: var(--text-light);
+            border: 1px solid var(--border-color);
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .apply-form input:focus,
+        .apply-form select:focus,
+        .apply-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+        }
+        
+        .apply-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .apply-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .apply-form select option {
+            background: var(--dark-bg);
+            color: var(--text-light);
+        }
+        
+        @media (max-width: 768px) {
+            .benefits-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .culture-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .position-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body class="modern-nav">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <img src="img/03 Logo Nooma Branco.png" alt="Nooma Digital">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="solucoes.html">Soluções</a></li>
+                <li><a href="index.html#casos">Casos de Sucesso</a></li>
+                <li><a href="carreiras.html">Carreiras</a></li>
+                <li><a href="contato.html" class="btn-contact">Fale Conosco</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Careers Hero -->
+    <section class="careers-hero">
+        <div class="container">
+            <div class="section-header">
+                <h1>Construa Sistemas que Importam</h1>
+                <p>Junte-se a especialistas que desenvolvem soluções digitais robustas para empresas exigentes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Como Trabalhamos</h2>
+                <p>Princípios que guiam nossa abordagem técnica e humana</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M26 8L6 8C4.89543 8 4 8.89543 4 10L4 22C4 23.1046 4.89543 24 6 24L26 24C27.1046 24 28 23.1046 28 22L28 10C28 8.89543 27.1046 8 26 8Z" fill="url(#gradient1)" opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 14L14 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M8 18L20 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="22" cy="16" r="2" fill="url(#gradient1)"/>
+                            <defs>
+                                <linearGradient id="gradient1" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                                    <stop stop-color="#007AFF"/>
+                                    <stop offset="1" stop-color="#00D084"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Excelência Técnica</h3>
+                    <p>Construímos sistemas com arquitetura sólida e código bem estruturado</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="10" cy="10" r="6" fill="url(#gradient2)" opacity="0.3" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="22" cy="10" r="6" fill="url(#gradient2)" opacity="0.3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M10 20L22 20C24.2091 20 26 21.7909 26 24L26 26L6 26L6 24C6 21.7909 7.79086 20 10 20Z" fill="url(#gradient2)" opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M14 14L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M18 14L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient2" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                                    <stop stop-color="#5856d6"/>
+                                    <stop offset="1" stop-color="#007AFF"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Responsabilidade</h3>
+                    <p>Assumimos compromisso com a qualidade e a confiabilidade dos sistemas</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 28L8 4L16 10L24 4L28 28L16 22L4 28Z" fill="url(#gradient3)" opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 8L16 14L24 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="16" cy="16" r="3" fill="url(#gradient3)"/>
+                            <path d="M12 20L20 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient3" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                                    <stop stop-color="#00D084"/>
+                                    <stop offset="1" stop-color="#FF9500"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Aprendizado Contínuo</h3>
+                    <p>Evolução técnica constante para acompanhar as melhores práticas</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 4L20 12L28 12L22 18L24 26L16 22L8 26L10 18L4 12L12 12L16 4Z" fill="url(#gradient4)" opacity="0.2" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="16" cy="16" r="4" fill="url(#gradient4)"/>
+                            <path d="M16 8L16 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M16 20L16 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M24 16L20 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 16L8 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient4" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+                                    <stop stop-color="#FF9500"/>
+                                    <stop offset="1" stop-color="#007AFF"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Eficiência</h3>
+                    <p>Entregamos valor real sem comprometer estabilidade ou segurança</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section-modern">
+        <div class="container">
+            <div class="section-header-modern">
+                <div class="section-badge">
+                    <span>Benefícios</span>
+                </div>
+                <h2>Cuidamos do nosso time</h2>
+                <p class="section-subtitle">Oferecemos um ambiente de trabalho que valoriza crescimento, flexibilidade e inovação</p>
+            </div>
+            
+            <div class="benefits-grid-modern">
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 9V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v2"/>
+                            <rect x="2" y="9" width="20" height="8" rx="2"/>
+                            <line x1="12" y1="15" x2="12" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3>Trabalho 100% remoto</h3>
+                    <p>Liberdade total para trabalhar de onde você se sente mais produtivo</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                    </div>
+                    <h3>Horário flexível</h3>
+                    <p>Organize sua rotina de acordo com seu ritmo e necessidades pessoais</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3>Projetos desafiadores</h3>
+                    <p>Trabalhe em sistemas complexos que fazem diferença real no mercado</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    <h3>Tecnologias de ponta</h3>
+                    <p>Sempre trabalhando com as melhores ferramentas e frameworks atuais</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="2" x2="12" y2="22"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3>Crescimento acelerado</h3>
+                    <p>Oportunidades reais de evolução técnica e profissional</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Ambiente colaborativo</h3>
+                    <p>Time unido que compartilha conhecimento e se apoia mutuamente</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3>Treinamento contínuo</h3>
+                    <p>Investimento constante em cursos, certificações e desenvolvimento</p>
+                </div>
+                
+                <div class="benefit-card-modern">
+                    <div class="benefit-icon-modern">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+                        </svg>
+                    </div>
+                    <h3>Participação nos resultados</h3>
+                    <p>Compartilhamos o sucesso dos projetos com toda a equipe</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Positions -->
+    <section class="positions-section-modern">
+        <div class="container">
+            <div class="section-header-modern">
+                <div class="section-badge">
+                    <span>Vagas</span>
+                </div>
+                <h2>Oportunidades abertas</h2>
+                <p class="section-subtitle">Encontre a vaga perfeita para impulsionar sua carreira</p>
+            </div>
+            
+            <!-- Position Filters -->
+            <div class="position-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="arquitetura">Arquitetura</button>
+            </div>
+            
+            <!-- Positions Grid -->
+            <div class="positions-grid">
+                <div class="position-card-modern" data-category="dev">
+                    <div class="position-header-modern">
+                        <div class="position-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16,18 22,12 16,6"/>
+                                <polyline points="8,6 2,12 8,18"/>
+                            </svg>
+                        </div>
+                        <div class="position-level">Pleno/Sênior</div>
+                    </div>
+                    <h3>Engenheiro de Software</h3>
+                    <p>Desenvolvimento de sistemas robustos com arquitetura sólida e tecnologias modernas. Foco em qualidade, escalabilidade e manutenibilidade.</p>
+                    <div class="position-skills">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                    <div class="position-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Local:</span>
+                            <span>100% Remoto</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Regime:</span>
+                            <span>CLT/PJ</span>
+                        </div>
+                    </div>
+                    <button class="btn-apply-modern">
+                        <span>Aplicar agora</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7,7 17,7 17,17"></polyline>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="position-card-modern" data-category="design">
+                    <div class="position-header-modern">
+                        <div class="position-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                <path d="M2 2l7.586 7.586"/>
+                                <circle cx="11" cy="11" r="2"/>
+                            </svg>
+                        </div>
+                        <div class="position-level">Pleno</div>
+                    </div>
+                    <h3>UX/UI Designer</h3>
+                    <p>Criação de interfaces e experiências incríveis para nossos clientes. Design centrado no usuário com foco em usabilidade e conversão.</p>
+                    <div class="position-skills">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Design Systems</span>
+                        <span class="skill-tag">Prototipagem</span>
+                        <span class="skill-tag">UX Research</span>
+                    </div>
+                    <div class="position-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Local:</span>
+                            <span>100% Remoto</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Regime:</span>
+                            <span>CLT</span>
+                        </div>
+                    </div>
+                    <button class="btn-apply-modern">
+                        <span>Aplicar agora</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7,7 17,7 17,17"></polyline>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="position-card-modern" data-category="arquitetura">
+                    <div class="position-header-modern">
+                        <div class="position-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12,2 2,7 12,12 22,7 12,2"/>
+                                <polyline points="2,17 12,22 22,17"/>
+                                <polyline points="2,12 12,17 22,12"/>
+                            </svg>
+                        </div>
+                        <div class="position-level">Júnior/Pleno</div>
+                    </div>
+                    <h3>Arquiteto de Soluções</h3>
+                    <p>Diagnóstico de necessidades e desenho de arquiteturas para sistemas empresariais. Trabalhe com tecnologias de ponta e IA.</p>
+                    <div class="position-skills">
+                        <span class="skill-tag">Cloud AWS</span>
+                        <span class="skill-tag">Microserviços</span>
+                        <span class="skill-tag">DevOps</span>
+                        <span class="skill-tag">IA/ML</span>
+                    </div>
+                    <div class="position-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Local:</span>
+                            <span>100% Remoto</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Regime:</span>
+                            <span>CLT</span>
+                        </div>
+                    </div>
+                    <button class="btn-apply-modern">
+                        <span>Aplicar agora</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7,7 17,7 17,17"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section class="culture-section-modern section-brand-accent">
+        <div class="container">
+            <div class="section-header-modern">
+                <div class="section-badge">
+                    <span>Cultura</span>
+                </div>
+                <h2>Ambiente de trabalho</h2>
+                <p class="section-subtitle">Um espaço virtual colaborativo onde criamos soluções que transformam negócios</p>
+            </div>
+            
+            <div class="culture-content-modern">
+                <div class="culture-info">
+                    <div class="culture-highlight">
+                        <h3>Projetos com propósito</h3>
+                        <p>Trabalhamos em sistemas que resolvem desafios reais de negócio. Nossa equipe valoriza a qualidade técnica, a responsabilidade e o impacto positivo das soluções que desenvolvemos.</p>
+                    </div>
+                    
+                    <div class="culture-highlight">
+                        <h3>Autonomia técnica</h3>
+                        <p>Oferecemos liberdade para tomar decisões técnicas e incentivamos o aprofundamento em arquitetura, boas práticas e tecnologias que realmente agregam valor.</p>
+                    </div>
+                    
+                    <div class="culture-highlight">
+                        <h3>Sistemas de produção</h3>
+                        <p>Aqui você trabalhará em sistemas que precisam funcionar bem em produção, com empresas que dependem da confiabilidade dessas soluções.</p>
+                    </div>
+                </div>
+                
+                <div class="culture-visual-modern">
+                    <div class="gather-workspace">
+                        <img src="img/gather_office.png" alt="Nosso escritório virtual no Gather" class="gather-image">
+                        <div class="workspace-overlay">
+                            <div class="workspace-info">
+                                <h4>Escritório virtual no Gather</h4>
+                                <p>Colaboração em tempo real em um ambiente imersivo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Section -->
+    <section class="apply-section-modern">
+        <div class="container">
+            <div class="section-header-modern">
+                <div class="section-badge">
+                    <span>Carreira</span>
+                </div>
+                <h2>Junte-se ao nosso time</h2>
+                <p class="section-subtitle">Compartilhe seu perfil e venha construir sistemas que transformam negócios</p>
+            </div>
+            
+            <div class="apply-grid-modern">
+                <!-- Apply Form -->
+                <div class="apply-form-modern">
+                    <div class="form-header">
+                        <h3>Envie sua candidatura</h3>
+                        <p>Preencha os dados abaixo e conte-nos sobre sua experiência</p>
+                    </div>
+                    
+                    <form class="modern-form" onsubmit="handleCareerForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="career-name">Nome completo *</label>
+                                <input type="text" id="career-name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="career-email">E-mail *</label>
+                                <input type="email" id="career-email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="career-phone">Telefone</label>
+                                <input type="tel" id="career-phone" name="phone" placeholder="(11) 99999-9999">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="career-linkedin">LinkedIn</label>
+                                <input type="url" id="career-linkedin" name="linkedin" placeholder="linkedin.com/in/seu-perfil">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="career-area">Área de interesse *</label>
+                                <select id="career-area" name="area" required>
+                                    <option value="">Selecione uma área</option>
+                                    <option value="development">Desenvolvimento</option>
+                                    <option value="design">UX/UI Design</option>
+                                    <option value="arquitetura">Arquitetura de Soluções</option>
+                                    <option value="devops">DevOps</option>
+                                    <option value="product">Produto</option>
+                                    <option value="other">Outra</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="career-level">Nível de experiência</label>
+                                <select id="career-level" name="level">
+                                    <option value="">Selecione o nível</option>
+                                    <option value="junior">Júnior (0-2 anos)</option>
+                                    <option value="pleno">Pleno (2-5 anos)</option>
+                                    <option value="senior">Sênior (5+ anos)</option>
+                                    <option value="lead">Lead/Arquiteto</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="career-message">Conte-nos sobre você</label>
+                            <textarea id="career-message" name="message" placeholder="Experiência, projetos relevantes, tecnologias que domina..."></textarea>
+                        </div>
+                        
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="career-consent" name="consent" required>
+                            <label for="career-consent">
+                                Autorizo o contato da NOOMA para fins de processo seletivo.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit-modern">
+                            <span>Enviar candidatura</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7,7 17,7 17,17"></polyline>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Apply Info -->
+                <div class="apply-info-modern">
+                    <div class="info-header">
+                        <h3>Por que trabalhar conosco?</h3>
+                        <p>Junte-se a especialistas que valorizam qualidade e impacto</p>
+                    </div>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                    <path d="M2 2l7.586 7.586"/>
+                                    <circle cx="11" cy="11" r="2"/>
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <h4>Projetos Desafiadores</h4>
+                                <p>Trabalhe em sistemas complexos que fazem diferença real</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <h4>Time Colaborativo</h4>
+                                <p>Ambiente onde todos aprendem e crescem juntos</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                            </div>
+                            <div class="info-content">
+                                <h4>Tecnologias de Ponta</h4>
+                                <p>Ferramentas modernas e stack atualizada</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="apply-direct">
+                        <div class="direct-header">
+                            <h4>Envio direto</h4>
+                            <p>Prefere enviar seu currículo diretamente?</p>
+                        </div>
+                        <a href="mailto:pablo@nooma.digital?subject=Candidatura - Carreiras Nooma" class="email-link">
+                            <span>pablo@nooma.digital</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7,7 17,7 17,17"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="img/03 Logo Nooma Branco.png" alt="Nooma Digital" style="height: 40px; margin-bottom: 1rem;">
+                    <p>Referência em sistemas customizados com agilidade e segurança.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="solucoes.html">Soluções</a></li>
+                        <li><a href="carreiras.html">Carreiras</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Para oportunidades de carreira:</p>
+                    <p>pablo@nooma.digital</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nooma Digital. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-trigger" data-label="Buscar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.35-4.35"/>
+        </svg>
+        <span>Buscar</span>
+        <kbd>⌘K</kbd>
+    </div>
+
+    <div class="modern-bottom-bar">
+        <div class="bar-item" onclick="window.location.href='index.html'" data-label="Início">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9,22 9,12 15,12 15,22"/>
+            </svg>
+        </div>
+        
+        <div class="bar-item" onclick="window.location.href='solucoes.html'" data-label="Soluções">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+        </div>
+        
+        <div class="bar-separator"></div>
+        
+        <div class="bar-item active" data-label="Carreiras">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+        </div>
+        
+        <div class="bar-item" onclick="window.location.href='contato.html'" data-label="Contato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+            </svg>
+        </div>
+        
+        <div class="bar-separator"></div>
+        
+        <div class="bar-item special" onclick="window.location.href='pricing.html'" data-label="Orçamento">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="cmd-palette">
+        <div class="cmd-search">
+            <input type="text" placeholder="Buscar páginas, soluções..." />
+        </div>
+        <div class="cmd-results">
+            <div class="cmd-item" onclick="window.location.href='index.html'">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                </svg>
+                Página Inicial
+            </div>
+            <div class="cmd-item" onclick="window.location.href='solucoes.html'">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"/>
+                </svg>
+                Soluções
+            </div>
+            <div class="cmd-item" onclick="window.location.href='carreiras.html'">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                </svg>
+                Carreiras
+                <kbd>atual</kbd>
+            </div>
+            <div class="cmd-item" onclick="window.location.href='contato.html'">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                </svg>
+                Contato
+            </div>
+            <div class="cmd-item" onclick="window.location.href='pricing.html'">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="1" x2="12" y2="23"/>
+                </svg>
+                Orçamento
+            </div>
+        </div>
+    </div>
+
+    <script src="modern-navigation.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Position Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const positionCards = document.querySelectorAll('.position-card-modern');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    // Get filter value
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    // Filter position cards
+                    positionCards.forEach(card => {
+                        const cardCategory = card.getAttribute('data-category');
+                        
+                        if (filterValue === 'all' || cardCategory === filterValue) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeIn 0.5s ease-in-out';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+        
+        // Add fadeIn animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

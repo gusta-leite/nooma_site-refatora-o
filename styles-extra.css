@@ -1,0 +1,52 @@
+/* Additional styles for pricing and third card */
+.price-tag {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-light);
+    margin: 1.5rem 0 0.5rem;
+}
+
+.price-time {
+    font-size: 0.875rem;
+    color: var(--text-gray);
+    margin-bottom: 1.5rem;
+}
+
+.solutions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (max-width: 992px) {
+    .solutions-grid {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+}
+
+.solutions-grid .btn {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* Add third solution card styles */
+.solution-card.advanced {
+    background: var(--card-hover-bg);
+}
+
+.solution-card.advanced .solution-badge {
+    color: var(--text-light);
+    border-color: var(--text-muted);
+}
+
+/* Update navbar scroll behavior */
+.navbar.scrolled {
+    background: rgba(42, 42, 42, 0.98) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    position: fixed !important;
+    border-bottom: 1px solid var(--border-color);
+}
