@@ -583,22 +583,5 @@
 
     <script src="modern-navigation.js"></script>
     <script src="script.js"></script>
-    <script>
-        function handleLeadForm(event) {
-            event.preventDefault();
-            
-            const formData = new FormData(event.target);
-            const data = Object.fromEntries(formData);
-            
-            // Aqui você integraria com seu sistema de e-mail/CRM
-            console.log('Lead capturado:', data);
-            
-            // Simula envio do guia
-            alert('Obrigado! O guia foi enviado para ' + data.email + '. Verifique sua caixa de entrada.');
-            
-            // Redireciona para página de agradecimento (opcional)
-            // window.location.href = 'obrigado-download.html';
-        }
-    </script>
 </body>
 </html>
