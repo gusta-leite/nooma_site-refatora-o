@@ -8,7 +8,6 @@ class ModernNavigation {
         this.setupScrollIndicators();
         this.setupLazyLoading();
         this.setupParallax();
-        this.setupCommandPalette();
     }
 
     init() {
