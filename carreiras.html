@@ -960,8 +960,52 @@
                     });
                 });
             });
+
+            // Apply Now buttons functionality
+            const applyButtons = document.querySelectorAll('.btn-apply-modern');
+
+            applyButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const position = this.getAttribute('data-position');
+                    const positionName = this.getAttribute('data-position-name');
+
+                    // Find the form and scroll to it
+                    const formSection = document.querySelector('.apply-section-modern');
+
+                    if (formSection) {
+                        formSection.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+
+                        // Wait for scroll to finish before focusing
+                        setTimeout(() => {
+                            // Select the area in the dropdown
+                            const areaSelect = document.getElementById('career-area');
+                            if (areaSelect && position) {
+                                areaSelect.value = position;
+
+                                // Highlight the select briefly
+                                areaSelect.style.borderColor = 'var(--primary-color)';
+                                areaSelect.style.boxShadow = '0 0 0 3px rgba(233, 30, 99, 0.2)';
+
+                                setTimeout(() => {
+                                    areaSelect.style.borderColor = '';
+                                    areaSelect.style.boxShadow = '';
+                                }, 1500);
+                            }
+
+                            // Focus on the name field
+                            const nameInput = document.getElementById('career-name');
+                            if (nameInput) {
+                                nameInput.focus();
+                            }
+                        }, 800);
+                    }
+                });
+            });
         });
-        
+
         // Add fadeIn animation
         const style = document.createElement('style');
         style.textContent = `
@@ -971,50 +1015,6 @@
             }
         `;
         document.head.appendChild(style);
-
-        // Apply Now buttons functionality
-        const applyButtons = document.querySelectorAll('.btn-apply-modern');
-
-        applyButtons.forEach(button => {
-            button.addEventListener('click', function() {
-                const position = this.getAttribute('data-position');
-                const positionName = this.getAttribute('data-position-name');
-
-                // Find the form and scroll to it
-                const formSection = document.querySelector('.apply-section-modern');
-
-                if (formSection) {
-                    formSection.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-
-                    // Wait for scroll to finish before focusing
-                    setTimeout(() => {
-                        // Select the area in the dropdown
-                        const areaSelect = document.getElementById('career-area');
-                        if (areaSelect && position) {
-                            areaSelect.value = position;
-
-                            // Highlight the select briefly
-                            areaSelect.style.borderColor = 'var(--primary-color)';
-                            areaSelect.style.boxShadow = '0 0 0 3px rgba(233, 30, 99, 0.2)';
-
-                            setTimeout(() => {
-                                areaSelect.style.borderColor = '';
-                                areaSelect.style.boxShadow = '';
-                            }, 1500);
-                        }
-
-                        // Focus on the name field
-                        const nameInput = document.getElementById('career-name');
-                        if (nameInput) {
-                            nameInput.focus();
-                        }
-                    }, 800);
-                }
-            });
-        });
     </script>
 </body>
 </html>
