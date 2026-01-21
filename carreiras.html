@@ -229,6 +229,25 @@
             background: var(--dark-bg);
             color: var(--text-light);
         }
+
+        .apply-form input[type="file"] {
+            padding: 1rem;
+            cursor: pointer;
+            background: var(--dark-bg);
+            border: 2px dashed var(--border-color);
+            transition: all 0.3s;
+        }
+
+        .apply-form input[type="file"]:hover {
+            border-color: var(--primary-color);
+            background: rgba(233, 30, 99, 0.05);
+        }
+
+        .apply-form input[type="file"]:focus {
+            border-style: solid;
+            border-color: var(--primary-color);
+            background: rgba(233, 30, 99, 0.05);
+        }
         
         @media (max-width: 768px) {
             .benefits-list {
@@ -732,7 +751,15 @@
                             <label for="career-message">Conte-nos sobre você</label>
                             <textarea id="career-message" name="message" placeholder="Experiência, projetos relevantes, tecnologias que domina..."></textarea>
                         </div>
-                        
+
+                        <div class="form-group">
+                            <label for="career-resume">Currículo *</label>
+                            <input type="file" id="career-resume" name="resume" accept=".pdf,.doc,.docx" required>
+                            <small style="display: block; margin-top: 0.5rem; color: var(--text-muted); font-size: 0.875rem;">
+                                Formatos aceitos: PDF, DOC, DOCX (máx. 10MB)
+                            </small>
+                        </div>
+
                         <div class="form-checkbox">
                             <input type="checkbox" id="career-consent" name="consent" required>
                             <label for="career-consent">
