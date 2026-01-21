@@ -531,14 +531,14 @@
                     <div class="position-details">
                         <div class="detail-item">
                             <span class="detail-label">Local:</span>
-                            <span>100% Remoto</span>
+                            <span>Híbrido - Porto Alegre e regiões</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Regime:</span>
-                            <span>CLT/PJ</span>
+                            <span>A combinar</span>
                         </div>
                     </div>
-                    <button class="btn-apply-modern">
+                    <button class="btn-apply-modern" data-position="development" data-position-name="Engenheiro de Software">
                         <span>Aplicar agora</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -546,7 +546,7 @@
                         </svg>
                     </button>
                 </div>
-                
+
                 <div class="position-card-modern" data-category="design">
                     <div class="position-header-modern">
                         <div class="position-icon">
@@ -570,14 +570,14 @@
                     <div class="position-details">
                         <div class="detail-item">
                             <span class="detail-label">Local:</span>
-                            <span>100% Remoto</span>
+                            <span>Híbrido - Porto Alegre e regiões</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Regime:</span>
-                            <span>CLT</span>
+                            <span>A combinar</span>
                         </div>
                     </div>
-                    <button class="btn-apply-modern">
+                    <button class="btn-apply-modern" data-position="design" data-position-name="UX/UI Designer">
                         <span>Aplicar agora</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -585,7 +585,7 @@
                         </svg>
                     </button>
                 </div>
-                
+
                 <div class="position-card-modern" data-category="arquitetura">
                     <div class="position-header-modern">
                         <div class="position-icon">
@@ -608,14 +608,14 @@
                     <div class="position-details">
                         <div class="detail-item">
                             <span class="detail-label">Local:</span>
-                            <span>100% Remoto</span>
+                            <span>Híbrido - Porto Alegre e regiões</span>
                         </div>
                         <div class="detail-item">
                             <span class="detail-label">Regime:</span>
-                            <span>CLT</span>
+                            <span>A combinar</span>
                         </div>
                     </div>
-                    <button class="btn-apply-modern">
+                    <button class="btn-apply-modern" data-position="arquitetura" data-position-name="Arquiteto de Soluções">
                         <span>Aplicar agora</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -1010,6 +1010,50 @@
             }
         `;
         document.head.appendChild(style);
+
+        // Apply Now buttons functionality
+        const applyButtons = document.querySelectorAll('.btn-apply-modern');
+
+        applyButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const position = this.getAttribute('data-position');
+                const positionName = this.getAttribute('data-position-name');
+
+                // Find the form and scroll to it
+                const formSection = document.querySelector('.apply-section-modern');
+
+                if (formSection) {
+                    formSection.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+
+                    // Wait for scroll to finish before focusing
+                    setTimeout(() => {
+                        // Select the area in the dropdown
+                        const areaSelect = document.getElementById('career-area');
+                        if (areaSelect && position) {
+                            areaSelect.value = position;
+
+                            // Highlight the select briefly
+                            areaSelect.style.borderColor = 'var(--primary-color)';
+                            areaSelect.style.boxShadow = '0 0 0 3px rgba(233, 30, 99, 0.2)';
+
+                            setTimeout(() => {
+                                areaSelect.style.borderColor = '';
+                                areaSelect.style.boxShadow = '';
+                            }, 1500);
+                        }
+
+                        // Focus on the name field
+                        const nameInput = document.getElementById('career-name');
+                        if (nameInput) {
+                            nameInput.focus();
+                        }
+                    }, 800);
+                }
+            });
+        });
     </script>
 </body>
 </html>
