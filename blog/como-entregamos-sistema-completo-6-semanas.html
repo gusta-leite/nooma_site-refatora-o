@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como entregamos um sistema completo em 6 semanas | Blog Nooma Digital</title>
+    <meta name="description" content="Case real de como combinamos planejamento estratégico, IA e arquitetura sólida para entregar um sistema B2B funcional em tempo recorde - sem sacrificar qualidade.">
+    <meta name="keywords" content="case desenvolvimento software, sistema em 6 semanas, MVP rápido, desenvolvimento ágil, startup B2B, entrega rápida software">
+    <meta name="author" content="Nooma Digital">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nooma.digital/blog/como-entregamos-sistema-completo-6-semanas.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://nooma.digital/blog/como-entregamos-sistema-completo-6-semanas.html">
+    <meta property="og:title" content="Como entregamos um sistema completo em 6 semanas">
+    <meta property="og:description" content="Case real de como entregamos um sistema B2B funcional em tempo recorde.">
+    <meta property="og:image" content="https://nooma.digital/img/03 Logo Nooma Branco.png">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="article:author" content="Nooma Digital">
+    <meta property="article:published_time" content="2025-03-15">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Como entregamos um sistema completo em 6 semanas">
+    <meta property="twitter:description" content="Case real de como entregamos um sistema B2B funcional em tempo recorde.">
+    <meta property="twitter:image" content="https://nooma.digital/img/03 Logo Nooma Branco.png">
+
+    <!-- Schema.org Article -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Como entregamos um sistema completo em 6 semanas",
+        "description": "Case real de desenvolvimento de sistema B2B em tempo recorde",
+        "author": {
+            "@type": "Organization",
+            "name": "Nooma Digital"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Nooma Digital",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://nooma.digital/img/03 Logo Nooma Branco.png"
+            }
+        },
+        "datePublished": "2025-03-15",
+        "dateModified": "2025-03-15",
+        "mainEntityOfPage": "https://nooma.digital/blog/como-entregamos-sistema-completo-6-semanas.html"
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../img/03 Logo Nooma Branco.png">
+    <link rel="apple-touch-icon" href="../img/03 Logo Nooma Branco.png">
+    <meta name="theme-color" content="#5856D6">
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../modern-navigation.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        .post-hero { padding: var(--space-3xl) 0 var(--space-xl); text-align: center; }
+        .post-meta { display: flex; justify-content: center; align-items: center; gap: var(--space-md); margin-bottom: var(--space-lg); }
+        .post-category { background: rgba(255, 51, 102, 0.15); color: var(--accent-pink); padding: 0.25rem 0.75rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; }
+        .post-date { color: var(--text-secondary); font-size: 0.9rem; }
+        .post-title { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; line-height: 1.2; margin-bottom: var(--space-md); max-width: 900px; margin-left: auto; margin-right: auto; }
+        .post-excerpt { font-size: 1.25rem; color: var(--text-secondary); max-width: 700px; margin: 0 auto; line-height: 1.6; }
+        .post-content { max-width: 750px; margin: 0 auto; padding: var(--space-2xl) var(--space-lg); }
+        .post-content h2 { font-size: 1.75rem; font-weight: 700; margin: var(--space-2xl) 0 var(--space-md); color: var(--text-primary); }
+        .post-content h3 { font-size: 1.35rem; font-weight: 600; margin: var(--space-xl) 0 var(--space-sm); color: var(--text-primary); }
+        .post-content p { font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: var(--space-md); }
+        .post-content ul, .post-content ol { margin: var(--space-md) 0; padding-left: var(--space-lg); }
+        .post-content li { font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: var(--space-sm); }
+        .post-content strong { color: var(--text-primary); font-weight: 600; }
+        .post-content blockquote { border-left: 4px solid var(--primary-color); padding-left: var(--space-lg); margin: var(--space-xl) 0; font-style: italic; color: var(--text-secondary); font-size: 1.2rem; }
+        .highlight-box { background: rgba(0, 122, 255, 0.1); border: 1px solid rgba(0, 122, 255, 0.2); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-xl) 0; }
+        .highlight-box h4 { color: var(--primary-color); margin-bottom: var(--space-sm); font-size: 1.1rem; }
+        .highlight-box p { margin-bottom: 0; }
+        .results-box { background: rgba(0, 200, 83, 0.1); border: 1px solid rgba(0, 200, 83, 0.2); border-radius: var(--radius-md); padding: var(--space-lg); margin: var(--space-xl) 0; }
+        .results-box h4 { color: #00c853; margin-bottom: var(--space-sm); font-size: 1.1rem; }
+        .post-cta { background: linear-gradient(135deg, rgba(88, 86, 214, 0.15) 0%, rgba(0, 122, 255, 0.15) 100%); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-lg); padding: var(--space-xl); margin: var(--space-2xl) 0; text-align: center; }
+        .post-cta h3 { margin-top: 0; margin-bottom: var(--space-sm); }
+        .post-cta p { margin-bottom: var(--space-md); }
+        .author-box { display: flex; align-items: center; gap: var(--space-lg); padding: var(--space-xl); background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--radius-lg); margin-top: var(--space-2xl); }
+        .author-avatar { width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary-color), var(--accent-purple)); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .author-avatar img { width: 60px; height: auto; }
+        .author-info h4 { margin: 0 0 var(--space-xs); color: var(--text-primary); }
+        .author-info p { margin: 0; font-size: 0.95rem; }
+        .timeline { margin: var(--space-xl) 0; }
+        .timeline-item { display: flex; gap: var(--space-lg); margin-bottom: var(--space-lg); }
+        .timeline-week { background: var(--primary-color); color: white; padding: 0.5rem 1rem; border-radius: var(--radius-md); font-weight: 700; font-size: 0.9rem; white-space: nowrap; height: fit-content; }
+        .timeline-content h4 { margin: 0 0 var(--space-xs); color: var(--text-primary); }
+        .timeline-content p { margin: 0; font-size: 0.95rem; }
+        @media (max-width: 768px) { .author-box { flex-direction: column; text-align: center; } .timeline-item { flex-direction: column; gap: var(--space-sm); } }
+    </style>
+</head>
+<body class="modern-nav">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="../index.html">
+                    <img src="../img/03 Logo Nooma Branco.png" alt="Nooma Digital">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../solucoes.html">Soluções</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../carreiras.html">Carreiras</a></li>
+                <li><a href="../contato.html" class="btn-contact">Fale Conosco</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Post Hero -->
+    <section class="post-hero">
+        <div class="container">
+            <div class="post-meta">
+                <span class="post-category">Case</span>
+                <span class="post-date">15 Março 2025</span>
+            </div>
+            <h1 class="post-title">Como entregamos um sistema completo em 6 semanas (e conseguimos 300 clientes)</h1>
+            <p class="post-excerpt">
+                Um case real de como combinamos planejamento estratégico, IA como acelerador e arquitetura sólida para entregar um sistema B2B funcional em tempo recorde — sem sacrificar qualidade ou criar dívida técnica.
+            </p>
+        </div>
+    </section>
+
+    <!-- Post Content -->
+    <article class="post-content">
+        <p>
+            Quando uma startup B2B nos procurou com um prazo de 6 semanas para lançar, a primeira reação de muitos seria: "impossível sem cortar corners". Mas nós pensamos diferente.
+        </p>
+
+        <p>
+            Não acreditamos em "mover rápido e quebrar coisas". Acreditamos em <strong>mover rápido com inteligência</strong>. E esse case mostra exatamente como fizemos isso.
+        </p>
+
+        <h2>O desafio</h2>
+
+        <p>
+            O cliente tinha uma ideia validada: uma plataforma de gestão de fornecedores para o setor de construção civil. Já havia demanda — empresas esperando para testar o produto.
+        </p>
+
+        <p>
+            O problema? Prazo apertado, orçamento limitado e zero margem para erro. Se o sistema falhasse no lançamento, a credibilidade iria junto.
+        </p>
+
+        <div class="highlight-box">
+            <h4>Requisitos principais</h4>
+            <p>
+                Cadastro de fornecedores, sistema de avaliação, dashboard de métricas, notificações automáticas, integração com ERP existente do cliente, mobile-friendly.
+            </p>
+        </div>
+
+        <h2>Nossa abordagem</h2>
+
+        <h3>Semana 0: Imersão total</h3>
+        <p>
+            Antes de escrever uma linha de código, passamos dois dias inteiros com o cliente. Entendemos o negócio, mapeamos os fluxos críticos, identificamos o que era "must have" versus "nice to have".
+        </p>
+
+        <p>
+            Saímos com um documento de 3 páginas — não mais que isso. Objetivo claro, escopo fechado, critérios de sucesso definidos.
+        </p>
+
+        <h3>A timeline real</h3>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-week">Semana 1</span>
+                <div class="timeline-content">
+                    <h4>Arquitetura e fundação</h4>
+                    <p>Definição da stack, setup de infraestrutura, CI/CD configurado, estrutura de banco de dados. Zero funcionalidades visíveis, mas base sólida.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-week">Semana 2</span>
+                <div class="timeline-content">
+                    <h4>Core features</h4>
+                    <p>Autenticação, CRUD de fornecedores, sistema de avaliação básico. Primeira versão testável internamente.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-week">Semana 3</span>
+                <div class="timeline-content">
+                    <h4>Dashboard e relatórios</h4>
+                    <p>Visualização de métricas, filtros avançados, exportação de dados. Cliente já conseguia ver valor.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-week">Semana 4</span>
+                <div class="timeline-content">
+                    <h4>Integrações</h4>
+                    <p>Conexão com ERP existente, notificações por email e WhatsApp, webhooks para automações.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-week">Semana 5</span>
+                <div class="timeline-content">
+                    <h4>Mobile e refinamentos</h4>
+                    <p>Otimização para dispositivos móveis, ajustes de UX baseados em feedback, performance tuning.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-week">Semana 6</span>
+                <div class="timeline-content">
+                    <h4>Testes e lançamento</h4>
+                    <p>Testes de carga, correção de bugs, documentação, treinamento do cliente, go-live.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>O que fez a diferença</h2>
+
+        <h3>1. Escopo brutal</h3>
+        <p>
+            Cortamos tudo que não era essencial para o lançamento. "Seria legal ter" virou "fase 2". Isso liberou foco para o que realmente importava.
+        </p>
+
+        <h3>2. IA como acelerador</h3>
+        <p>
+            Usamos IA para gerar boilerplate, criar testes, documentar código. Economizamos horas em tarefas repetitivas sem comprometer qualidade.
+        </p>
+
+        <h3>3. Comunicação diária</h3>
+        <p>
+            Calls curtas todo dia. Problemas eram identificados e resolvidos em horas, não dias. Zero surpresas no final do projeto.
+        </p>
+
+        <h3>4. Decisões rápidas</h3>
+        <p>
+            Quando surgiam dúvidas, decidíamos em minutos. O cliente tinha autonomia para aprovar ou vetar rapidamente. Burocracia zero.
+        </p>
+
+        <h3>5. Arquitetura simples</h3>
+        <p>
+            Monolito bem estruturado, não microserviços. Para o estágio do produto, complexidade adicional seria desperdício. Quando escalar, a estrutura permite migrar.
+        </p>
+
+        <h2>Os números</h2>
+
+        <div class="results-box">
+            <h4>Resultados após 90 dias do lançamento</h4>
+            <p>
+                <strong>300+ empresas cadastradas</strong> na plataforma. <strong>Zero downtime</strong> desde o lançamento. <strong>NPS de 72</strong> entre usuários iniciais. Cliente já planejando Série A.
+            </p>
+        </div>
+
+        <h2>O que aprendemos</h2>
+
+        <p>
+            Prazo curto não significa qualidade baixa. Significa <strong>foco extremo</strong>. Cada hora precisa contar. Cada decisão precisa ser intencional.
+        </p>
+
+        <p>
+            O segredo não é trabalhar mais — é eliminar o que não importa e executar o que importa com excelência.
+        </p>
+
+        <blockquote>
+            "Não entregamos rápido porque cortamos corners. Entregamos rápido porque sabíamos exatamente o que cortar e o que manter."
+        </blockquote>
+
+        <h2>Isso funciona para todo projeto?</h2>
+
+        <p>
+            Não. Essa abordagem funciona quando:
+        </p>
+
+        <ul>
+            <li>O cliente sabe o que quer (ou está disposto a descobrir rápido)</li>
+            <li>Há autonomia para tomar decisões sem burocracia</li>
+            <li>O escopo pode ser negociado</li>
+            <li>Existe confiança mútua entre as partes</li>
+        </ul>
+
+        <p>
+            Se essas condições existem, é possível entregar muito mais do que parece em muito menos tempo do que imaginam.
+        </p>
+
+        <div class="post-cta">
+            <h3>Tem um projeto com prazo apertado?</h3>
+            <p>Vamos conversar sobre como podemos ajudar a transformar sua ideia em realidade.</p>
+            <a href="../contato.html" class="btn-modern-primary">Falar com a Nooma</a>
+        </div>
+
+        <!-- Author Box -->
+        <div class="author-box">
+            <div class="author-avatar">
+                <img src="../img/03 Logo Nooma Branco.png" alt="Nooma Digital">
+            </div>
+            <div class="author-info">
+                <h4>Nooma Digital</h4>
+                <p>Desenvolvemos sistemas robustos com velocidade e qualidade. Foco em resultados reais, arquitetura sólida e entregas que funcionam.</p>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="../img/03 Logo Nooma Branco.png" alt="Nooma Digital" style="height: 40px; margin-bottom: 1rem;">
+                    <p>Referência em sistemas customizados com agilidade e segurança.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../solucoes.html">Soluções</a></li>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>people@nooma.digital</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nooma Digital. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="../modern-navigation.js"></script>
+</body>
+</html>
