@@ -157,6 +157,14 @@
             z-index: 1;
         }
 
+        .blog-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: relative;
+            z-index: 1;
+        }
+
         .blog-card-content {
             padding: var(--space-lg);
         }
@@ -417,10 +425,8 @@
 
                 <!-- Featured Post -->
                 <article class="blog-card featured-post">
-                    <div class="blog-card-image" style="background: linear-gradient(135deg, #ff3366 0%, #5856d6 100%);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-                        </svg>
+                    <div class="blog-card-image">
+                        <img src="img/blog/case-sucesso.jpg" alt="Case de sucesso - equipe colaborando em projeto de software">
                     </div>
                     <div class="blog-card-content">
                         <div class="blog-card-meta">
@@ -442,11 +448,8 @@
 
                 <!-- Post 2 -->
                 <article class="blog-card">
-                    <div class="blog-card-image" style="background: linear-gradient(135deg, #007AFF 0%, #5856d6 100%);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <circle cx="12" cy="12" r="10"/>
-                            <path d="M12 6v6l4 2"/>
-                        </svg>
+                    <div class="blog-card-image">
+                        <img src="img/blog/mvp-desenvolvimento.jpg" alt="Desenvolvimento de MVP - código em tela de computador">
                     </div>
                     <div class="blog-card-content">
                         <div class="blog-card-meta">
@@ -467,11 +470,8 @@
 
                 <!-- Post 3 -->
                 <article class="blog-card">
-                    <div class="blog-card-image" style="background: linear-gradient(135deg, #5856d6 0%, #ff3366 100%);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
-                            <path d="M12 2a10 10 0 0 1 10 10"/>
-                        </svg>
+                    <div class="blog-card-image">
+                        <img src="img/blog/custo-sistema.jpg" alt="Custo de desenvolvimento - reunião de negócios e tecnologia">
                     </div>
                     <div class="blog-card-content">
                         <div class="blog-card-meta">
@@ -492,12 +492,8 @@
 
                 <!-- Post 4 -->
                 <article class="blog-card">
-                    <div class="blog-card-image" style="background: linear-gradient(135deg, #ff9500 0%, #ff3366 100%);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <rect x="3" y="3" width="18" height="18" rx="2"/>
-                            <path d="M3 9h18"/>
-                            <path d="M9 21V9"/>
-                        </svg>
+                    <div class="blog-card-image">
+                        <img src="img/blog/arquitetura-sistemas.jpg" alt="Arquitetura de sistemas - data center e infraestrutura">
                     </div>
                     <div class="blog-card-content">
                         <div class="blog-card-meta">
@@ -518,10 +514,8 @@
 
                 <!-- Post 5 -->
                 <article class="blog-card">
-                    <div class="blog-card-image" style="background: linear-gradient(135deg, #34c759 0%, #007AFF 100%);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
-                        </svg>
+                    <div class="blog-card-image">
+                        <img src="img/blog/ia-desenvolvimento.jpg" alt="Inteligência Artificial no desenvolvimento de software">
                     </div>
                     <div class="blog-card-content">
                         <div class="blog-card-meta">
@@ -542,10 +536,8 @@
 
                 <!-- Post 6 -->
                 <article class="blog-card">
-                    <div class="blog-card-image" style="background: linear-gradient(135deg, #5856d6 0%, #007AFF 100%);">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-                        </svg>
+                    <div class="blog-card-image">
+                        <img src="img/blog/sinais-refatoracao.jpg" alt="Código de software em tela - sinais de refatoração">
                     </div>
                     <div class="blog-card-content">
                         <div class="blog-card-meta">
@@ -604,7 +596,7 @@
                 <div class="footer-section">
                     <h4>Contato</h4>
                     <p>Para projetos e parcerias:</p>
-                    <p>pablo@nooma.digital</p>
+                    <p>people@nooma.digital</p>
                 </div>
             </div>
             <div class="footer-bottom">

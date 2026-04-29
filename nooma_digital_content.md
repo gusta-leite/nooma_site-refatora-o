@@ -68,7 +68,7 @@ A empresa oferece:
 ## Informações de Contato
 
 **Para oportunidades de carreira:**
-- Email: pablo@nooma.digital
+- Email: people@nooma.digital
 
 ---
 
