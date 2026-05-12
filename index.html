@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -39,11 +39,19 @@
     <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#5856D6">
     
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="modern-navigation.css">
+    <!-- Preconnect para recursos externos -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload do LCP (primeira imagem visível) -->
+    <link rel="preload" as="image" href="img/sistemas_robustos.webp" type="image/webp" fetchpriority="high">
+
+    <!-- CSS crítico inline para above-the-fold -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modern-navigation.css">
+
+    <!-- Fontes otimizadas (apenas pesos necessários) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
@@ -118,11 +126,11 @@
                 <li><a href="carreiras.html">Carreiras</a></li>
                 <li><a href="contato.html" class="btn-contact">Fale Conosco</a></li>
             </ul>
-            <div class="hamburger">
+            <button class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -167,7 +175,10 @@
                 <div class="feature-grid-simple">
                     <div class="feature-card-balanced">
                         <div class="feature-visual">
-                            <img src="img/sistemas_robustos.png" alt="Sistemas sob medida">
+                            <picture>
+                                <source srcset="img/sistemas_robustos.webp" type="image/webp">
+                                <img src="img/sistemas_robustos.png" alt="Sistemas sob medida" fetchpriority="high">
+                            </picture>
                             <div class="feature-overlay"></div>
                         </div>
                         <div class="feature-content">
@@ -179,7 +190,10 @@
                     
                     <div class="feature-card-balanced">
                         <div class="feature-visual">
-                            <img src="img/desenvolvimento_agil.png" alt="Entrega ágil">
+                            <picture>
+                                <source srcset="img/desenvolvimento_agil.webp" type="image/webp">
+                                <img src="img/desenvolvimento_agil.png" alt="Entrega ágil" loading="lazy">
+                            </picture>
                             <div class="feature-overlay"></div>
                         </div>
                         <div class="feature-content">
@@ -191,7 +205,10 @@
                     
                     <div class="feature-card-balanced">
                         <div class="feature-visual">
-                            <img src="img/integracoes.png" alt="IA como acelerador">
+                            <picture>
+                                <source srcset="img/integracoes.webp" type="image/webp">
+                                <img src="img/integracoes.png" alt="IA como acelerador" loading="lazy">
+                            </picture>
                             <div class="feature-overlay"></div>
                         </div>
                         <div class="feature-content">
@@ -203,7 +220,10 @@
                     
                     <div class="feature-card-balanced">
                         <div class="feature-visual">
-                            <img src="img/arquitetura_modernizacao.png" alt="Portfolio de projetos">
+                            <picture>
+                                <source srcset="img/arquitetura_modernizacao.webp" type="image/webp">
+                                <img src="img/arquitetura_modernizacao.png" alt="Portfolio de projetos" loading="lazy">
+                            </picture>
                             <div class="feature-overlay"></div>
                         </div>
                         <div class="feature-content">
@@ -378,7 +398,10 @@
                 <!-- Sistemas de negócio -->
                 <div class="solution-card-modern business-systems">
                     <div class="solution-image-container">
-                        <img src="img/sistemas_empresariais.png" alt="Sistemas empresariais robustos - ERP, CRM e soluções corporativas" class="solution-image">
+                        <picture>
+                            <source srcset="img/sistemas_empresariais.webp" type="image/webp">
+                            <img src="img/sistemas_empresariais.png" alt="Sistemas empresariais robustos - ERP, CRM e soluções corporativas" class="solution-image" loading="lazy">
+                        </picture>
                         <div class="solution-overlay"></div>
                     </div>
                     <div class="solution-content">
@@ -390,7 +413,10 @@
                 <!-- Plataformas web e mobile -->
                 <div class="solution-card-modern platforms">
                     <div class="solution-image-container">
-                        <img src="img/web_mob.png" alt="Desenvolvimento web e mobile - aplicativos multiplataforma e responsivos" class="solution-image">
+                        <picture>
+                            <source srcset="img/web_mob.webp" type="image/webp">
+                            <img src="img/web_mob.png" alt="Desenvolvimento web e mobile - aplicativos multiplataforma e responsivos" class="solution-image" loading="lazy">
+                        </picture>
                         <div class="solution-overlay"></div>
                     </div>
                     <div class="solution-content">
@@ -402,7 +428,10 @@
                 <!-- Integrações entre sistemas -->
                 <div class="solution-card-modern integrations">
                     <div class="solution-image-container">
-                        <img src="img/integracao_sistemas.png" alt="Integração de Sistemas" class="solution-image">
+                        <picture>
+                            <source srcset="img/integracao_sistemas.webp" type="image/webp">
+                            <img src="img/integracao_sistemas.png" alt="Integração de Sistemas" class="solution-image" loading="lazy">
+                        </picture>
                         <div class="solution-overlay"></div>
                     </div>
                     <div class="solution-content">
@@ -414,7 +443,10 @@
                 <!-- Arquitetura e modernização -->
                 <div class="solution-card-modern architecture">
                     <div class="solution-image-container">
-                        <img src="img/arquitetura_modernizacao.png" alt="Arquitetura e Modernização" class="solution-image">
+                        <picture>
+                            <source srcset="img/arquitetura_modernizacao.webp" type="image/webp">
+                            <img src="img/arquitetura_modernizacao.png" alt="Arquitetura e Modernização" class="solution-image" loading="lazy">
+                        </picture>
                         <div class="solution-overlay"></div>
                     </div>
                     <div class="solution-content">
@@ -558,54 +590,55 @@
     </footer>
 
     <!-- Modern Navigation -->
-    <div class="cmd-trigger" data-label="Buscar">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <button class="cmd-trigger" data-label="Buscar" aria-label="Abrir busca (atalho: Command K)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="11" cy="11" r="8"/>
             <path d="m21 21-4.35-4.35"/>
         </svg>
         <span>Buscar</span>
-        <kbd>⌘K</kbd>
-    </div>
+        <kbd aria-hidden="true">⌘K</kbd>
+    </button>
 
-    <div class="modern-bottom-bar">
-        <div class="bar-item active" data-label="Início">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <nav class="modern-bottom-bar" aria-label="Navegação secundária">
+        <a href="index.html" class="bar-item active" data-label="Início" aria-label="Ir para página inicial" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
                 <polyline points="9,22 9,12 15,12 15,22"/>
             </svg>
-        </div>
+        </a>
         
-        <div class="bar-item" onclick="window.location.href='solucoes.html'" data-label="Soluções">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <a href="solucoes.html" class="bar-item" data-label="Soluções" aria-label="Ver soluções">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="12" cy="12" r="3"/>
                 <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
             </svg>
-        </div>
+        </a>
         
         <div class="bar-separator"></div>
         
-        <div class="bar-item" onclick="window.location.href='carreiras.html'" data-label="Carreiras">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <a href="carreiras.html" class="bar-item" data-label="Carreiras" aria-label="Ver carreiras">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
                 <line x1="8" y1="21" x2="16" y2="21"/>
                 <line x1="12" y1="17" x2="12" y2="21"/>
             </svg>
-        </div>
+        </a>
         
-        <div class="bar-item" onclick="window.location.href='contato.html'" data-label="Contato">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <a href="contato.html" class="bar-item" data-label="Contato" aria-label="Entrar em contato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
                 <polyline points="22,6 12,13 2,6"/>
             </svg>
-        </div>
+        </a>
         
         <div class="bar-separator"></div>
         
     </div>
 
-    <div class="cmd-palette">
+    <div class="cmd-palette" role="dialog" aria-label="Busca rápida" aria-modal="true">
         <div class="cmd-search">
-            <input type="text" placeholder="Buscar páginas, soluções..." />
+            <label for="cmd-search-input" class="visually-hidden">Buscar páginas e soluções</label>
+            <input type="text" id="cmd-search-input" placeholder="Buscar páginas, soluções..." autocomplete="off" />
         </div>
         <div class="cmd-results">
             <div class="cmd-item" onclick="window.location.href='index.html'">
@@ -643,7 +676,7 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
-    <script src="modern-navigation.js"></script>
+    <script src="script.js" defer></script>
+    <script src="modern-navigation.js" defer></script>
 </body>
 </html>
