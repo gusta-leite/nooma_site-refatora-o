@@ -5,10 +5,7 @@
       "type": "httpTrigger",
       "direction": "in",
       "name": "req",
-      "methods": ["post"],
-      "cors": {
-        "allowedOrigins": ["https://nooma.digital", "http://localhost:3000"]
-      }
+      "methods": ["post", "options"]
     },
     {
       "type": "http",
