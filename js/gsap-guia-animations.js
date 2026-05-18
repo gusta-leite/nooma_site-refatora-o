@@ -1,0 +1,81 @@
+gsap.registerPlugin(ScrollTrigger);
+
+const ST = { toggleActions: 'play none none reverse' };
+
+function fromNoTransition(selector, fromProps, stProps) {
+  const els = document.querySelectorAll(selector);
+  if (!els.length) return;
+  els.forEach(el => { el.style.transition = 'none'; });
+  let done = 0;
+  const props = {
+    ...fromProps,
+    onComplete() {
+      if (++done >= els.length) { done = 0; els.forEach(el => el.style.removeProperty('transition')); }
+    },
+  };
+  if (stProps) props.scrollTrigger = { ...ST, ...stProps };
+  gsap.from(els, props);
+}
+
+// Cancel .reveal CSS animations
+document.querySelectorAll('.reveal').forEach(el => {
+  el.style.animation = 'none';
+  el.style.opacity   = '1';
+});
+
+// ─── HERO (above fold) ───────────────────────────────────────────────────────
+
+gsap.from('.guia-hero__left', { x: -40, opacity: 0, duration: 0.9, ease: 'power2.out', delay: 0.1 });
+gsap.from('.form-card',       { x: 48,  opacity: 0, duration: 0.9, ease: 'power2.out', delay: 0.3 });
+
+// ─── SCROLL ANIMATIONS ───────────────────────────────────────────────────────
+
+window.addEventListener('load', () => {
+
+  // Section heads
+  document.querySelectorAll('.section-head').forEach(el => {
+    const pill = el.querySelector('.section-pill');
+    const h2   = el.querySelector('h2');
+    const sub  = el.querySelector('.section-subtitle, p');
+    const tl = gsap.timeline({ scrollTrigger: { ...ST, trigger: el, start: 'top 84%' } });
+    if (pill) tl.from(pill, { y: 16, opacity: 0, duration: 0.5,  ease: 'power2.out' });
+    if (h2)   tl.from(h2,   { y: 48, opacity: 0, duration: 0.8,  ease: 'power3.out' }, pill ? '-=0.25' : 0);
+    if (sub)  tl.from(sub,  { y: 24, opacity: 0, duration: 0.6,  ease: 'power2.out' }, '-=0.4');
+  });
+
+  // Pillar cards — transition:all, individual triggers
+  document.querySelectorAll('.pillar-card').forEach(el => {
+    el.style.transition = 'none';
+    gsap.from(el, {
+      y: 48, opacity: 0, duration: 0.7, ease: 'power2.out',
+      onComplete() { el.style.removeProperty('transition'); },
+      scrollTrigger: { ...ST, trigger: el, start: 'top 88%' },
+    });
+  });
+
+  // Stat cards
+  gsap.from('.audience-card-min', {
+    y: 40, opacity: 0, duration: 0.65, ease: 'power2.out', stagger: 0.1,
+    scrollTrigger: { ...ST, trigger: '.audience-grid-4', start: 'top 84%' },
+  });
+
+  // Quote
+  gsap.from('.quote-card', {
+    y: 32, opacity: 0, duration: 0.7, ease: 'power2.out',
+    scrollTrigger: { ...ST, trigger: '.quote-card', start: 'top 88%' },
+  });
+
+  // CTA card
+  gsap.from('.cta-card', {
+    y: 40, opacity: 0, duration: 0.8, ease: 'power2.out',
+    scrollTrigger: { ...ST, trigger: '.cta-wrap', start: 'top 84%' },
+  });
+
+  // Footer wordmark
+  gsap.from('.footer-wordmark', {
+    y: 48, opacity: 0, duration: 1, ease: 'power3.out',
+    scrollTrigger: { ...ST, trigger: '.footer-wordmark', start: 'top 92%' },
+  });
+
+  ScrollTrigger.refresh();
+});
