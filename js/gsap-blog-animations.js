@@ -1,5 +1,11 @@
 gsap.registerPlugin(ScrollTrigger);
 
+// Lenis smooth scroll + GSAP ScrollTrigger integration
+const lenis = new Lenis({ lerp: 0.08, smoothWheel: true });
+lenis.on('scroll', ScrollTrigger.update);
+gsap.ticker.add((time) => lenis.raf(time * 1000));
+gsap.ticker.lagSmoothing(0);
+
 const ST = { toggleActions: 'play none none reverse' };
 
 function fromNoTransition(selector, fromProps, stProps) {
@@ -19,9 +25,9 @@ function fromNoTransition(selector, fromProps, stProps) {
 
 // ─── HERO (above fold) ───────────────────────────────────────────────────────
 
-gsap.from('.hero-badge',       { y: -24, opacity: 0, duration: 0.6, ease: 'power2.out', delay: 0.1 });
-gsap.from('.hero-title',       { y: 64,  opacity: 0, duration: 1,   ease: 'power3.out', delay: 0.25 });
-gsap.from('.hero-description', { y: 32,  opacity: 0, duration: 0.8, ease: 'power2.out', delay: 0.5 });
+gsap.from('.hero-badge', { y: -24, opacity: 0, duration: 0.6, ease: 'power2.out', delay: 0.1 });
+gsap.from('.hero-title', { y: 64, opacity: 0, duration: 1, ease: 'power3.out', delay: 0.25 });
+gsap.from('.hero-description', { y: 32, opacity: 0, duration: 0.8, ease: 'power2.out', delay: 0.5 });
 
 // category-tag has transition:all — disable before GSAP sets initial state
 fromNoTransition('.category-tag',

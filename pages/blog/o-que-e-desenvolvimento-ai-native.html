@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="../../img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      O que é desenvolvimento AI-Native (e por que muda tudo) | Blog Nooma
+      Digital
+    </title>
+    <meta
+      name="description"
+      content="AI-Native não é sobre usar ChatGPT no dia a dia. É uma mudança fundamental em como software é pensado, construído e evoluído. Entenda o que isso significa na prática."
+    />
+    <meta
+      name="keywords"
+      content="desenvolvimento AI-Native, inteligência artificial no desenvolvimento, software com IA, Nooma Digital, engenharia de software moderna, IA no produto"
+    />
+    <meta name="author" content="Nooma Digital" />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://nooma.digital/blog/o-que-e-desenvolvimento-ai-native.html"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://nooma.digital/blog/o-que-e-desenvolvimento-ai-native.html"
+    />
+    <meta
+      property="og:title"
+      content="O que é desenvolvimento AI-Native (e por que muda tudo)"
+    />
+    <meta
+      property="og:description"
+      content="AI-Native não é sobre usar ChatGPT no dia a dia. É uma mudança fundamental em como software é pensado, construído e evoluído."
+    />
+    <meta
+      property="og:image"
+      content="https://nooma.digital/img/03 Logo Nooma Branco.png"
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="article:author" content="Nooma Digital" />
+    <meta property="article:published_time" content="2025-03-18" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:title"
+      content="O que é desenvolvimento AI-Native (e por que muda tudo)"
+    />
+    <meta
+      property="twitter:description"
+      content="AI-Native não é sobre usar ChatGPT no dia a dia. É uma mudança fundamental em como software é pensado, construído e evoluído."
+    />
+    <meta
+      property="twitter:image"
+      content="https://nooma.digital/img/03 Logo Nooma Branco.png"
+    />
+
+    <!-- Schema.org Article -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "O que é desenvolvimento AI-Native (e por que muda tudo)",
+        "description": "AI-Native não é sobre usar ChatGPT no dia a dia. É uma mudança fundamental em como software é pensado, construído e evoluído.",
+        "author": {
+          "@type": "Organization",
+          "name": "Nooma Digital"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nooma Digital",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://nooma.digital/img/03 Logo Nooma Branco.png"
+          }
+        },
+        "datePublished": "2025-03-18",
+        "dateModified": "2025-03-18",
+        "mainEntityOfPage": "https://nooma.digital/blog/o-que-e-desenvolvimento-ai-native.html"
+      }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../../img/iconooma.ico" />
+    <link rel="apple-touch-icon" href="../../img/logo-nooma-branco.svg" />
+    <meta name="theme-color" content="#5856D6" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../style/blogs.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="modern-nav article-page">
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
+    <main class="article-shell">
+      <!-- Article Hero -->
+      <section class="article-hero">
+        <div class="article-hero-inner">
+          <div class="logo-pill">
+            <img src="../../img/logo-nooma-branco.svg" alt="Nooma Digital" />
+          </div>
+          <span class="article-category cat-ai">AI-Native</span>
+          <h1 class="article-title">
+            O que é desenvolvimento AI-Native (e por que muda tudo)
+          </h1>
+          <div class="article-hero-stack">
+            <p class="article-lead">
+              Não é sobre usar ChatGPT no dia a dia. É uma mudança fundamental
+              em como software é pensado, construído e evoluído. Entenda o que
+              isso significa na prática.
+            </p>
+            <div class="article-meta">
+              <span>18 Mar 2025</span>
+              <span class="dot">•</span>
+              <span>7 min de leitura</span>
+              <span class="dot">•</span>
+              <span>Equipe Nooma</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Article Body -->
+      <section class="article-body">
+        <article class="prose">
+          <p>
+            Quando alguém fala "usamos IA no desenvolvimento", a maioria das
+            pessoas imagina um desenvolvedor com o GitHub Copilot aberto,
+            completando linhas de código mais rápido.
+          </p>
+
+          <p>
+            Isso não é desenvolvimento AI-Native. Isso é desenvolvimento
+            tradicional com uma ferramenta a mais.
+          </p>
+
+          <p>
+            A diferença parece sutil. Mas na prática, muda o que você consegue
+            entregar, em quanto tempo, e com quantas pessoas.
+          </p>
+
+          <h2>O que "AI-Native" realmente significa</h2>
+
+          <p>
+            AI-Native é uma abordagem onde inteligência artificial não é uma
+            camada adicionada sobre um processo existente — ela está no centro
+            de como o trabalho é estruturado.
+          </p>
+
+          <p>
+            Pense na diferença entre um banco tradicional que lançou um app
+            (digital-enabled) e um banco que nasceu sem agências, construído
+            inteiramente para operar no digital (digital-native). O segundo não
+            é só mais rápido — ele pensa de forma diferente.
+          </p>
+
+          <p>A mesma lógica se aplica ao desenvolvimento de software com IA.</p>
+
+          <aside class="highlight-box">
+            <p class="highlight-label">A distinção principal</p>
+            <p>
+              <strong>AI-enabled:</strong> desenvolvedores usam ferramentas de
+              IA para acelerar tarefas isoladas.<br />
+              <strong>AI-Native:</strong> o processo inteiro — da concepção ao
+              deploy — é projetado assumindo que IA está presente em cada etapa.
+            </p>
+          </aside>
+
+          <h2>Como isso aparece no dia a dia</h2>
+
+          <h3>Geração e revisão de código</h3>
+          <p>
+            Num fluxo AI-Native, grandes blocos de código são gerados, não
+            escritos linha a linha. O papel do desenvolvedor muda: em vez de
+            digitar, ele especifica, revisa e direciona. A velocidade de
+            produção sobe drasticamente — não porque os devs ficaram mais
+            rápidos, mas porque o processo mudou.
+          </p>
+
+          <h3>Testes automatizados desde o início</h3>
+          <p>
+            IA consegue gerar suítes de testes a partir de especificações e
+            código existente com uma fração do esforço manual. Num fluxo
+            AI-Native, cobertura de testes deixa de ser um luxo ou um gargalo —
+            ela acontece junto com o desenvolvimento.
+          </p>
+
+          <h3>Documentação que se mantém viva</h3>
+          <p>
+            Um dos maiores problemas de sistemas legados é documentação
+            desatualizada. Com IA no fluxo, documentação técnica pode ser gerada
+            e mantida automaticamente a partir do próprio código — eliminando um
+            dos maiores pontos de fricção em manutenção.
+          </p>
+
+          <h3>Revisão e detecção de problemas</h3>
+          <p>
+            Bugs de lógica, inconsistências de arquitetura, padrões de segurança
+            violados — IA consegue identificar isso em revisões de código antes
+            que chegue a produção. Não substitui o olhar humano, mas captura
+            categorias inteiras de problema que passariam despercebidos numa
+            revisão manual apressada.
+          </p>
+
+          <h2>O que muda para quem contrata desenvolvimento</h2>
+
+          <p>
+            Se você está avaliando uma empresa de software, "usamos IA" pode
+            significar qualquer coisa — ou nada. As perguntas certas são outras:
+          </p>
+
+          <ul>
+            <li>
+              Como IA está integrada no processo de estimativa e planejamento?
+            </li>
+            <li>Em que etapas do ciclo de desenvolvimento ela atua?</li>
+            <li>Como isso afeta o prazo e o custo do projeto?</li>
+            <li>Qual a cobertura de testes típica nos projetos entregues?</li>
+          </ul>
+
+          <p>
+            A resposta a essas perguntas revela se a empresa pensa em IA como
+            ferramenta de produtividade pontual ou como parte estrutural do
+            processo.
+          </p>
+
+          <h2>Por que isso importa para o seu negócio</h2>
+
+          <h3>Velocidade sem sacrificar qualidade</h3>
+          <p>
+            O argumento clássico no desenvolvimento de software é: você pode ter
+            rápido, barato ou bom — escolha dois. AI-Native não elimina esse
+            trade-off completamente, mas empurra os limites. Projetos que
+            levariam meses podem ser entregues em semanas mantendo padrões de
+            qualidade que antes exigiriam equipes maiores.
+          </p>
+
+          <h3>Menos dependência de headcount</h3>
+          <p>
+            Uma equipe AI-Native pequena consegue produzir o equivalente ao que
+            antes exigia times maiores. Isso não é só sobre custo — é sobre
+            agilidade. Menos pessoas significa menos coordenação, menos pontos
+            de falha, mais coesão.
+          </p>
+
+          <h3>Sistemas que evoluem mais fácil</h3>
+          <p>
+            Software bem documentado, com boa cobertura de testes e arquitetura
+            clara é mais fácil de evoluir. AI-Native, quando bem aplicado,
+            produz código com essas características como consequência natural do
+            processo — não como esforço adicional.
+          </p>
+
+          <blockquote>
+            "A questão não é se IA vai mudar o desenvolvimento de software. Já
+            mudou. A questão é se você está aproveitando essa mudança ou
+            competindo contra ela."
+          </blockquote>
+
+          <h2>O que AI-Native não é</h2>
+
+          <p>
+            Vale clarificar o que esse termo não significa, porque há muita
+            confusão:
+          </p>
+
+          <ul>
+            <li>
+              <strong>Não é substituir desenvolvedores por IA.</strong> IA
+              amplifica o que bons desenvolvedores conseguem fazer. Julgamento,
+              arquitetura e entendimento de negócio continuam sendo humanos.
+            </li>
+            <li>
+              <strong>Não é entregar código sem revisão.</strong> Código gerado
+              por IA precisa ser revisado, testado e validado como qualquer
+              outro.
+            </li>
+            <li>
+              <strong
+                >Não é uma solução mágica para projetos mal definidos.</strong
+              >
+              IA acelera execução. Não resolve falta de clareza nos requisitos.
+            </li>
+          </ul>
+
+          <h2>Como isso se traduz em projetos reais</h2>
+
+          <p>
+            Na Nooma, AI-Native não é um argumento de marketing — é como
+            trabalhamos desde o início. Isso aparece em:
+          </p>
+
+          <ul>
+            <li>Prazos mais curtos sem comprometer robustez</li>
+            <li>
+              Equipes enxutas entregando escopo que times maiores entregariam
+            </li>
+            <li>
+              Código com documentação e testes que facilita manutenção futura
+            </li>
+            <li>Capacidade de iterar rápido depois da entrega inicial</li>
+          </ul>
+
+          <p>
+            O resultado concreto não é um sistema perfeito logo na primeira
+            entrega — é um sistema que chega funcional rápido e evolui bem.
+          </p>
+
+          <aside class="highlight-box">
+            <p class="highlight-label">Na prática</p>
+            <p>
+              Entregamos um sistema operacional completo em 6 semanas para um
+              cliente que havia recebido estimativas de 6 meses de outras
+              empresas. Não porque cortamos atalhos — mas porque o processo
+              AI-Native mudou a equação de tempo.
+            </p>
+          </aside>
+
+          <h2>O que esperar daqui para frente</h2>
+
+          <p>
+            IA no desenvolvimento está evoluindo rápido. O que é diferencial
+            hoje vai ser expectativa básica em 18 meses. Empresas que ainda não
+            integraram IA no fluxo de desenvolvimento vão sentir pressão
+            crescente de competidores que entregam mais rápido e mais barato.
+          </p>
+
+          <p>
+            Não é alarmismo — é a mesma transição que aconteceu quando
+            ferramentas de automação chegaram na manufatura, quando cloud chegou
+            na infraestrutura. Os primeiros a adaptar o processo ganham vantagem
+            estrutural. Os que esperam ficam correndo atrás.
+          </p>
+
+          <p>
+            A pergunta relevante para qualquer empresa que constrói ou contrata
+            software não é "devemos usar IA?" — é "como garantimos que nossa
+            forma de trabalhar já assume IA como parte do processo?"
+          </p>
+        </article>
+      </section>
+
+      <!-- Article CTA -->
+      <section class="article-cta">
+        <div class="article-cta-card">
+          <h2>Quer entender como AI-Native se aplica ao seu projeto?</h2>
+          <p>
+            Conversamos sobre o que você precisa construir e mostramos como
+            nosso processo funciona na prática — sem enrolação.
+          </p>
+          <a class="article-cta-button" href="/pages/contato.html"
+            >Falar com a Nooma</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <div class="footer-top-row">
+            <div class="footer-left-group">
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
+                </div>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="../../img/logo-nooma.svg" alt="nooma" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Dot Mesh Background Animation -->
+    <script>
+      (function () {
+        const canvas = document.getElementById("dot-grid");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+        const SP = 8,
+          DR = 0.82,
+          BASE = 0.115,
+          GLOW_THRESHOLD = 0.18;
+        let W,
+          H,
+          COLS,
+          ROWS,
+          N,
+          bright,
+          locked,
+          staticCanvas = null;
+        const C = {
+          dimDot: "rgba(195,190,182, 0.130)",
+          glowA: (a) => `rgba(248,244,236,${a})`,
+          glowB: (a) => `rgba(210,203,190,${a})`,
+          glowC: (a) => `rgba(162,155,144,${a})`,
+          core: (a) => `rgba(255,252,244,${a})`,
+        };
+        const tweenPool = [];
+        function easeOut(t) {
+          return 1 - (1 - t) * (1 - t);
+        }
+        function addTween(i, peak, totalDuration, delay) {
+          tweenPool.push({
+            i,
+            peak,
+            totalDuration,
+            delay: delay || 0,
+            elapsed: 0,
+          });
+        }
+        function updateTweens(dtSec) {
+          for (let j = tweenPool.length - 1; j >= 0; j--) {
+            const tw = tweenPool[j];
+            if (tw.delay > 0) {
+              tw.delay -= dtSec;
+              continue;
+            }
+            tw.elapsed += dtSec;
+            const half = tw.totalDuration * 0.5;
+            if (tw.elapsed < half) {
+              bright[tw.i] =
+                BASE + (tw.peak - BASE) * easeOut(tw.elapsed / half);
+            } else if (tw.elapsed < tw.totalDuration) {
+              bright[tw.i] =
+                tw.peak -
+                (tw.peak - BASE) * easeOut((tw.elapsed - half) / half);
+            } else {
+              bright[tw.i] = BASE;
+              locked[tw.i] = 0;
+              tweenPool[j] = tweenPool[tweenPool.length - 1];
+              tweenPool.pop();
+            }
+          }
+        }
+        function buildStaticGrid() {
+          staticCanvas = document.createElement("canvas");
+          staticCanvas.width = W;
+          staticCanvas.height = H;
+          const sCtx = staticCanvas.getContext("2d");
+          sCtx.fillStyle = C.dimDot;
+          sCtx.beginPath();
+          for (let i = 0; i < N; i++) {
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            sCtx.moveTo(x + DR, y);
+            sCtx.arc(x, y, DR, 0, Math.PI * 2);
+          }
+          sCtx.fill();
+        }
+        function initGrid() {
+          W = canvas.width = window.innerWidth;
+          H = canvas.height = window.innerHeight;
+          COLS = Math.ceil(W / SP) + 1;
+          ROWS = Math.ceil(H / SP) + 1;
+          N = COLS * ROWS;
+          bright = new Float32Array(N).fill(BASE);
+          locked = new Uint8Array(N);
+          tweenPool.length = 0;
+          buildStaticGrid();
+        }
+        initGrid();
+        window.addEventListener("resize", initGrid);
+        function sparkle() {
+          const c = Math.floor(Math.random() * COLS),
+            r = Math.floor(Math.random() * ROWS);
+          const i = r * COLS + c;
+          if (locked[i]) return;
+          locked[i] = 1;
+          addTween(
+            i,
+            BASE + 0.06 + Math.random() * 0.14,
+            (0.18 + Math.random() * 0.36) * 2,
+            0,
+          );
+        }
+        let sparkleTimer = null,
+          rafId = null;
+        function startSparkle() {
+          if (sparkleTimer !== null) return;
+          (function loop() {
+            sparkle();
+            sparkleTimer = setTimeout(loop, 80 + Math.random() * 180);
+          })();
+        }
+        function stopSparkle() {
+          clearTimeout(sparkleTimer);
+          sparkleTimer = null;
+        }
+        const FRAME_MS = 1000 / 30;
+        let lastFrameTime = 0;
+        function render(now) {
+          rafId = requestAnimationFrame(render);
+          const elapsed = now - lastFrameTime;
+          if (elapsed < FRAME_MS) return;
+          lastFrameTime = now - (elapsed % FRAME_MS);
+          updateTweens(Math.min(elapsed, 100) / 1000);
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.globalCompositeOperation = "source-over";
+          if (staticCanvas) ctx.drawImage(staticCanvas, 0, 0);
+          ctx.globalCompositeOperation = "lighter";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            const glowR = DR * 1.4 + b * 5.5;
+            const grd = ctx.createRadialGradient(x, y, 0, x, y, glowR);
+            grd.addColorStop(0, C.glowA(b * 0.19));
+            grd.addColorStop(0.28, C.glowB(b * 0.09));
+            grd.addColorStop(0.62, C.glowC(b * 0.032));
+            grd.addColorStop(1, "rgba(90,86,80,0)");
+            ctx.fillStyle = grd;
+            ctx.beginPath();
+            ctx.arc(x, y, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.globalCompositeOperation = "source-over";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            ctx.fillStyle = C.core(Math.min(1, b * 1.18));
+            ctx.beginPath();
+            ctx.arc(x, y, DR * (1.05 + b * 0.38), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+        rafId = requestAnimationFrame(render);
+        startSparkle();
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+            stopSparkle();
+          } else {
+            if (rafId === null) rafId = requestAnimationFrame(render);
+            startSparkle();
+          }
+        });
+      })();
+    </script>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
+      <div class="cmd-palette" id="cmdPalette">
+        <div class="cmd-results">
+          <div class="cmd-item" onclick="window.location.href = '/'">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </div>
+          <div
+            class="cmd-item cmd-item--active"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
+            <i class="bi bi-journals"></i>
+            Blog
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
+            <i class="bi bi-phone"></i>
+            Contato
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="../../js/gsap-post-animations.js"></script>
+    <script src="../../js/blogs.js"></script>
+    <script>
+      (function () {
+        const trigger = document.querySelector(".cmd-trigger");
+        const palette = document.getElementById("cmdPalette");
+        if (!trigger || !palette) return;
+        trigger.addEventListener("click", () =>
+          palette.classList.toggle("active"),
+        );
+        document.addEventListener("click", (e) => {
+          if (
+            palette.classList.contains("active") &&
+            !palette.contains(e.target) &&
+            !trigger.contains(e.target)
+          )
+            palette.classList.remove("active");
+        });
+        document.addEventListener("keydown", (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+            e.preventDefault();
+            palette.classList.toggle("active");
+          }
+          if (e.key === "Escape") palette.classList.remove("active");
+        });
+      })();
+    </script>
+  </body>
+</html>

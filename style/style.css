@@ -4486,7 +4486,6 @@ img {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
     width: 8px;
     height: 4px;
     border: 2px solid var(--text-primary);
@@ -5356,7 +5355,7 @@ body.light-theme .cmd-item:hover {
     --c-indigo: #364da1;
 
     /* Cores legacy preservadas (audience cards, technology category, CTA) */
-    --c-old-blue: #007aff;
+    --c-old-blue: #4F69C4;
     --c-old-purple: #5856d6;
     --c-old-orange: #ff9500;
     --c-old-green: #00d084;
@@ -5466,8 +5465,6 @@ footer {
     height: 28px;
     padding: 4px 12px !important;
     margin-bottom: 1rem;
-    width: auto;
-    min-width: 120px;
 }
 
 .section-badge span {
@@ -5478,6 +5475,12 @@ footer {
     letter-spacing: 0 !important;
     color: var(--c-magenta) !important;
     text-transform: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
 }
 
 /* ===== HERO ===== */
@@ -5572,7 +5575,7 @@ footer {
     font-family: "Space Grotesk", "Inter", sans-serif !important;
     font-weight: 500 !important;
     font-size: 12px !important;
-    color: var(--c-magenta) !important;
+    color: #4F69C4 !important;
     margin: 0 !important;
     display: inline-block !important;
     line-height: 1.4;
@@ -5712,7 +5715,7 @@ footer {
     font-family: "Nunito Sans", "Inter", sans-serif !important;
     font-weight: 600 !important;
     font-size: 14px !important;
-    color: var(--c-blue) !important;
+    color: #E04D9B !important;
     text-decoration: none !important;
     margin-top: auto;
     text-transform: none !important;
@@ -5720,15 +5723,15 @@ footer {
 }
 
 .feature-card-balanced:nth-child(2) .feature-cta {
-    color: var(--c-purple) !important;
+    color: #4F69C4 !important;
 }
 
 .feature-card-balanced:nth-child(3) .feature-cta {
-    color: var(--c-pink) !important;
+    color: #4F69C4 !important;
 }
 
 .feature-card-balanced:nth-child(4) .feature-cta {
-    color: var(--c-lime) !important;
+    color: #E04D9B !important;
 }
 
 /* ===== CASES ===== */
@@ -6140,7 +6143,7 @@ footer {
     font-family: "Inter", sans-serif !important;
     font-weight: 600 !important;
     font-size: 14px !important;
-    color: var(--c-old-blue) !important;
+    color: #4F69C4 !important;
     margin: 0 0 4px !important;
     text-transform: none !important;
     letter-spacing: 0 !important;
@@ -6507,7 +6510,8 @@ footer {
 
 .footer-new {
     background: rgba(28, 28, 30, 0.6);
-    padding: 2rem;             /* 24px topo/base do Figma; 0 lateral → card full-width */
+    padding: 2rem;
+    /* 24px topo/base do Figma; 0 lateral → card full-width */
 }
 
 .footer-inner {
@@ -6517,12 +6521,15 @@ footer {
 .footer-card {
     background: rgba(224, 77, 155, 0.12);
     border: 1px solid #e04d9b;
-    border-radius: 24px !important;          /* full-width conforme pedido anterior */
-    padding: 32px 32px 0;        /* pt-[24px] px-[24px] do Figma, sem pb */
+    border-radius: 24px !important;
+    /* full-width conforme pedido anterior */
+    padding: 32px 32px 0;
+    /* pt-[24px] px-[24px] do Figma, sem pb */
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    gap: 32px;                   /* gap-[32px] do Figma entre top-row e wordmark */
+    gap: 32px;
+    /* gap-[32px] do Figma entre top-row e wordmark */
     align-items: center;
     width: 100%;
 }
@@ -6531,27 +6538,32 @@ footer {
 .footer-top-row {
     width: 100%;
     display: flex;
-    align-items: center;         /* items-center do Figma */
+    align-items: center;
+    /* items-center do Figma */
     justify-content: space-between;
 }
 
 /* ── Grupo esquerdo (links + contato) ── */
 .footer-left-group {
     display: flex;
-    align-items: center;         /* items-center do Figma */
-    gap: 64px;                   /* gap-[64px] do Figma */
+    align-items: center;
+    /* items-center do Figma */
+    gap: 64px;
+    /* gap-[64px] do Figma */
 }
 
 /* ── Col Links ── */
 .footer-links-col {
     display: flex;
     flex-direction: column;
-    gap: 12px;                   /* gap-[12px] do Figma */
+    gap: 12px;
+    /* gap-[12px] do Figma */
 }
 
 .footer-links-col a {
     font-family: 'Nunito Sans', sans-serif;
-    font-size: 14px;             /* text-[14px] do Figma */
+    font-size: 14px;
+    /* text-[14px] do Figma */
     font-weight: 400;
     color: rgba(235, 234, 234, 0.65);
     text-decoration: none;
@@ -6567,12 +6579,14 @@ footer {
 .footer-contact-col {
     display: flex;
     flex-direction: column;
-    gap: 8px;                    /* gap-[8px] do Figma */
+    gap: 8px;
+    /* gap-[8px] do Figma */
 }
 
 .footer-copyright {
     font-family: 'Nunito Sans', sans-serif;
-    font-size: 10px;             /* text-[10px] do Figma */
+    font-size: 10px;
+    /* text-[10px] do Figma */
     font-weight: 400;
     color: rgba(235, 234, 234, 0.4);
     margin: 0;
@@ -6581,12 +6595,14 @@ footer {
 .footer-contact-block {
     display: flex;
     flex-direction: column;
-    gap: 4px;                    /* gap-[4px] do Figma */
+    gap: 4px;
+    /* gap-[4px] do Figma */
 }
 
 .footer-contact-title {
     font-family: 'Space Grotesk', sans-serif;
-    font-weight: 500;            /* Medium do Figma */
+    font-weight: 500;
+    /* Medium do Figma */
     font-size: 14px;
     color: #ebeaea;
     margin: 0;
@@ -6603,11 +6619,14 @@ footer {
 .footer-email-tag {
     background: rgba(235, 234, 234, 0.06);
     border: 1px solid rgba(235, 234, 234, 0.1);
-    border-radius: 8px;          /* rounded-[8px] do Figma */
-    padding: 8px 14px;           /* py-[8px] px-[14px] do Figma */
+    border-radius: 8px;
+    /* rounded-[8px] do Figma */
+    padding: 8px 14px;
+    /* py-[8px] px-[14px] do Figma */
     display: inline-flex;
     align-items: center;
-    width: 213px;                /* w-[213px] do Figma */
+    width: 213px;
+    /* w-[213px] do Figma */
     transition: background 0.2s ease, border-color 0.2s ease;
 }
 
@@ -6618,8 +6637,10 @@ footer {
 
 .footer-email-tag a {
     font-family: 'Nunito Sans', sans-serif;
-    font-weight: 500;            /* Medium do Figma */
-    font-size: 13px;             /* text-[13px] do Figma */
+    font-weight: 500;
+    /* Medium do Figma */
+    font-size: 13px;
+    /* text-[13px] do Figma */
     color: rgba(235, 234, 234, 0.85) !important;
     text-decoration: none;
     white-space: nowrap;
@@ -6628,7 +6649,8 @@ footer {
 /* ── Col Ícones Sociais ── */
 .footer-social-col {
     display: flex;
-    gap: 12px;                   /* gap-[12px] do Figma */
+    gap: 12px;
+    /* gap-[12px] do Figma */
     align-items: center;
     justify-content: center;
 }
@@ -6637,11 +6659,13 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 50px;                 /* size-[50px] do Figma */
+    width: 50px;
+    /* size-[50px] do Figma */
     height: 50px;
     background: rgba(79, 105, 196, 0.18);
     border: 1px solid rgba(79, 105, 196, 0.4);
-    border-radius: 14px;         /* rounded-[14px] do Figma */
+    border-radius: 14px;
+    /* rounded-[14px] do Figma */
     overflow: hidden;
     text-decoration: none;
     transition: background 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
@@ -6656,19 +6680,22 @@ footer {
 
 .footer-social-icon svg {
     display: block;
-    width: 22px;                 /* proporcional ao size-[30px] do Figma */
+    width: 22px;
+    /* proporcional ao size-[30px] do Figma */
     height: 22px;
 }
 
 /* ── Wordmark grande ── */
 .footer-wordmark {
-    width: 100%;                 /* w-[1192px] no Figma → full-width responsivo */
+    width: 100%;
+    /* w-[1192px] no Figma → full-width responsivo */
     line-height: 0;
 }
 
 .footer-wordmark img {
     width: 100%;
-    height: auto;                /* mantém ratio 1192×306 do SVG */
+    height: auto;
+    /* mantém ratio 1192×306 do SVG */
     display: block;
 }
 
