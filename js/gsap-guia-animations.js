@@ -20,13 +20,13 @@ function fromNoTransition(selector, fromProps, stProps) {
 // Cancel .reveal CSS animations
 document.querySelectorAll('.reveal').forEach(el => {
   el.style.animation = 'none';
-  el.style.opacity   = '1';
+  el.style.opacity = '1';
 });
 
 // ─── HERO (above fold) ───────────────────────────────────────────────────────
 
 gsap.from('.guia-hero__left', { x: -40, opacity: 0, duration: 0.9, ease: 'power2.out', delay: 0.1 });
-gsap.from('.form-card',       { x: 48,  opacity: 0, duration: 0.9, ease: 'power2.out', delay: 0.3 });
+gsap.from('.form-card', { x: 48, opacity: 0, duration: 0.9, ease: 'power2.out', delay: 0.3 });
 
 // ─── SCROLL ANIMATIONS ───────────────────────────────────────────────────────
 
@@ -35,12 +35,12 @@ window.addEventListener('load', () => {
   // Section heads
   document.querySelectorAll('.section-head').forEach(el => {
     const pill = el.querySelector('.section-pill');
-    const h2   = el.querySelector('h2');
-    const sub  = el.querySelector('.section-subtitle, p');
+    const h2 = el.querySelector('h2');
+    const sub = el.querySelector('.section-subtitle, p');
     const tl = gsap.timeline({ scrollTrigger: { ...ST, trigger: el, start: 'top 84%' } });
-    if (pill) tl.from(pill, { y: 16, opacity: 0, duration: 0.5,  ease: 'power2.out' });
-    if (h2)   tl.from(h2,   { y: 48, opacity: 0, duration: 0.8,  ease: 'power3.out' }, pill ? '-=0.25' : 0);
-    if (sub)  tl.from(sub,  { y: 24, opacity: 0, duration: 0.6,  ease: 'power2.out' }, '-=0.4');
+    if (pill) tl.from(pill, { y: 16, opacity: 0, duration: 0.5, ease: 'power2.out' });
+    if (h2) tl.from(h2, { y: 48, opacity: 0, duration: 0.8, ease: 'power3.out' }, pill ? '-=0.25' : 0);
+    if (sub) tl.from(sub, { y: 24, opacity: 0, duration: 0.6, ease: 'power2.out' }, '-=0.4');
   });
 
   // Pillar cards — transition:all, individual triggers

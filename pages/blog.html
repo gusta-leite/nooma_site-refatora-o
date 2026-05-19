@@ -76,7 +76,10 @@
     <link rel="apple-touch-icon" href="../img/03 Logo Nooma Branco.png" />
     <meta name="theme-color" content="#5856D6" />
     <link rel="stylesheet" href="../style/style.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -115,6 +118,7 @@
       }
 
       .blog-hero .hero-title {
+        font-size: clamp(2.5rem, 7vw, 5.625rem);
         font-weight: 800;
         margin-bottom: var(--space-md);
       }
@@ -182,7 +186,7 @@
 
       .blog-card:hover {
         transform: translateY(-4px);
-        border-color: rgba(88, 86, 214, 0.4);
+        border-color: rgba(79, 105, 196, 0.4);
         box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
       }
 
@@ -554,6 +558,10 @@
       }
 
       @media (max-width: 768px) {
+        .blog-hero .hero-title {
+          font-size: clamp(2rem, 9vw, 3rem);
+        }
+
         .blog-grid {
           grid-template-columns: 1fr;
         }
@@ -637,12 +645,17 @@
         </p>
 
         <div class="blog-categories">
-          <span class="category-tag active">Todos</span>
-          <span class="category-tag">Desenvolvimento</span>
-          <span class="category-tag">Arquitetura</span>
-          <span class="category-tag">IA</span>
-          <span class="category-tag">Cases</span>
-          <span class="category-tag">Gestão</span>
+          <span class="category-tag active" data-filter="todos">Todos</span>
+          <span class="category-tag" data-filter="desenvolvimento"
+            >Desenvolvimento</span
+          >
+          <span class="category-tag" data-filter="arquitetura"
+            >Arquitetura</span
+          >
+          <span class="category-tag" data-filter="ia">IA</span>
+          <span class="category-tag" data-filter="cases">Cases</span>
+          <span class="category-tag" data-filter="gestao">Gestão</span>
+          <span class="category-tag" data-filter="ux">UX</span>
         </div>
       </div>
     </section>
@@ -652,12 +665,12 @@
       <div class="container">
         <div class="blog-grid">
           <!-- Featured Post -->
-          <article class="blog-card featured-post">
-            <div
-              class="blog-card-image blog-dummy dummy-case"
-              aria-hidden="true"
-            >
-              <div class="blog-dummy-symbol">▣</div>
+          <article class="blog-card featured-post" data-category="cases">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/01.webp"
+                alt="Como entregamos um sistema completo em 6 semanas"
+              />
             </div>
             <div class="blog-card-content">
               <div class="blog-card-meta">
@@ -665,7 +678,8 @@
                 <span class="blog-card-date">15 Mar 2025</span>
               </div>
               <h2 class="blog-card-title">
-                <a href="/pages/blog/como-entregamos-sistema-completo-6-semanas.html"
+                <a
+                  href="/pages/blog/como-entregamos-sistema-completo-6-semanas.html"
                   >Como entregamos um sistema completo em 6 semanas (e
                   conseguimos 300 clientes)</a
                 >
@@ -686,12 +700,12 @@
           </article>
 
           <!-- Post 2 -->
-          <article class="blog-card">
-            <div
-              class="blog-card-image blog-dummy dummy-desenvolvimento"
-              aria-hidden="true"
-            >
-              <div class="blog-dummy-symbol">▣</div>
+          <article class="blog-card" data-category="desenvolvimento">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/02.webp"
+                alt="Quanto tempo leva para desenvolver um MVP?"
+              />
             </div>
             <div class="blog-card-content">
               <div class="blog-card-meta">
@@ -719,12 +733,12 @@
           </article>
 
           <!-- Post 3 -->
-          <article class="blog-card">
-            <div
-              class="blog-card-image blog-dummy dummy-gestao"
-              aria-hidden="true"
-            >
-              <div class="blog-dummy-symbol">▣</div>
+          <article class="blog-card" data-category="gestao">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/03.webp"
+                alt="Quanto custa desenvolver um sistema sob medida?"
+              />
             </div>
             <div class="blog-card-content">
               <div class="blog-card-meta">
@@ -750,12 +764,12 @@
           </article>
 
           <!-- Post 4 -->
-          <article class="blog-card">
-            <div
-              class="blog-card-image blog-dummy dummy-arquitetura"
-              aria-hidden="true"
-            >
-              <div class="blog-dummy-symbol">▣</div>
+          <article class="blog-card" data-category="arquitetura">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/04.webp"
+                alt="Sistema genérico vs sob medida: qual escolher?"
+              />
             </div>
             <div class="blog-card-content">
               <div class="blog-card-meta">
@@ -783,9 +797,12 @@
           </article>
 
           <!-- Post 5 -->
-          <article class="blog-card">
-            <div class="blog-card-image blog-dummy dummy-ia" aria-hidden="true">
-              <div class="blog-dummy-symbol">▣</div>
+          <article class="blog-card" data-category="ia">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/05.webp"
+                alt="Como usamos IA para desenvolver 70% mais rápido"
+              />
             </div>
             <div class="blog-card-content">
               <div class="blog-card-meta">
@@ -811,12 +828,12 @@
           </article>
 
           <!-- Post 6 -->
-          <article class="blog-card">
-            <div
-              class="blog-card-image blog-dummy dummy-refactor"
-              aria-hidden="true"
-            >
-              <div class="blog-dummy-symbol">▣</div>
+          <article class="blog-card" data-category="desenvolvimento">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/06.webp"
+                alt="5 sinais de que seu sistema precisa ser refeito"
+              />
             </div>
             <div class="blog-card-content">
               <div class="blog-card-meta">
@@ -837,6 +854,100 @@
               <a
                 class="blog-card-link"
                 href="/pages/blog/5-sinais-sistema-precisa-ser-refeito.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 7 -->
+          <article class="blog-card" data-category="ia">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/07.webp"
+                alt="O que é desenvolvimento AI-Native"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-ia">IA</span>
+                <span class="blog-card-date">18 Mar 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/o-que-e-desenvolvimento-ai-native.html"
+                  >O que é desenvolvimento AI-Native (e por que muda tudo)</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                AI-Native não é sobre usar ChatGPT no dia a dia. É uma mudança
+                fundamental em como software é pensado, construído e evoluído.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/o-que-e-desenvolvimento-ai-native.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 8 -->
+          <article class="blog-card" data-category="gestao">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/08.webp"
+                alt="Por que projetos de software atrasam"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-gestao">Gestão</span>
+                <span class="blog-card-date">05 Abr 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/por-que-projetos-software-atrasam.html"
+                  >Por que projetos de software atrasam (e como evitar)</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                Escopo mal definido, estimativas irreais, comunicação falha. Os
+                projetos atrasam pelos mesmos motivos de sempre — e todos são
+                evitáveis.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/por-que-projetos-software-atrasam.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 9 -->
+          <article class="blog-card" data-category="ux">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/09.webp"
+                alt="Sistema que ninguém usa é dinheiro perdido"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-ux">UX</span>
+                <span class="blog-card-date">22 Abr 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/ux-que-ninguem-usa-e-dinheiro-perdido.html"
+                  >Sistema que ninguém usa é dinheiro perdido: o papel do UX</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                UX não é sobre deixar bonito. É sobre fazer o sistema ser usado.
+                E um sistema que não é usado não gera nenhum valor.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/ux-que-ninguem-usa-e-dinheiro-perdido.html"
               >
                 Ler mais <span>→</span>
               </a>
@@ -873,11 +984,8 @@
     <footer class="footer-new">
       <div class="footer-inner">
         <div class="footer-card">
-
           <div class="footer-top-row">
-
             <div class="footer-left-group">
-
               <nav class="footer-links-col" aria-label="Links do rodapé">
                 <a href="/">Home</a>
                 <a href="/pages/solucoes.html">Soluções</a>
@@ -886,16 +994,19 @@
               </nav>
 
               <div class="footer-contact-col">
-                <p class="footer-copyright">© <span class="current-year">2026</span> NOOMA Digital.</p>
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
                 <div class="footer-contact-block">
                   <p class="footer-contact-title">Contato</p>
-                  <p class="footer-contact-sub">Para oportunidades de carreira:</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
                 </div>
                 <div class="footer-email-tag">
                   <a href="mailto:people@nooma.digital">people@nooma.digital</a>
                 </div>
               </div>
-
             </div>
 
             <div class="footer-social-col">
@@ -906,10 +1017,35 @@
                 rel="noopener noreferrer"
                 aria-label="Instagram da Nooma Digital"
               >
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="2" y="2" width="20" height="20" rx="5.5" stroke="rgba(235,234,234,0.75)" stroke-width="1.7"/>
-                  <circle cx="12" cy="12" r="4.5" stroke="rgba(235,234,234,0.75)" stroke-width="1.7"/>
-                  <circle cx="17.5" cy="6.5" r="1" fill="rgba(235,234,234,0.75)"/>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
                 </svg>
               </a>
               <a
@@ -919,23 +1055,43 @@
                 rel="noopener noreferrer"
                 aria-label="LinkedIn da Nooma Digital"
               >
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="rgba(235,234,234,0.75)" stroke-width="1.7" stroke-linejoin="round"/>
-                  <rect x="2" y="9" width="4" height="13" stroke="rgba(235,234,234,0.75)" stroke-width="1.7" stroke-linejoin="round"/>
-                  <circle cx="4" cy="4" r="2" stroke="rgba(235,234,234,0.75)" stroke-width="1.7"/>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
                 </svg>
               </a>
             </div>
-
           </div>
 
           <div class="footer-wordmark" aria-hidden="true">
-            <img
-              src="../img/logo-nooma.svg"
-              alt="nooma"
-            />
+            <img src="../img/logo-nooma.svg" alt="nooma" />
           </div>
-
         </div>
       </div>
     </footer>
@@ -951,19 +1107,31 @@
             <i class="bi bi-house"></i>
             Página Inicial
           </div>
-          <div class="cmd-item" onclick="window.location.href = '/pages/solucoes.html'">
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
             <i class="bi bi-lightbulb"></i>
             Soluções
           </div>
-          <div class="cmd-item cmd-item--active" onclick="window.location.href = '/pages/blog.html'">
+          <div
+            class="cmd-item cmd-item--active"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
             <i class="bi bi-journals"></i>
             Blog
           </div>
-          <div class="cmd-item" onclick="window.location.href = '/pages/carreiras.html'">
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
             <i class="bi bi-briefcase"></i>
             Carreiras
           </div>
-          <div class="cmd-item" onclick="window.location.href = '/pages/contato.html'">
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
             <i class="bi bi-phone"></i>
             Contato
           </div>
@@ -1662,15 +1830,6 @@
         }
       }
 
-      // Inicializar quando DOM estiver pronto
-      if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", () => {
-          window.modernNav = new ModernNavigation();
-        });
-      } else {
-        window.modernNav = new ModernNavigation();
-      }
-
       (function () {
         const canvas = document.getElementById("dot-grid");
         if (!canvas) return;
@@ -1864,8 +2023,64 @@
         });
       })();
     </script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
     <script src="../js/gsap-blog-animations.js"></script>
+    <script>
+      (function () {
+        const tags = document.querySelectorAll(".category-tag[data-filter]");
+        const cards = document.querySelectorAll(".blog-card[data-category]");
+        const featuredPost = document.querySelector(".featured-post");
+
+        tags.forEach((tag) => {
+          tag.addEventListener("click", () => {
+            tags.forEach((t) => t.classList.remove("active"));
+            tag.classList.add("active");
+
+            const filter = tag.dataset.filter;
+
+            cards.forEach((card) => {
+              const match =
+                filter === "todos" || card.dataset.category === filter;
+              card.style.display = match ? "" : "none";
+            });
+
+            if (featuredPost) {
+              const featuredVisible = featuredPost.style.display !== "none";
+              featuredPost.classList.toggle(
+                "featured-post",
+                featuredVisible && filter === "todos",
+              );
+            }
+          });
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        const trigger = document.querySelector(".cmd-trigger");
+        const palette = document.getElementById("cmdPalette");
+        if (!trigger || !palette) return;
+        trigger.addEventListener("click", () =>
+          palette.classList.toggle("active"),
+        );
+        document.addEventListener("click", (e) => {
+          if (
+            palette.classList.contains("active") &&
+            !palette.contains(e.target) &&
+            !trigger.contains(e.target)
+          )
+            palette.classList.remove("active");
+        });
+        document.addEventListener("keydown", (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+            e.preventDefault();
+            palette.classList.toggle("active");
+          }
+          if (e.key === "Escape") palette.classList.remove("active");
+        });
+      })();
+    </script>
   </body>
 </html>

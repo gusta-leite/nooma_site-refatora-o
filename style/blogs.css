@@ -5116,8 +5116,15 @@ body.modern-nav .navbar {
 }
 
 @keyframes slideDown {
-    from { transform: translateY(-100px); opacity: 0; }
-    to { transform: translateY(0); opacity: 1; }
+    from {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
 
 .cmd-trigger {
@@ -5369,7 +5376,7 @@ body.light-theme .cmd-item:hover {
     --c-indigo: #364da1;
 
     /* Cores legacy preservadas (audience cards, technology category, CTA) */
-    --c-old-blue: #007aff;
+    --c-old-blue: #4F69C4;
     --c-old-purple: #5856d6;
     --c-old-orange: #ff9500;
     --c-old-green: #00d084;
@@ -6741,7 +6748,6 @@ body.article-page {
 }
 
 .article-title {
-    font-family: "Space Grotesk", "Inter", sans-serif !important;
     font-family: var(--font-display);
     font-weight: 700;
     font-size: clamp(2.5rem, 8vw, 90px);
@@ -7241,6 +7247,12 @@ body.article-page {
     --cat-bg: rgba(224, 77, 155, 0.18);
     --cat-border: #e04d9b;
     --cat-text: #e04d9b;
+}
+
+.cat-ux {
+    --cat-bg: rgba(190, 76, 78, 0.18);
+    --cat-border: #BE4C4E;
+    --cat-text: #BE4C4E;
 }
 
 /* ── blog-card-category ────────────────────────────────────────────── */

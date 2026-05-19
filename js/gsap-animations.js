@@ -37,10 +37,10 @@ function fromNoTransition(selector, fromProps, stProps) {
 
 // ─── HERO (above the fold — run immediately, delay-based) ────────────────────
 
-gsap.from('.hero-badge',       { y: -24, opacity: 0, duration: 0.6, ease: 'power2.out', delay: 0.1 });
-gsap.from('.hero-title',       { y: 64,  opacity: 0, duration: 1,   ease: 'power3.out', delay: 0.25 });
-gsap.from('.hero-description', { y: 32,  opacity: 0, duration: 0.8, ease: 'power2.out', delay: 0.5 });
-gsap.from('.metric-pill',      { y: 24,  opacity: 0, scale: 0.92, duration: 0.6, ease: 'back.out(1.6)', stagger: 0.1, delay: 0.65 });
+gsap.from('.hero-badge', { y: -24, opacity: 0, duration: 0.6, ease: 'power2.out', delay: 0.1 });
+gsap.from('.hero-title', { y: 64, opacity: 0, duration: 1, ease: 'power3.out', delay: 0.25 });
+gsap.from('.hero-description', { y: 32, opacity: 0, duration: 0.8, ease: 'power2.out', delay: 0.5 });
+gsap.from('.metric-pill', { y: 24, opacity: 0, scale: 0.92, duration: 0.6, ease: 'back.out(1.6)', stagger: 0.1, delay: 0.65 });
 
 // Buttons have transition:all — disable before GSAP sets initial state
 fromNoTransition('.hero-actions > *',
@@ -60,13 +60,13 @@ window.addEventListener('load', () => {
   // Section headers
   document.querySelectorAll('.section-header-modern, .section-header').forEach((header) => {
     const badge = header.querySelector('.section-badge');
-    const h2    = header.querySelector('h2');
-    const sub   = header.querySelector('.section-subtitle, p');
+    const h2 = header.querySelector('h2');
+    const sub = header.querySelector('.section-subtitle, p');
 
     const tl = gsap.timeline({ scrollTrigger: { ...ST_DEFAULTS, trigger: header, start: 'top 84%' } });
-    if (badge) tl.from(badge, { y: 20, opacity: 0, duration: 0.5,  ease: 'power2.out' });
-    if (h2)    tl.from(h2,    { y: 56, opacity: 0, duration: 0.85, ease: 'power3.out' }, badge ? '-=0.25' : 0);
-    if (sub)   tl.from(sub,   { y: 24, opacity: 0, duration: 0.6,  ease: 'power2.out' }, '-=0.45');
+    if (badge) tl.from(badge, { y: 20, opacity: 0, duration: 0.5, ease: 'power2.out' });
+    if (h2) tl.from(h2, { y: 56, opacity: 0, duration: 0.85, ease: 'power3.out' }, badge ? '-=0.25' : 0);
+    if (sub) tl.from(sub, { y: 24, opacity: 0, duration: 0.6, ease: 'power2.out' }, '-=0.45');
   });
 
   // Case cards — transition:all
@@ -94,12 +94,12 @@ window.addEventListener('load', () => {
   });
 
   // Technology: pinned horizontal scroll + scale (desktop) / carousel (mobile)
-  const techSection  = document.querySelector('.technology');
-  const techBox      = document.querySelector('.tech-stack-sections');
-  const techTrack    = document.querySelector('.tech-scroll-track');
+  const techSection = document.querySelector('.technology');
+  const techBox = document.querySelector('.tech-stack-sections');
+  const techTrack = document.querySelector('.tech-scroll-track');
 
   if (techSection && techBox && techTrack) {
-    const techHeader    = techSection.querySelector('.section-header-modern');
+    const techHeader = techSection.querySelector('.section-header-modern');
     const techPhilosophy = techSection.querySelector('.tech-philosophy');
 
     const getTrackX = () => {
@@ -126,10 +126,10 @@ window.addEventListener('load', () => {
       // Move header up and philosophy down by the same amount so the visual gaps are constant.
       const getGapComp = () => (getFinalScale() - 1) * techBox.offsetHeight / 2;
 
-      tl.to(techTrack,    { x: getTrackX,              ease: 'power1.inOut' });
-      tl.to(techBox,      { scale: getFinalScale,        ease: 'power1.inOut' }, 0);
-      tl.to(techHeader,   { y: () => -getGapComp(),      ease: 'power1.inOut' }, 0);
-      tl.to(techPhilosophy, { y: getGapComp,             ease: 'power1.inOut' }, 0);
+      tl.to(techTrack, { x: getTrackX, ease: 'power1.inOut' });
+      tl.to(techBox, { scale: getFinalScale, ease: 'power1.inOut' }, 0);
+      tl.to(techHeader, { y: () => -getGapComp(), ease: 'power1.inOut' }, 0);
+      tl.to(techPhilosophy, { y: getGapComp, ease: 'power1.inOut' }, 0);
 
       return () => {
         gsap.set([techTrack, techBox, techHeader, techPhilosophy], { clearProps: 'transform' });
@@ -146,7 +146,7 @@ window.addEventListener('load', () => {
   // Audience features header
   gsap.timeline({ scrollTrigger: { ...ST_DEFAULTS, trigger: '.audience-features-header', start: 'top 84%' } })
     .from('.audience-features-header h2', { y: 56, opacity: 0, duration: 0.85, ease: 'power3.out' })
-    .from('.audience-features-header p',  { y: 24, opacity: 0, duration: 0.6,  ease: 'power2.out' }, '-=0.4');
+    .from('.audience-features-header p', { y: 24, opacity: 0, duration: 0.6, ease: 'power2.out' }, '-=0.4');
 
   // Audience cards — transition:all
   fromNoTransition('.audience-card-modern',
@@ -166,8 +166,8 @@ window.addEventListener('load', () => {
   gsap.timeline({ scrollTrigger: { ...ST_DEFAULTS, trigger: '.cta', start: 'top 80%' } })
     .call(() => ctaBtnEls.forEach(el => { el.style.transition = 'none'; }))
     .from('.cta-heading-small', { y: 28, opacity: 0, duration: 0.6, ease: 'power2.out' })
-    .from('.cta-heading-big',   { y: 64, opacity: 0, duration: 0.9, ease: 'power3.out' }, '-=0.3')
-    .from(ctaBtnEls,            { y: 24, opacity: 0, duration: 0.6, ease: 'back.out(1.5)' }, '-=0.4')
+    .from('.cta-heading-big', { y: 64, opacity: 0, duration: 0.9, ease: 'power3.out' }, '-=0.3')
+    .from(ctaBtnEls, { y: 24, opacity: 0, duration: 0.6, ease: 'back.out(1.5)' }, '-=0.4')
     .call(() => ctaBtnEls.forEach(el => el.style.removeProperty('transition')));
 
   // Footer wordmark

@@ -10,7 +10,7 @@ class FormHandler {
     // 📝 Handler principal para formulários
     async handleFormSubmit(event, formType = 'contact') {
         event.preventDefault();
-        
+
         if (this.isSubmitting) return;
         this.isSubmitting = true;
 
@@ -47,7 +47,7 @@ class FormHandler {
             if (response.ok && result.success) {
                 this.showSuccess('✅ Mensagem enviada com sucesso! Entraremos em contato em breve.');
                 form.reset();
-                
+
                 // Analytics (opcional)
                 this.trackConversion(formType, data);
             } else {
@@ -67,7 +67,7 @@ class FormHandler {
     // ✅ Validação de formulários
     validateForm(data, type) {
         const required = ['name', 'email', 'message'];
-        
+
         // Validações específicas por tipo
         if (type === 'career') {
             required.push('area');
@@ -234,9 +234,9 @@ style.textContent = `
 document.head.appendChild(style);
 
 // 💡 Auto-inicialização quando DOM estiver pronto
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     console.log('🚀 Sistema de formulários Nooma Digital carregado!');
-    
+
     // Encontrar e configurar formulários automaticamente
     document.querySelectorAll('form.modern-form').forEach(form => {
         if (!form.onsubmit) {
