@@ -38,27 +38,30 @@
       property="og:image"
       content="https://nooma.digital/img/og-image.png"
     />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://nooma.digital/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://nooma.digital/" />
     <meta
-      property="twitter:title"
+      name="twitter:title"
       content="Nooma Digital | Sistemas Digitais com IA Aceleradora"
     />
     <meta
-      property="twitter:description"
+      name="twitter:description"
       content="Sistemas robustos com IA como acelerador. Resultados reais em menos tempo, sem comprometer qualidade."
     />
     <meta
-      property="twitter:image"
+      name="twitter:image"
       content="https://nooma.digital/img/og-image.png"
     />
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="img/iconooma.ico" />
-    <link rel="apple-touch-icon" href="img/logo-nooma-branco.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png" />
     <link rel="manifest" href="site.webmanifest" />
     <meta name="theme-color" content="#5856D6" />
 
@@ -83,7 +86,7 @@
         "name": "Nooma Digital",
         "alternateName": "NOOMA",
         "url": "https://nooma.digital",
-        "logo": "https://nooma.digital/img/01 Logo Nooma Rosa.png",
+        "logo": "https://nooma.digital/img/logo-nooma.svg",
         "description": "Empresa de desenvolvimento de sistemas digitais robustos com IA como acelerador, focada em resultados reais e arquitetura escalável",
         "areaServed": [
           {
@@ -164,7 +167,7 @@
             />
           </div>
           <h1 class="hero-title">
-            Soluções digitais para<br />
+            Sistemas sob medida para<br />
             <span class="gradient-text">desafios reais de negócio</span>
           </h1>
           <p class="hero-description">
@@ -996,41 +999,26 @@
 
       <div class="cmd-palette" id="cmdPalette">
         <div class="cmd-results">
-          <div
-            class="cmd-item cmd-item--active"
-            onclick="window.location.href = '/'"
-          >
+          <a class="cmd-item cmd-item--active" href="/">
             <i class="bi bi-house"></i>
             Página Inicial
-          </div>
-          <div
-            class="cmd-item"
-            onclick="window.location.href = '/pages/solucoes.html'"
-          >
+          </a>
+          <a class="cmd-item" href="/pages/solucoes.html">
             <i class="bi bi-lightbulb"></i>
             Soluções
-          </div>
-          <div
-            class="cmd-item"
-            onclick="window.location.href = '/pages/blog.html'"
-          >
+          </a>
+          <a class="cmd-item" href="/pages/blog.html">
             <i class="bi bi-journals"></i>
             Blog
-          </div>
-          <div
-            class="cmd-item"
-            onclick="window.location.href = '/pages/carreiras.html'"
-          >
+          </a>
+          <a class="cmd-item" href="/pages/carreiras.html">
             <i class="bi bi-briefcase"></i>
             Carreiras
-          </div>
-          <div
-            class="cmd-item"
-            onclick="window.location.href = '/pages/contato.html'"
-          >
+          </a>
+          <a class="cmd-item" href="/pages/contato.html">
             <i class="bi bi-phone"></i>
             Contato
-          </div>
+          </a>
         </div>
       </div>
     </div>
@@ -1896,11 +1884,11 @@
         });
       })();
     </script>
+    <script src="js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="js/gsap-animations.js"></script>
   </body>
-  <script src="js/app.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
-  <script src="js/gsap-animations.js"></script>
 </html>
