@@ -68,42 +68,63 @@
   <!-- Blog Posts -->
   <url>
     <loc>https://nooma.digital/pages/blog/como-entregamos-sistema-completo-6-semanas.html</loc>
-    <lastmod>2025-03-15</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://nooma.digital/pages/blog/quanto-tempo-desenvolver-mvp.html</loc>
-    <lastmod>2025-03-08</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://nooma.digital/pages/blog/quanto-custa-desenvolver-sistema.html</loc>
-    <lastmod>2025-03-01</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://nooma.digital/pages/blog/sistema-generico-vs-sob-medida.html</loc>
-    <lastmod>2025-02-22</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://nooma.digital/pages/blog/como-ia-acelera-desenvolvimento.html</loc>
-    <lastmod>2025-02-15</lastmod>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://nooma.digital/pages/blog/5-sinais-sistema-precisa-ser-refeito.html</loc>
-    <lastmod>2025-02-08</lastmod>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://nooma.digital/pages/blog/o-que-e-desenvolvimento-ai-native.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://nooma.digital/pages/blog/por-que-projetos-software-atrasam.html</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://nooma.digital/pages/blog/ux-que-ninguem-usa-e-dinheiro-perdido.html</loc>
+    <lastmod>2026-05-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

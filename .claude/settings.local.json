@@ -74,7 +74,11 @@
       "Bash(python --version)",
       "Bash(python -c \"from PIL import Image; print\\('Pillow OK'\\)\")",
       "Bash(where cwebp *)",
-      "Bash(findstr -E \"sucesso|html\")"
+      "Bash(findstr -E \"sucesso|html\")",
+      "mcp__wonder__take_screenshot",
+      "Bash(Get-ChildItem -Recurse -Force)",
+      "Bash(Select-Object -First 50)",
+      "Bash(Format-List FullName)"
     ],
     "deny": [],
     "ask": []
