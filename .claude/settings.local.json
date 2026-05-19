@@ -66,7 +66,15 @@
       "mcp__claude_ai_Figma__get_design_context",
       "mcp__claude_ai_Figma__get_screenshot",
       "mcp__wonder__get_element_code",
-      "mcp__wonder__get_basic_info"
+      "mcp__wonder__get_basic_info",
+      "Bash(python -c ' *)",
+      "Bash(ls /mnt/c/Users/Gusta/OneDrive/Documents/GitHub/nooma_site-refatora-o/img/blog/)",
+      "Read(//mnt/c/Users/Gusta/OneDrive/Documents/GitHub/nooma_site-refatora-o/img/**)",
+      "PowerShell(Get-Command cwebp, magick, ffmpeg -ErrorAction SilentlyContinue)",
+      "Bash(python --version)",
+      "Bash(python -c \"from PIL import Image; print\\('Pillow OK'\\)\")",
+      "Bash(where cwebp *)",
+      "Bash(findstr -E \"sucesso|html\")"
     ],
     "deny": [],
     "ask": []

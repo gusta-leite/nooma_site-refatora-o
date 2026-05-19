@@ -45,11 +45,8 @@ class FormHandler {
             const result = await response.json();
 
             if (response.ok && result.success) {
-                this.showSuccess('✅ Mensagem enviada com sucesso! Entraremos em contato em breve.');
-                form.reset();
-
-                // Analytics (opcional)
                 this.trackConversion(formType, data);
+                window.location.href = '/pages/sucesso.html';
             } else {
                 this.showError(result.message || 'Erro ao enviar mensagem. Tente novamente.');
             }
