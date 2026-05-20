@@ -1,0 +1,1888 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soluções Digitais | Sistemas sob Medida com IA — Nooma</title>
+    <meta
+      name="description"
+      content="Sistemas digitais robustos com IA como acelerador. MVP e validação, sistemas empresariais e integrações sob medida para empresas que levam tecnologia a sério."
+    />
+    <meta
+      name="keywords"
+      content="sistemas sob medida, desenvolvimento com IA, MVP validação, sistemas empresariais, integrações robustas, arquitetura escalável"
+    />
+    <link rel="canonical" href="https://nooma.digital/pages/solucoes.html" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Soluções Digitais | Sistemas sob Medida com IA — Nooma"
+    />
+    <meta
+      property="og:description"
+      content="Sistemas digitais robustos com IA como acelerador. MVP, sistemas empresariais e integrações sob medida."
+    />
+    <meta property="og:url" content="https://nooma.digital/pages/solucoes.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://nooma.digital/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://nooma.digital/pages/solucoes.html" />
+    <meta name="twitter:title" content="Soluções Digitais | Sistemas sob Medida com IA — Nooma" />
+    <meta name="twitter:description" content="Sistemas digitais robustos com IA como acelerador. MVP, sistemas empresariais e integrações sob medida para empresas que levam tecnologia a sério." />
+    <meta name="twitter:image" content="https://nooma.digital/img/og-image.png" />
+
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="theme-color" content="#111111" />
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre MVP e sistema empresarial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MVP é um sistema mínimo viável para validar um conceito com arquitetura preparada para escalar. Sistemas empresariais são aplicações robustas para operações críticas, com arquitetura enterprise-grade, integrações complexas e observabilidade completa. A Nooma entrega ambos, cada um com a profundidade adequada ao momento do negócio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quando devo migrar de uma plataforma low-code para um sistema sob medida?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É hora de migrar quando você enfrenta custos imprevisíveis que escalam com o crescimento, vendor lock-in que limita suas opções, performance insuficiente para volumes altos de dados, integrações com sistemas legados que viram dívida técnica, ou requisitos de compliance (LGPD, ANS, CVM) que a plataforma não suporta."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona o processo de desenvolvimento da Nooma?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nossa metodologia tem 4 etapas: (1) Diagnóstico do negócio — entendemos contexto, processos e objetivos antes de qualquer decisão técnica; (2) Arquitetura e planejamento — projetamos pensando em estabilidade, segurança e crescimento futuro; (3) Desenvolvimento sob medida — cada sistema é construído de acordo com a realidade do negócio; (4) Evolução contínua — acompanhamos com melhorias constantes e suporte técnico responsável."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A Nooma consegue integrar sistemas legados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Conectamos sistemas, dados e serviços de diferentes gerações usando APIs REST, GraphQL, Message Queues, Event-Driven architecture e microserviços distribuídos. A interoperabilidade elimina silos de informação e automatiza fluxos de trabalho sem necessidade de substituir sistemas existentes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanto custa desenvolver um sistema sob medida com a Nooma?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Os projetos começam a partir de R$ 15.000 para sistemas básicos (plano Starter) e a partir de R$ 35.000 para sistemas escaláveis com IA integrada, suporte 24/7 e integrações ilimitadas (plano Crescimento). Projetos enterprise são sob consulta. O investimento varia conforme complexidade, número de módulos e integrações necessárias."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="../style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      /* ============================================
+   NOOMA DIGITAL — REFATORAÇÃO LP
+   Base styles derived from Figma design system
+   ============================================ */
+
+      /* ---------- Fonts ---------- */
+      @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+      /* ---------- Reset ---------- */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+
+      /* ---------- Tokens ---------- */
+      :root {
+        /* Backgrounds */
+        --bg-page: #111111;
+        --bg-card: rgba(255, 255, 255, 0.05);
+        --bg-card-strong: rgba(255, 255, 255, 0.06);
+        --bg-elev: #1c1c1e;
+        --bg-elev-2: #2c2c2e;
+        --bg-table: #1c1c1e;
+
+        /* Text */
+        --text: #ebeaea;
+        --text-strong: rgba(255, 255, 255, 0.95);
+        --text-soft: rgba(255, 255, 255, 0.8);
+        --text-mute: rgba(255, 255, 255, 0.8);
+        --text-dim: rgba(255, 255, 255, 0.6);
+        --text-faint: rgba(255, 255, 255, 0.5);
+        --text-fade: rgba(255, 255, 255, 0.4);
+
+        /* Brand accents */
+        --pink: #d32583; /* primary brand */
+        --pink-bright: #e04d9b; /* card accent */
+        --blue-deep: #364da1; /* gradient end */
+        --blue: #4f69c4; /* card accent */
+        --purple: #9f4cbe; /* card accent */
+        --green: #b1be4c; /* card accent */
+        --mint: #4cbe6a; /* audience/success */
+        --red: #be4c4e; /* warnings (case page) */
+        --legacy-blue: #007aff; /* footer logo, legacy */
+
+        /* Borders */
+        --border-soft: rgba(255, 255, 255, 0.08);
+        --border: rgba(255, 255, 255, 0.1);
+        --border-strong: rgba(255, 255, 255, 0.15);
+
+        /* Glass surfaces */
+        --glass: rgba(255, 255, 255, 0.05);
+        --glass-2: rgba(255, 255, 255, 0.06);
+
+        /* Gradients */
+        --grad-primary: linear-gradient(90deg, #d32583 0%, #364da1 80%);
+        --grad-hero-text: linear-gradient(90deg, #364da1 0%, #d32583 100%);
+        --grad-mesh:
+          radial-gradient(
+            circle at 20% 80%,
+            rgba(0, 122, 255, 0.1) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 80% 20%,
+            rgba(88, 86, 214, 0.1) 0%,
+            transparent 50%
+          );
+
+        /* Radii */
+        --r-xs: 6px;
+        --r-sm: 8px;
+        --r-md: 12px;
+        --r-lg: 14px;
+        --r-xl: 16px;
+        --r-2xl: 20px;
+        --r-3xl: 24px;
+        --r-pill: 32px;
+
+        /* Transition */
+        --t: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        --t-slow: 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* ---------- Body ---------- */
+      body {
+        font-family: "Nunito Sans", system-ui, sans-serif;
+        background-color: var(--bg-page);
+        background-image: var(--grad-mesh);
+        background-attachment: fixed;
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+        border: 0;
+        background: none;
+        color: inherit;
+      }
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      ul {
+        list-style: none;
+      }
+
+      /* ---------- Layout ---------- */
+      .container {
+        width: 90%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+      .shell {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 32px;
+      }
+
+      /* ---------- Navbar ---------- */
+      .navbar {
+        background: var(--glass);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        border-bottom: 1px solid var(--border);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .navbar .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem 2rem;
+        height: 80px;
+      }
+      .nav-brand a {
+        display: inline-block;
+        text-decoration: none;
+      }
+      .nav-brand img {
+        height: 40px;
+        width: auto;
+        object-fit: contain;
+        display: block;
+      }
+      .nav-menu {
+        display: flex;
+        list-style: none;
+        align-items: center;
+        gap: 2rem;
+      }
+      .nav-menu a {
+        color: var(--text-soft);
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        letter-spacing: -0.01em;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+      }
+      .nav-menu a:hover {
+        color: var(--text);
+        background: var(--glass);
+      }
+      .btn-contact {
+        background: linear-gradient(135deg, #007aff 0%, #5856d6 100%);
+        color: white !important;
+        padding: 1rem 2rem;
+        border-radius: 24px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+      }
+      .btn-contact:hover {
+        background: linear-gradient(135deg, #66b2ff 0%, #5856d6 100%);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 40px rgba(0, 0, 0, 0.25);
+      }
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+      }
+      .hamburger span {
+        width: 25px;
+        height: 3px;
+        background: var(--text);
+        margin: 3px 0;
+        transition: 0.3s;
+        border-radius: 2px;
+      }
+      @media (max-width: 768px) {
+        .hamburger {
+          display: flex;
+        }
+        .nav-menu {
+          display: none;
+          position: fixed;
+          left: 0;
+          top: 80px;
+          flex-direction: column;
+          background: rgba(0, 0, 0, 0.95);
+          width: 100%;
+          text-align: center;
+          padding: 2rem 0;
+          border-top: 1px solid var(--border);
+          backdrop-filter: blur(24px);
+        }
+        .nav-menu.active {
+          display: flex;
+        }
+      }
+      .section {
+        padding: 8px 32px;
+      }
+      .section--hero {
+        padding: 48px 32px;
+      }
+      .section--cta-wrap {
+        padding: 0px 32px;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 48px 32px;
+        text-align: center;
+        position: relative;
+        transform: none !important;
+      }
+      .hero__badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-3xl);
+        padding: 12px 24px;
+      }
+      .hero__badge img {
+        height: 40px;
+        width: auto;
+      }
+      .hero__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(40px, 6.2vw, 90px);
+        line-height: 0.95;
+        letter-spacing: -1.8px;
+        color: var(--text);
+        max-width: 1380px;
+      }
+      .hero__title .grad {
+        background: var(--grad-hero-text);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-mute);
+        max-width: 902px;
+        letter-spacing: -0.18px;
+      }
+      .hero__metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+      }
+      .metric-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 16px;
+        min-width: 215px;
+        font-size: 12px;
+        font-family: "Space Grotesk", sans-serif;
+      }
+      .metric-pill__val {
+        color: var(--pink);
+        font-weight: 500;
+      }
+      .metric-pill__lbl {
+        color: rgba(235, 234, 234, 0.9);
+      }
+      .hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+        max-width: 670px;
+        width: 100%;
+      }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 24px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        border-radius: 8px;
+        transition: var(--t);
+        white-space: nowrap;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+        flex: 1 0 0;
+        min-width: 280px;
+        height: 51px;
+        color: var(--text);
+      }
+      .btn--primary {
+        background: var(--grad-primary);
+        box-shadow: 0 8px 28px rgba(211, 37, 131, 0.24);
+      }
+      .btn--primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 36px rgba(211, 37, 131, 0.38);
+      }
+      .btn--secondary {
+        background: var(--glass);
+        border: 1px solid var(--border-strong);
+      }
+      .btn--secondary:hover {
+        background: var(--glass-2);
+        border-color: rgba(235, 234, 234, 0.25);
+      }
+      .btn--solid-light {
+        background: var(--text);
+        color: var(--pink);
+        flex: 0 0 auto;
+        min-width: auto;
+      }
+      .btn--solid-light:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(235, 234, 234, 0.2);
+      }
+      .btn--ghost-light {
+        background: transparent;
+        border: 1px solid var(--text);
+        flex: 0 0 auto;
+        min-width: auto;
+      }
+      .btn--ghost-light:hover {
+        background: rgba(235, 234, 234, 0.08);
+      }
+
+      /* ---------- Section Header ---------- */
+      .section-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+        max-width: 1238px;
+        margin: 0 auto;
+      }
+      .section-head--narrow {
+        max-width: 800px;
+      }
+      .section-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-pill);
+        padding: 4px 12px;
+        height: 28px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        color: var(--pink);
+        font-size: 12px;
+        line-height: 0.95;
+      }
+      .section-title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(30px, 3.6vw, 42px);
+        line-height: 1.18;
+        letter-spacing: -0.63px;
+        color: var(--text);
+        max-width: 1238px;
+      }
+      .section-subtitle {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 16px;
+        line-height: 28px;
+        color: var(--text-mute);
+        letter-spacing: -0.16px;
+        max-width: 720px;
+      }
+
+      /* ---------- Grid wrappers ---------- */
+      .grid-4-1320 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .grid-3-1320 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .grid-2-1318 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        max-width: 1318px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      /* ---------- Solution Cards (used in solucoes & home-style) ---------- */
+      .solution-card {
+        background: var(--bg-card-strong);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-2xl);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: var(--t);
+      }
+      .solution-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .solution-card__image {
+        height: 180px;
+        border-radius: var(--r-2xl) var(--r-2xl) 0 0;
+        overflow: hidden;
+      }
+      .solution-card__image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .solution-card__symbol {
+        height: 80px;
+        width: 360px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-2xl);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        color: var(--text);
+        font-size: 40px;
+      }
+      .solution-card__body {
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .solution-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--text);
+      }
+      .solution-card__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+      }
+      .solution-card__features {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .solution-card__feature {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .solution-card__check {
+        width: 20px;
+        height: 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-xs);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 12px;
+        flex-shrink: 0;
+      }
+      .solution-card__feature span {
+        font-size: 14px;
+        color: var(--text-soft);
+      }
+      .solution-card__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        background: var(--glass-2);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 14px;
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 500;
+        font-size: 13px;
+        color: var(--text-soft);
+      }
+      .solution-card__cta {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        transition: var(--t);
+      }
+      .solution-card__cta:hover {
+        transform: translateX(4px);
+      }
+
+      /* Color variants (header tint + symbol bg + check + cta) */
+      .sc--blue .solution-card__image {
+        background: rgba(79, 105, 196, 0.4);
+      }
+      .sc--blue .solution-card__symbol {
+        background: var(--blue);
+      }
+      .sc--blue .solution-card__check {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .sc--blue .solution-card__cta {
+        color: var(--blue);
+      }
+
+      .sc--purple .solution-card__image {
+        background: rgba(159, 76, 190, 0.4);
+      }
+      .sc--purple .solution-card__symbol {
+        background: var(--purple);
+      }
+      .sc--purple .solution-card__check {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .sc--purple .solution-card__cta {
+        color: var(--purple);
+      }
+
+      .sc--pink .solution-card__image {
+        background: rgba(224, 77, 155, 0.4);
+      }
+      .sc--pink .solution-card__symbol {
+        background: var(--pink-bright);
+      }
+      .sc--pink .solution-card__check {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .sc--pink .solution-card__cta {
+        color: var(--pink-bright);
+      }
+
+      .sc--green .solution-card__image {
+        background: rgba(177, 190, 76, 0.4);
+      }
+      .sc--green .solution-card__symbol {
+        background: var(--green);
+      }
+      .sc--green .solution-card__check {
+        background: rgba(177, 190, 76, 0.18);
+        border: 1px solid rgba(177, 190, 76, 0.4);
+        color: var(--green);
+      }
+      .sc--green .solution-card__cta {
+        color: var(--green);
+      }
+
+      /* ---------- Pillar Cards (How We Work) ---------- */
+      .pillar-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-xl);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: var(--t);
+      }
+      .pillar-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .pillar-card__icon {
+        width: 100%;
+        height: 56px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-lg);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+      }
+      .pillar-card__icon--small {
+        width: 100px;
+      }
+      .pillar-card__icon--square {
+        width: 56px;
+      }
+      .pillar-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        color: var(--text);
+        line-height: 24px;
+      }
+      .pillar-card__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+        letter-spacing: -0.14px;
+      }
+      .pic--blue {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .pic--purple {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .pic--pink {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .pic--green {
+        background: rgba(177, 190, 76, 0.18);
+        border: 1px solid rgba(177, 190, 76, 0.4);
+        color: var(--green);
+      }
+      .pic--mint {
+        background: rgba(76, 190, 106, 0.18);
+        border: 1px solid rgba(76, 190, 106, 0.4);
+        color: var(--mint);
+      }
+
+      /* ---------- Migration Steps (Low-Code Guide) ---------- */
+      .migration-steps {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        max-width: 1318px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .migration-step {
+        background: rgba(28, 28, 30, 0.6);
+        border: 1px solid var(--border-soft);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 28px;
+        gap: 32px;
+        overflow: hidden;
+        transition: var(--t);
+      }
+      .migration-step:hover {
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .migration-step__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--text);
+        min-width: 228px;
+        flex-shrink: 0;
+      }
+      .migration-step__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+        flex: 1;
+        max-width: 450px;
+      }
+      .migration-step__num {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 80px;
+        color: var(--text);
+        line-height: 1;
+        min-width: 100px;
+        text-align: right;
+        flex-shrink: 0;
+      }
+
+      /* ---------- CTA Section ---------- */
+      .cta-wrap {
+        padding: 46px 32px;
+        display: flex;
+        justify-content: center;
+      }
+      .cta-card {
+        background: rgba(79, 105, 196, 0.12);
+        border: 1px solid var(--blue);
+        border-radius: var(--r-3xl);
+        padding: 46px 64px;
+        width: 100%;
+        max-width: 1320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        text-align: center;
+      }
+      .cta-card--pink {
+        background: rgba(224, 77, 155, 0.12);
+        border-color: var(--pink-bright);
+      }
+      .cta-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(24px, 3vw, 36px);
+        line-height: 1.28;
+        letter-spacing: -0.36px;
+        color: var(--text);
+        max-width: 962px;
+      }
+      .cta-card__desc {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-soft);
+        max-width: 700px;
+      }
+      .cta-card .btn {
+        flex: 0 0 auto;
+        min-width: auto;
+        padding: 12px 24px;
+      }
+      .cta-card__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+      }
+
+      /* ---------- Footer ---------- */
+      .footer {
+        background: #1c1c1e;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 6rem 0 2rem;
+        margin-top: 6rem;
+        position: relative;
+        z-index: 1;
+      }
+      .footer .container {
+        width: 90%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+      .footer-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 2rem;
+        margin-bottom: 2rem;
+      }
+      .footer-section h3,
+      .footer-section h4 {
+        margin-bottom: 1rem;
+        color: var(--text);
+      }
+      .footer-section ul {
+        list-style: none;
+      }
+      .footer-section a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .footer-section a:hover {
+        color: white;
+      }
+      .footer-section p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      .footer-bottom {
+        text-align: center;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.5);
+      }
+      @media (max-width: 768px) {
+        .footer-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+      }
+
+      /* ---------- Dot Mesh ---------- */
+      #dot-grid {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 0;
+        pointer-events: none;
+      }
+      nav,
+      main,
+      .footer {
+        position: relative;
+        z-index: 1;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 1080px) {
+        .grid-4-1320 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-3-1320 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-2-1318 {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 760px) {
+        .topnav__menu {
+          display: none;
+        }
+        .topnav__burger {
+          display: flex;
+        }
+        .grid-4-1320,
+        .grid-3-1320 {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 80px 16px 48px;
+          gap: 24px;
+        }
+        .hero__title {
+          letter-spacing: -1px;
+        }
+        .section,
+        .section--hero,
+        .cta-wrap {
+          padding: 1rem 32px;
+        }
+        .cta-card {
+          padding: 32px 24px;
+        }
+        .footer {
+          padding: 40px 16px;
+        }
+        .footer__cols {
+          gap: 32px;
+        }
+        .btn {
+          min-width: auto;
+        }
+        .migration-step {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 12px;
+        }
+        .migration-step__num {
+          font-size: 48px;
+          align-self: flex-end;
+        }
+        .migration-step__title {
+          min-width: unset;
+        }
+      }
+
+      /* ---------- Animations ---------- */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .reveal {
+        opacity: 0;
+        animation: fadeUp 0.75s ease forwards;
+      }
+      .reveal.d1 {
+        animation-delay: 0.06s;
+      }
+      .reveal.d2 {
+        animation-delay: 0.12s;
+      }
+      .reveal.d3 {
+        animation-delay: 0.18s;
+      }
+      .reveal.d4 {
+        animation-delay: 0.24s;
+      }
+      .reveal.d5 {
+        animation-delay: 0.3s;
+      }
+      .reveal.d6 {
+        animation-delay: 0.36s;
+      }
+    </style>
+
+    <style>
+      /* Page-specific: Solucoes */
+      .solucoes-grid {
+        max-width: 1318px;
+        width: 100%;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      @media (max-width: 1080px) {
+        .solucoes-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Comparison Table */
+      .compare {
+        background: var(--bg-table);
+        border: 1px solid var(--border);
+        border-radius: var(--r-xl);
+        overflow: hidden;
+        max-width: 1128px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .compare__row {
+        display: grid;
+        grid-template-columns: 340px 380px 1fr;
+        border-bottom: 1px solid var(--border-soft);
+      }
+      .compare__row:last-child {
+        border-bottom: 0;
+      }
+      .compare__row--head {
+        background: rgba(79, 105, 196, 0.12);
+      }
+      .compare__cell {
+        padding: 18px 24px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+      }
+      .compare__cell--label {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 600;
+        color: var(--text-strong);
+      }
+      .compare__cell--val {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 400;
+        color: rgba(235, 234, 234, 0.7);
+      }
+      .compare__row--head .compare__cell {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+      }
+      .compare__row--head .compare__cell--label {
+        color: rgba(235, 234, 234, 0.9);
+      }
+      .compare__row--head .compare__cell:nth-child(2) {
+        color: var(--blue);
+      }
+      .compare__row--head .compare__cell:nth-child(3) {
+        color: var(--pink);
+      }
+      @media (max-width: 760px) {
+        .compare__row {
+          grid-template-columns: 1fr;
+        }
+        .compare__cell {
+          height: auto;
+          padding: 12px 18px;
+        }
+        .compare__row {
+          padding: 8px 0;
+        }
+        .compare__row--head {
+          display: none;
+        }
+        .compare__row {
+          position: relative;
+        }
+        .compare__cell--label::before {
+          content: "";
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Dot Mesh Background -->
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero section--hero">
+        <div class="hero__badge reveal d1">
+          <img src="../img/logo-nooma-branco.svg" alt="Nooma Digital" />
+        </div>
+        <h1 class="hero__title reveal d2">
+          Soluções digitais para<br />
+          <span class="">diferentes momentos do negócio</span>
+        </h1>
+        <p class="hero__desc reveal d3">
+          Desde MVP para validação até sistemas empresariais robustos.
+          Construímos soluções sob medida com arquitetura sólida, pensadas para
+          escalar e evoluir junto com seu negócio.
+        </p>
+        <div class="hero__metrics reveal d4">
+          <div class="metric-pill">
+            <span class="metric-pill__val">MVP</span
+            ><span class="metric-pill__lbl">&amp; validação</span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-pill__val">Sistemas</span
+            ><span class="metric-pill__lbl">empresariais</span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-pill__val">Integrações</span
+            ><span class="metric-pill__lbl">robustas</span>
+          </div>
+        </div>
+        <div class="hero__actions reveal d5">
+          <a href="/pages/contato.html" class="btn btn--primary"
+            >Falar com um especialista</a
+          >
+          <a href="/pages/case-6-semanas.html" class="btn btn--secondary"
+            >Ver como trabalhamos</a
+          >
+        </div>
+      </section>
+
+      <!-- SOLUTIONS GRID -->
+      <section class="section" id="solucoes">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head section-head--narrow reveal">
+            <span class="section-pill">Nossas Soluções</span>
+            <h2 class="section-title">O que desenvolvemos para seu negócio</h2>
+            <p class="section-subtitle">
+              Soluções digitais pensadas para diferentes momentos e necessidades
+            </p>
+          </div>
+
+          <div class="solucoes-grid">
+            <!-- MVP e Validação -->
+            <article class="solution-card sc--blue reveal d1">
+              <div class="solution-card__image">
+                <img src="../img/soluções/01.webp" alt="MVP e Validação" />
+              </div>
+              <div class="solution-card__body">
+                <h3 class="solution-card__title">MVP e Validação</h3>
+                <p class="solution-card__desc">
+                  Sistemas mínimos viáveis com arquitetura sólida desde o
+                  início. Valide seu conceito sem comprometer a capacidade de
+                  evolução.
+                </p>
+                <ul class="solution-card__features">
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Arquitetura preparada para escala</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Autenticação e segurança essenciais</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>UX pensada para uso real</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Deploy e infraestrutura robusta</span>
+                  </li>
+                </ul>
+                <div class="solution-card__tags">
+                  <span class="tag">Validação</span>
+                  <span class="tag">Escalabilidade</span>
+                  <span class="tag">Governança</span>
+                </div>
+                <a href="/pages/contato.html" class="solution-card__cta"
+                  >Conversar sobre MVP →</a
+                >
+              </div>
+            </article>
+
+            <!-- Sistemas Empresariais -->
+            <article class="solution-card sc--purple reveal d2">
+              <div class="solution-card__image">
+                <img src="../img/soluções/02.webp" alt="Sistemas Empresariais" />
+              </div>
+              <div class="solution-card__body">
+                <h3 class="solution-card__title">Sistemas Empresariais</h3>
+                <p class="solution-card__desc">
+                  Aplicações robustas para operações críticas. Arquitetura
+                  enterprise-grade, integrações complexas e observabilidade
+                  completa.
+                </p>
+                <ul class="solution-card__features">
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Arquitetura modular e escalável</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Integrações com sistemas legados</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Performance otimizada</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Monitoramento avançado</span>
+                  </li>
+                </ul>
+                <div class="solution-card__tags">
+                  <span class="tag">Enterprise</span>
+                  <span class="tag">Confiabilidade</span>
+                  <span class="tag">Observabilidade</span>
+                </div>
+                <a href="/pages/contato.html" class="solution-card__cta"
+                  >Discutir necessidades →</a
+                >
+              </div>
+            </article>
+
+            <!-- Integrações entre Sistemas -->
+            <article class="solution-card sc--pink reveal d3">
+              <div class="solution-card__image">
+                <img
+                  src="../img/soluções/03.webp"
+                  alt="Integrações entre Sistemas"
+                />
+              </div>
+              <div class="solution-card__body">
+                <h3 class="solution-card__title">Integrações entre Sistemas</h3>
+                <p class="solution-card__desc">
+                  Conectamos sistemas, dados e serviços para garantir eficiência
+                  e fluidez operacional entre diferentes plataformas.
+                </p>
+                <ul class="solution-card__features">
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>APIs REST e GraphQL</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Message Queues e Event-Driven</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Microserviços distribuídos</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Sincronização de dados</span>
+                  </li>
+                </ul>
+                <div class="solution-card__tags">
+                  <span class="tag">APIs</span>
+                  <span class="tag">Microserviços</span>
+                  <span class="tag">Event-Driven</span>
+                </div>
+                <a href="/pages/contato.html" class="solution-card__cta"
+                  >Falar sobre integrações →</a
+                >
+              </div>
+            </article>
+
+            <!-- Modernização -->
+            <article class="solution-card sc--green reveal d4">
+              <div class="solution-card__image">
+                <img src="../img/soluções/04.webp" alt="Modernização" />
+              </div>
+              <div class="solution-card__body">
+                <h3 class="solution-card__title">Modernização</h3>
+                <p class="solution-card__desc">
+                  Análise, reestruturação e evolução de sistemas existentes para
+                  melhorar performance, segurança e escalabilidade.
+                </p>
+                <ul class="solution-card__features">
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Audit de arquitetura atual</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Refatoração e otimização</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Migração para cloud</span>
+                  </li>
+                  <li class="solution-card__feature">
+                    <span class="solution-card__check">✓</span
+                    ><span>Implementação de DevOps</span>
+                  </li>
+                </ul>
+                <div class="solution-card__tags">
+                  <span class="tag">Modernização</span>
+                  <span class="tag">Cloud</span>
+                  <span class="tag">DevOps</span>
+                </div>
+                <a href="/pages/contato.html" class="solution-card__cta"
+                  >Avaliar sistema →</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPARISON SECTION -->
+      <section class="section" id="comparacao">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head section-head--narrow reveal">
+            <span class="section-pill">Comparação</span>
+            <h2 class="section-title">Abordagens para diferentes momentos</h2>
+            <p class="section-subtitle">
+              Cada projeto tem suas características e necessidades específicas
+            </p>
+          </div>
+
+          <div class="compare reveal d1">
+            <div class="compare__row compare__row--head">
+              <div class="compare__cell compare__cell--label">
+                Características
+              </div>
+              <div class="compare__cell">MVP e Validação</div>
+              <div class="compare__cell">Sistemas Completos</div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Complexidade</div>
+              <div class="compare__cell compare__cell--val">
+                Validar conceito e usabilidade
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Operações críticas e escala
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Arquitetura</div>
+              <div class="compare__cell compare__cell--val">
+                Sólida com capacidade de evolução
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Enterprise-grade e alta disponibilidade
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Governança</div>
+              <div class="compare__cell compare__cell--val">
+                Controles essenciais
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Controle avançado de acesso e auditoria
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Segurança</div>
+              <div class="compare__cell compare__cell--val">
+                Padrões essenciais
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Compliance e criptografia
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Usabilidade</div>
+              <div class="compare__cell compare__cell--val">
+                Interfaces intuitivas
+              </div>
+              <div class="compare__cell compare__cell--val">
+                UX otimizada para produção
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Integrações</div>
+              <div class="compare__cell compare__cell--val">
+                APIs essenciais
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Sistemas complexos
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">
+                Monitoramento
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Métricas básicas
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Observabilidade completa
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">
+                Escalabilidade
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Preparado para crescer
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Enterprise-scale desde o início
+              </div>
+            </div>
+            <div class="compare__row">
+              <div class="compare__cell compare__cell--label">Evolução</div>
+              <div class="compare__cell compare__cell--val">
+                Manutenção responsável
+              </div>
+              <div class="compare__cell compare__cell--val">
+                Roadmap estratégico + SLA
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOW-CODE MIGRATION GUIDE -->
+      <section class="section" id="migracao-low-code">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head section-head--narrow reveal">
+            <span class="section-pill">Guia de Migração Low-Code</span>
+            <h2 class="section-title">Quando o Low-Code já não é suficiente</h2>
+            <p class="section-subtitle">
+              Plataformas no-code e low-code são ótimas para começar. Mas quando
+              o negócio cresce, os limites aparecem — e caro.
+            </p>
+          </div>
+
+          <div class="grid-3-1320">
+            <article class="pillar-card reveal d1">
+              <div class="pillar-card__icon pillar-card__icon--small pic--pink">
+                <i class="bi bi-cash-stack"></i>
+              </div>
+              <h3 class="pillar-card__title">Custos que escalam</h3>
+              <p class="pillar-card__desc">
+                Pricing por usuário e por recurso tornam o custo imprevisível. À
+                medida que a empresa cresce, a conta explode.
+              </p>
+            </article>
+            <article class="pillar-card reveal d2">
+              <div class="pillar-card__icon pillar-card__icon--small pic--pink">
+                <i class="bi bi-lock"></i>
+              </div>
+              <h3 class="pillar-card__title">Vendor lock-in</h3>
+              <p class="pillar-card__desc">
+                Seus dados e processos ficam presos na plataforma. Migrar se
+                torna cada vez mais caro e arriscado.
+              </p>
+            </article>
+            <article class="pillar-card reveal d3">
+              <div class="pillar-card__icon pillar-card__icon--small pic--pink">
+                <i class="bi bi-hand-thumbs-down"></i>
+              </div>
+              <h3 class="pillar-card__title">Performance limitada</h3>
+              <p class="pillar-card__desc">
+                Para volumes altos de dados ou operações complexas, plataformas
+                low-code simplesmente não performam.
+              </p>
+            </article>
+          </div>
+
+          <div class="grid-3-1320">
+            <article class="pillar-card reveal d1">
+              <div class="pillar-card__icon pillar-card__icon--small pic--pink">
+                <i class="bi bi-bug"></i>
+              </div>
+              <h3 class="pillar-card__title">Integrações quebradas</h3>
+              <p class="pillar-card__desc">
+                Conectar sistemas legados ou APIs específicas do setor exige
+                gambiarras que viram dívida técnica.
+              </p>
+            </article>
+            <article class="pillar-card reveal d2">
+              <div class="pillar-card__icon pillar-card__icon--small pic--pink">
+                <i class="bi bi-node-minus"></i>
+              </div>
+              <h3 class="pillar-card__title">Compliance impossível</h3>
+              <p class="pillar-card__desc">
+                Regulatórios setoriais (LGPD, ANS, CVM) frequentemente exigem
+                controle sobre infraestrutura que o low-code não oferece.
+              </p>
+            </article>
+            <article class="pillar-card reveal d3">
+              <div class="pillar-card__icon pillar-card__icon--small pic--pink">
+                <i class="bi bi-eye-slash"></i>
+              </div>
+              <h3 class="pillar-card__title">Customização limitada</h3>
+              <p class="pillar-card__desc">
+                Quando o processo de negócio é único, forçar ele em templates
+                genéricos cria mais problemas que soluções.
+              </p>
+            </article>
+          </div>
+
+          <div class="section-head section-head--narrow reveal">
+            <span class="section-pill">A Solução Nooma</span>
+            <h2 class="section-title">Migração guiada, zero downtime</h2>
+          </div>
+
+          <div class="migration-steps">
+            <div class="migration-step reveal d1">
+              <h3 class="migration-step__title">Diagnóstico completo</h3>
+              <p class="migration-step__desc">
+                Mapeamos todos os processos, integrações e dados da sua
+                plataforma atual. Identificamos riscos e oportunidades.
+              </p>
+              <span class="migration-step__num">01</span>
+            </div>
+            <div class="migration-step reveal d2">
+              <h3 class="migration-step__title">Arquitetura sob medida</h3>
+              <p class="migration-step__desc">
+                Projetamos a nova arquitetura considerando escalabilidade,
+                performance e os requisitos específicos do seu negócio.
+              </p>
+              <span class="migration-step__num">02</span>
+            </div>
+            <div class="migration-step reveal d3">
+              <h3 class="migration-step__title">Migração incremental</h3>
+              <p class="migration-step__desc">
+                Migramos por módulos, mantendo sistemas em paralelo. Zero
+                downtime para a operação durante a transição.
+              </p>
+              <span class="migration-step__num">03</span>
+            </div>
+            <div class="migration-step reveal d4">
+              <h3 class="migration-step__title">Go-live e suporte</h3>
+              <p class="migration-step__desc">
+                Acompanhamos o lançamento de perto e oferecemos suporte dedicado
+                nos primeiros 90 dias após a migração.
+              </p>
+              <span class="migration-step__num">04</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW WE WORK -->
+      <section class="section" id="como-trabalhamos">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head reveal">
+            <span class="section-pill">Como Trabalhamos</span>
+            <h2 class="section-title">
+              Nossa metodologia para construir soluções confiáveis
+            </h2>
+            <p class="section-subtitle">
+              Nossa metodologia em 4 etapas fundamentais
+            </p>
+          </div>
+
+          <div class="grid-4-1320">
+            <article class="pillar-card reveal d1">
+              <div class="pillar-card__icon pic--blue">
+                <i class="bi bi-kanban"></i>
+              </div>
+              <h3 class="pillar-card__title">Diagnóstico do negócio</h3>
+              <p class="pillar-card__desc">
+                Compreendemos o contexto, processos e objetivos antes de
+                qualquer decisão técnica.
+              </p>
+            </article>
+            <article class="pillar-card reveal d2">
+              <div class="pillar-card__icon pic--purple">
+                <i class="bi bi-database-add"></i>
+              </div>
+              <h3 class="pillar-card__title">Arquitetura e planejamento</h3>
+              <p class="pillar-card__desc">
+                Projetamos soluções pensando em estabilidade, segurança,
+                integrações e crescimento futuro.
+              </p>
+            </article>
+            <article class="pillar-card reveal d3">
+              <div class="pillar-card__icon pic--pink">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h3 class="pillar-card__title">Desenvolvimento sob medida</h3>
+              <p class="pillar-card__desc">
+                Cada sistema é construído de acordo com a realidade do negócio,
+                sem soluções genéricas.
+              </p>
+            </article>
+            <article class="pillar-card reveal d4">
+              <div class="pillar-card__icon pic--green">
+                <i class="bi bi-rocket-takeoff"></i>
+              </div>
+              <h3 class="pillar-card__title">Evolução contínua</h3>
+              <p class="pillar-card__desc">
+                Acompanhamos a evolução do sistema com melhorias constantes,
+                ajustes e suporte técnico responsável.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta-wrap" id="contato">
+        <div class="cta-card reveal">
+          <h2 class="cta-card__title">
+            Precisa de um sistema confiável para sustentar o crescimento do seu
+            negócio?
+          </h2>
+          <a
+            href="/pages/contato.html"
+            class="btn btn--primary"
+            style="flex: 0 0 auto; min-width: auto; padding: 12px 24px"
+            >Entrar em contato</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <div class="footer-top-row">
+            <div class="footer-left-group">
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
+                </div>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="../img/logo-nooma.svg" alt="nooma" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
+      <div class="cmd-palette" id="cmdPalette">
+        <div class="cmd-results">
+          <div class="cmd-item" onclick="window.location.href = '/'">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </div>
+          <div
+            class="cmd-item cmd-item--active"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
+            <i class="bi bi-journals"></i>
+            Blog
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
+            <i class="bi bi-phone"></i>
+            Contato
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="../js/gsap-solucoes-animations.js"></script>
+  </body>
+</html>

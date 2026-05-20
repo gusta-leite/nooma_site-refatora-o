@@ -1,0 +1,1888 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato | Vamos Conversar Sobre Seu Desafio — Nooma</title>
+    <meta
+      name="description"
+      content="Converse com especialistas em sistemas digitais robustos. Desenvolvemos soluções sob medida para empresas que precisam de tecnologia confiável, escalável e bem arquitetada."
+    />
+    <meta
+      name="keywords"
+      content="contato nooma, orçamento sistema, desenvolvimento sob medida, consultoria tecnologia, software empresarial, sistema personalizado"
+    />
+    <link rel="canonical" href="https://nooma.digital/pages/contato.html" />
+
+    <meta
+      property="og:title"
+      content="Contato | Vamos Conversar Sobre Seu Desafio — Nooma"
+    />
+    <meta
+      property="og:description"
+      content="Converse com especialistas em sistemas digitais robustos."
+    />
+    <meta property="og:url" content="https://nooma.digital/pages/contato.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://nooma.digital/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://nooma.digital/pages/contato.html" />
+    <meta name="twitter:title" content="Contato | Vamos Conversar Sobre Seu Desafio — Nooma" />
+    <meta name="twitter:description" content="Converse com especialistas em sistemas digitais robustos. Desenvolvemos soluções sob medida para empresas que precisam de tecnologia confiável." />
+    <meta name="twitter:image" content="https://nooma.digital/img/og-image.png" />
+
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="theme-color" content="#111111" />
+    <link rel="stylesheet" href="../style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      /* ============================================
+   NOOMA DIGITAL — REFATORAÇÃO LP
+   Base styles derived from Figma design system
+   ============================================ */
+
+      /* ---------- Fonts ---------- */
+      @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+      /* ---------- Reset ---------- */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+
+      /* ---------- Tokens ---------- */
+      :root {
+        /* Backgrounds */
+        --bg-page: #111;
+        --bg-card: rgba(28, 28, 30, 0.6);
+        --bg-card-strong: rgba(28, 28, 30, 0.7);
+        --bg-elev: #191919;
+        --bg-elev-2: #1e1e1e;
+        --bg-table: #181819;
+
+        /* Text */
+        --text: #ebeaea;
+        --text-strong: rgba(235, 234, 234, 0.95);
+        --text-soft: rgba(235, 234, 234, 0.85);
+        --text-mute: rgba(235, 234, 234, 0.8);
+        --text-dim: rgba(235, 234, 234, 0.65);
+        --text-faint: rgba(235, 234, 234, 0.55);
+        --text-fade: rgba(235, 234, 234, 0.4);
+
+        /* Brand accents */
+        --pink: #d32583; /* primary brand */
+        --pink-bright: #e04d9b; /* card accent */
+        --blue-deep: #364da1; /* gradient end */
+        --blue: #4f69c4; /* card accent */
+        --purple: #9f4cbe; /* card accent */
+        --green: #b1be4c; /* card accent */
+        --mint: #4cbe6a; /* audience/success */
+        --red: #be4c4e; /* warnings (case page) */
+        --legacy-blue: #007aff; /* footer logo, legacy */
+
+        /* Borders */
+        --border-soft: rgba(235, 234, 234, 0.08);
+        --border: rgba(235, 234, 234, 0.1);
+        --border-strong: rgba(235, 234, 234, 0.15);
+
+        /* Glass surfaces */
+        --glass: rgba(235, 234, 234, 0.05);
+        --glass-2: rgba(235, 234, 234, 0.06);
+
+        /* Gradients */
+        --grad-primary: linear-gradient(90deg, #d32583 0%, #364da1 80%);
+        --grad-hero-text: linear-gradient(90deg, #364da1 0%, #d32583 100%);
+        --grad-mesh:
+          radial-gradient(
+            circle at 18% 20%,
+            rgba(211, 37, 131, 0.1) 0%,
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 82% 75%,
+            rgba(54, 77, 161, 0.1) 0%,
+            transparent 45%
+          );
+
+        /* Radii */
+        --r-xs: 6px;
+        --r-sm: 8px;
+        --r-md: 12px;
+        --r-lg: 14px;
+        --r-xl: 16px;
+        --r-2xl: 20px;
+        --r-3xl: 24px;
+        --r-pill: 32px;
+
+        /* Transition */
+        --t: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        --t-slow: 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* ---------- Body ---------- */
+      body {
+        font-family: "Nunito Sans", system-ui, sans-serif;
+        background-color: var(--bg-page);
+        background-image: linear-gradient(
+          180deg,
+          rgba(211, 37, 131, 0) 0%,
+          rgba(211, 37, 131, 0.1) 25%,
+          rgba(211, 37, 131, 0.1) 75%,
+          rgba(211, 37, 131, 0) 100%
+        );
+        background-attachment: fixed;
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+        border: 0;
+        background: none;
+        color: inherit;
+      }
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      ul {
+        list-style: none;
+      }
+
+      /* ---------- Layout ---------- */
+      .shell {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 32px;
+      }
+      .section {
+        padding: 24px 32px;
+      }
+      .section--hero {
+        padding: 48px 32px;
+      }
+      .section--cta-wrap {
+        padding: 46px 32px;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 48px 32px;
+        text-align: center;
+        min-height: 600px;
+      }
+      .hero__badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-3xl);
+        padding: 12px 24px;
+      }
+      .hero__badge img {
+        height: 40px;
+        width: auto;
+      }
+      .hero__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(40px, 6.2vw, 90px);
+        line-height: 0.95;
+        letter-spacing: -1.8px;
+        color: var(--text);
+        max-width: 1380px;
+      }
+      .hero__title .grad {
+        background: var(--grad-hero-text);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-mute);
+        max-width: 902px;
+        letter-spacing: -0.18px;
+      }
+      .hero__metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+      }
+      .metric-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 16px;
+        min-width: 215px;
+        font-size: 12px;
+        font-family: "Space Grotesk", sans-serif;
+      }
+      .metric-pill__val {
+        color: var(--pink);
+        font-weight: 500;
+      }
+      .metric-pill__lbl {
+        color: rgba(235, 234, 234, 0.9);
+      }
+      .hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+        max-width: 670px;
+        width: 100%;
+      }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 24px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        border-radius: 8px;
+        transition: var(--t);
+        white-space: nowrap;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+        flex: 1 0 0;
+        min-width: 280px;
+        height: 51px;
+        color: var(--text);
+      }
+      .btn--primary {
+        background: var(--grad-primary);
+        box-shadow: 0 8px 28px rgba(211, 37, 131, 0.24);
+      }
+      .btn--primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 36px rgba(211, 37, 131, 0.38);
+      }
+      .btn--secondary {
+        background: var(--glass);
+        border: 1px solid var(--border-strong);
+      }
+      .btn--secondary:hover {
+        background: var(--glass-2);
+        border-color: rgba(235, 234, 234, 0.25);
+      }
+      .btn--solid-light {
+        background: var(--text);
+        color: var(--pink);
+        flex: 0 0 auto;
+        min-width: auto;
+      }
+      .btn--solid-light:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(235, 234, 234, 0.2);
+      }
+      .btn--ghost-light {
+        background: transparent;
+        border: 1px solid var(--text);
+        flex: 0 0 auto;
+        min-width: auto;
+      }
+      .btn--ghost-light:hover {
+        background: rgba(235, 234, 234, 0.08);
+      }
+
+      /* ---------- Section Header ---------- */
+      .section-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+        max-width: 1238px;
+        margin: 0 auto;
+      }
+      .section-head--narrow {
+        max-width: 800px;
+      }
+      .section-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-pill);
+        padding: 4px 12px;
+        height: 28px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        color: var(--pink);
+        font-size: 12px;
+        line-height: 0.95;
+      }
+      .section-title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(30px, 3.6vw, 42px);
+        line-height: 1.18;
+        letter-spacing: -0.63px;
+        color: var(--text);
+        max-width: 1238px;
+      }
+      .section-subtitle {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 16px;
+        line-height: 28px;
+        color: var(--text-mute);
+        letter-spacing: -0.16px;
+        max-width: 720px;
+      }
+
+      /* ---------- Grid wrappers ---------- */
+      .grid-4-1320 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .grid-3-1320 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .grid-2-1318 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        max-width: 1318px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      /* ---------- Solution Cards (used in solucoes & home-style) ---------- */
+      .solution-card {
+        background: var(--bg-card-strong);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-2xl);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: var(--t);
+      }
+      .solution-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .solution-card__image {
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-2xl) var(--r-2xl) 0 0;
+      }
+      .solution-card__symbol {
+        height: 80px;
+        width: 360px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-2xl);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        color: var(--text);
+        font-size: 40px;
+      }
+      .solution-card__body {
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .solution-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--text);
+      }
+      .solution-card__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+      }
+      .solution-card__features {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .solution-card__feature {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .solution-card__check {
+        width: 20px;
+        height: 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-xs);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 12px;
+        flex-shrink: 0;
+      }
+      .solution-card__feature span {
+        font-size: 14px;
+        color: var(--text-soft);
+      }
+      .solution-card__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        background: var(--glass-2);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 14px;
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 500;
+        font-size: 13px;
+        color: var(--text-soft);
+      }
+      .solution-card__cta {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        transition: var(--t);
+      }
+      .solution-card__cta:hover {
+        transform: translateX(4px);
+      }
+
+      /* Color variants (header tint + symbol bg + check + cta) */
+      .sc--blue .solution-card__image {
+        background: rgba(79, 105, 196, 0.4);
+      }
+      .sc--blue .solution-card__symbol {
+        background: var(--blue);
+      }
+      .sc--blue .solution-card__check {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .sc--blue .solution-card__cta {
+        color: var(--blue);
+      }
+
+      .sc--purple .solution-card__image {
+        background: rgba(159, 76, 190, 0.4);
+      }
+      .sc--purple .solution-card__symbol {
+        background: var(--purple);
+      }
+      .sc--purple .solution-card__check {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .sc--purple .solution-card__cta {
+        color: var(--purple);
+      }
+
+      .sc--pink .solution-card__image {
+        background: rgba(224, 77, 155, 0.4);
+      }
+      .sc--pink .solution-card__symbol {
+        background: var(--pink-bright);
+      }
+      .sc--pink .solution-card__check {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .sc--pink .solution-card__cta {
+        color: var(--pink-bright);
+      }
+
+      .sc--green .solution-card__image {
+        background: rgba(177, 190, 76, 0.4);
+      }
+      .sc--green .solution-card__symbol {
+        background: var(--green);
+      }
+      .sc--green .solution-card__check {
+        background: rgba(177, 190, 76, 0.18);
+        border: 1px solid rgba(177, 190, 76, 0.4);
+        color: var(--green);
+      }
+      .sc--green .solution-card__cta {
+        color: var(--green);
+      }
+
+      /* ---------- Pillar Cards (How We Work) ---------- */
+      .pillar-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-xl);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: var(--t);
+      }
+      .pillar-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .pillar-card__icon {
+        width: 100%;
+        height: 56px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-lg);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+      }
+      .pillar-card__icon--small {
+        width: 100px;
+      }
+      .pillar-card__icon--square {
+        width: 56px;
+      }
+      .pillar-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        color: var(--text);
+        line-height: 24px;
+      }
+      .pillar-card__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+        letter-spacing: -0.14px;
+      }
+      .pic--blue {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .pic--purple {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .pic--pink {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .pic--green {
+        background: rgba(177, 190, 76, 0.18);
+        border: 1px solid rgba(177, 190, 76, 0.4);
+        color: var(--green);
+      }
+      .pic--mint {
+        background: rgba(76, 190, 106, 0.18);
+        border: 1px solid rgba(76, 190, 106, 0.4);
+        color: var(--mint);
+      }
+
+      /* ---------- CTA Section ---------- */
+      .cta-wrap {
+        padding: 46px 32px;
+        display: flex;
+        justify-content: center;
+      }
+      .cta-card {
+        background: rgba(79, 105, 196, 0.12);
+        border: 1px solid var(--blue);
+        border-radius: var(--r-3xl);
+        padding: 46px 64px;
+        width: 100%;
+        max-width: 1320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        text-align: center;
+      }
+      .cta-card--pink {
+        background: rgba(224, 77, 155, 0.12);
+        border-color: var(--pink-bright);
+      }
+      .cta-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(24px, 3vw, 36px);
+        line-height: 1.28;
+        letter-spacing: -0.36px;
+        color: var(--text);
+        max-width: 962px;
+      }
+      .cta-card__desc {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-soft);
+        max-width: 700px;
+      }
+      .cta-card .btn {
+        flex: 0 0 auto;
+        min-width: auto;
+        padding: 12px 24px;
+      }
+      .cta-card__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+      }
+
+      /* ---------- Footer ---------- */
+      .footer {
+        background: var(--bg-card);
+        padding: 56px 32px;
+        border-top: 1px solid var(--border-soft);
+      }
+      .footer__inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+      }
+      .footer__cols {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 64px;
+      }
+      .footer__col {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .footer__col h4 {
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        color: var(--text);
+        font-size: 14px;
+        margin-bottom: 4px;
+      }
+      .footer__brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 4px;
+      }
+      .footer__logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 8px;
+        background: var(--legacy-blue);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 22px;
+      }
+      .footer__name {
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        color: var(--text);
+        font-size: 18px;
+      }
+      .footer__tag {
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: rgba(235, 234, 234, 0.6);
+        max-width: 280px;
+      }
+      .footer__col a,
+      .footer__col p {
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        color: var(--text-dim);
+      }
+      .footer__col a {
+        transition: var(--t);
+      }
+      .footer__col a:hover {
+        color: var(--text);
+      }
+      .footer__email {
+        color: var(--legacy-blue) !important;
+        font-weight: 500 !important;
+      }
+      .footer__copy {
+        font-family: "Inter", sans-serif;
+        color: var(--text-fade);
+        font-size: 13px;
+        text-align: center;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 1080px) {
+        .grid-4-1320 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-3-1320 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-2-1318 {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 760px) {
+        .grid-4-1320,
+        .grid-3-1320 {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 32px 16px;
+          gap: 24px;
+        }
+        .hero__title {
+          letter-spacing: -1px;
+        }
+        .section,
+        .section--hero,
+        .cta-wrap {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        .cta-card {
+          padding: 32px 24px;
+        }
+        .footer {
+          padding: 40px 16px;
+        }
+        .footer__cols {
+          gap: 32px;
+        }
+        .btn {
+          min-width: auto;
+        }
+      }
+
+      /* ---------- Animations ---------- */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .reveal {
+        opacity: 0;
+        animation: fadeUp 0.75s ease forwards;
+      }
+      .reveal.d1 {
+        animation-delay: 0.06s;
+      }
+      .reveal.d2 {
+        animation-delay: 0.12s;
+      }
+      .reveal.d3 {
+        animation-delay: 0.18s;
+      }
+      .reveal.d4 {
+        animation-delay: 0.24s;
+      }
+      .reveal.d5 {
+        animation-delay: 0.3s;
+      }
+      .reveal.d6 {
+        animation-delay: 0.36s;
+      }
+    </style>
+
+    <style>
+      /* Page-specific: Contato */
+      .contato-hero {
+        max-width: 1376px;
+        margin: 0 auto;
+        padding: 48px 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        text-align: center;
+      }
+      .contato-hero__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(36px, 5.5vw, 80px);
+        line-height: 1;
+        letter-spacing: -1.6px;
+        color: var(--text);
+      }
+      .contato-hero__title .grad {
+        background: var(--grad-hero-text);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Apply Grid (Form + Info) */
+      .apply-grid {
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 32px 24px;
+        display: grid;
+        grid-template-columns: minmax(0, 919fr) minmax(0, 532fr);
+        gap: 24px;
+      }
+      .form-card-large {
+        background: var(--bg-card-strong);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-3xl);
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .form-card-large__head h2 {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+      .form-card-large__head p {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        color: var(--text-mute);
+      }
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .form-textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+
+      /* Info column */
+      .apply-info {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .info-block {
+        background: var(--bg-card-strong);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-3xl);
+        padding: 32px 24px;
+      }
+      .info-block__head h3 {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 600;
+        font-size: 22px;
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+      .info-block__head p {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        color: var(--text-mute);
+        margin-bottom: 22px;
+      }
+      .info-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .info-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-xl);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .info-card__icon {
+        width: 200px;
+        height: 44px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .info-card__icon--blue {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .info-card__icon--purple {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .info-card__icon--pink {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .info-card h4 {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+        color: var(--text);
+      }
+      .info-card p {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        color: var(--text-mute);
+        line-height: 22px;
+      }
+
+      .direct-block {
+        background: var(--bg-card);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-xl);
+        padding: 24px;
+      }
+      .direct-block__head h4 {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+        color: var(--text);
+      }
+      .direct-block__head p {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 13px;
+        color: var(--text-mute);
+        margin-top: 4px;
+        margin-bottom: 14px;
+      }
+      .email-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-sm);
+        padding: 12px 16px;
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--pink);
+        transition: var(--t);
+      }
+      .email-link:hover {
+        background: var(--glass-2);
+        transform: translateX(2px);
+      }
+
+      @media (max-width: 1080px) {
+        .apply-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 760px) {
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+        .form-card-large {
+          padding: 24px;
+        }
+      }
+
+      /* Form fields (extending base form styles) */
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .form-group label {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 500;
+        font-size: 13px;
+        color: var(--text-mute);
+      }
+      .form-input,
+      .form-select,
+      .form-textarea {
+        background: var(--bg-elev-2);
+        border: 1px solid var(--border);
+        border-radius: var(--r-md);
+        padding: 14px 16px;
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        color: var(--text);
+        transition: var(--t);
+        width: 100%;
+      }
+      .form-input:focus,
+      .form-select:focus,
+      .form-textarea:focus {
+        outline: none;
+        border-color: var(--pink);
+        background: rgba(28, 28, 30, 0.95);
+        box-shadow: 0 0 0 4px rgba(211, 37, 131, 0.12);
+      }
+      .form-input::placeholder,
+      .form-textarea::placeholder {
+        color: rgba(235, 234, 234, 0.3);
+      }
+      .form-select {
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23ebeaea' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: calc(100% - 16px) center;
+        padding-right: 40px;
+      }
+      .form-checkbox {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .form-checkbox input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--pink);
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .form-checkbox label {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 13px;
+        color: var(--text-mute);
+        line-height: 18px;
+      }
+      .form-submit {
+        background: var(--grad-primary);
+        border-radius: var(--r-sm);
+        padding: 14px 24px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--text);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        transition: var(--t);
+        box-shadow: 0 8px 28px rgba(211, 37, 131, 0.24);
+        align-self: flex-start;
+      }
+      .form-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 36px rgba(211, 37, 131, 0.38);
+      }
+    </style>
+  </head>
+  <body class="modern-nav">
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
+    <main>
+      <!-- HERO -->
+      <section class="contato-hero">
+        <div class="hero__badge reveal d1">
+          <img src="../img/logo-nooma-branco.svg" alt="Nooma Digital" />
+        </div>
+        <h1 class="contato-hero__title reveal d2">
+          Vamos conversar sobre <span class="grad">seu desafio?</span>
+        </h1>
+        <p class="hero__desc reveal d3">
+          Especializados em construir sistemas digitais robustos para empresas
+          que precisam de soluções confiáveis e bem arquitetadas.
+        </p>
+      </section>
+
+      <!-- FORM + INFO -->
+      <section class="apply-grid">
+        <!-- FORM -->
+        <div class="form-card-large reveal d1">
+          <div class="form-card-large__head">
+            <h2>Conte-nos sobre seu desafio de negócio</h2>
+            <p>
+              Compartilhe seu contexto conosco para entendermos como podemos
+              ajudar a construir a solução mais adequada.
+            </p>
+          </div>
+          <form action="/pages/sucesso.html" data-netlify="true" method="POST" name="contato">
+            <input type="hidden" name="form-name" value="contato" />
+            <p style="display: none">
+              <label>Don't fill this out: <input name="bot-field" /></label>
+            </p>
+
+            <div style="display: flex; flex-direction: column; gap: 18px">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="c-name">Nome completo *</label>
+                  <input
+                    type="text"
+                    id="c-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Seu nome completo"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="c-email">E-mail *</label>
+                  <input
+                    type="email"
+                    id="c-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="voce@empresa.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="c-phone">Telefone</label>
+                  <input
+                    type="tel"
+                    id="c-phone"
+                    name="phone"
+                    class="form-input"
+                    placeholder="(11) 99999-9999"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="c-company">Empresa</label>
+                  <input
+                    type="text"
+                    id="c-company"
+                    name="company"
+                    class="form-input"
+                    placeholder="Nome da empresa"
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="c-sector">Setor da empresa</label>
+                  <select id="c-sector" name="solution" class="form-select">
+                    <option value="">Ex.: financeiro, agro, saúde, etc</option>
+                    <option value="financeiro">Financeiro</option>
+                    <option value="agro">Agro</option>
+                    <option value="saude">Saúde</option>
+                    <option value="varejo">Varejo</option>
+                    <option value="industria">Indústria</option>
+                    <option value="servicos">Serviços</option>
+                    <option value="outro">Outro</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="c-challenge"
+                    >Qual desafio você está enfrentando?</label
+                  >
+                  <select id="c-challenge" name="challenge" class="form-select">
+                    <option value="">Selecione uma opção</option>
+                    <option value="modernizacao">Modernização</option>
+                    <option value="mvp">MVP</option>
+                    <option value="integracao">Integração</option>
+                    <option value="ux">UX</option>
+                    <option value="nao-sei">Não sei ao certo</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="c-message">Mensagem</label>
+                <textarea
+                  id="c-message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Conte-nos sobre seu projeto..."
+                ></textarea>
+              </div>
+              <div class="form-checkbox">
+                <input type="checkbox" id="c-consent" name="consent" required />
+                <label for="c-consent"
+                  >Autorizo o contato da NOOMA para fins de diagnóstico e
+                  proposta.</label
+                >
+              </div>
+              <button type="submit" class="form-submit">
+                Iniciar conversa
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7,7 17,7 17,17" />
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- APPLY INFO -->
+        <aside class="apply-info">
+          <div class="info-block reveal d2">
+            <div class="info-block__head">
+              <h3>Como trabalhamos</h3>
+              <p>Nosso processo é transparente e focado em resultados</p>
+            </div>
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-card__icon info-card__icon--blue">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <h4>Resposta Rápida</h4>
+                <p>Retornamos em até 24h com diagnóstico inicial.</p>
+              </div>
+              <div class="info-card">
+                <div class="info-card__icon info-card__icon--purple">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+                    />
+                  </svg>
+                </div>
+                <h4>Análise Técnica</h4>
+                <p>Proposta detalhada com arquitetura e cronograma.</p>
+              </div>
+              <div class="info-card">
+                <div class="info-card__icon info-card__icon--pink">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <polyline points="22,12 18,12 15,21 9,3 6,12 2,12" />
+                  </svg>
+                </div>
+                <h4>Foco em Resultados</h4>
+                <p>Sistemas que geram impacto real no seu negócio.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="direct-block reveal d3">
+            <div class="direct-block__head">
+              <h4>Contato direto</h4>
+              <p>Prefere conversar diretamente?</p>
+            </div>
+            <a href="mailto:people@nooma.digital" class="email-link">
+              people@nooma.digital
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7,7 17,7 17,17" />
+              </svg>
+            </a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <div class="footer-top-row">
+            <div class="footer-left-group">
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
+                </div>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="../img/logo-nooma.svg" alt="nooma" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
+      <div class="cmd-palette" id="cmdPalette">
+        <div class="cmd-results">
+          <div class="cmd-item" onclick="window.location.href = '/'">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
+            <i class="bi bi-journals"></i>
+            Blog
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </div>
+          <div
+            class="cmd-item cmd-item--active"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
+            <i class="bi bi-phone"></i>
+            Contato
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const trigger = document.querySelector(".cmd-trigger");
+        const palette = document.getElementById("cmdPalette");
+        if (!trigger || !palette) return;
+        trigger.addEventListener("click", () =>
+          palette.classList.toggle("active"),
+        );
+        document.addEventListener("click", (e) => {
+          if (
+            palette.classList.contains("active") &&
+            !palette.contains(e.target) &&
+            !trigger.contains(e.target)
+          )
+            palette.classList.remove("active");
+        });
+        document.addEventListener("keydown", (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+            e.preventDefault();
+            palette.classList.toggle("active");
+          }
+          if (e.key === "Escape") palette.classList.remove("active");
+        });
+      })();
+    </script>
+    <script>
+      /* === modern-navigation.js (lazy loading + parallax only) === */
+
+      class ModernNavigation {
+        constructor() {
+          this.init();
+          this.setupScrollIndicators();
+          this.setupLazyLoading();
+          this.setupParallax();
+        }
+
+        init() {
+          this.currentSection = 0;
+        }
+
+        setupScrollIndicators() {
+          // scroll handled by Lenis
+        }
+
+        setupLazyLoading() {
+          const imageObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  const img = entry.target;
+                  if (img.dataset.src) {
+                    img.src = img.dataset.src;
+                    img.classList.add("loaded");
+                    img.removeAttribute("data-src");
+                    observer.unobserve(img);
+                  }
+                }
+              });
+            },
+            { root: null, rootMargin: "50px", threshold: 0.01 },
+          );
+
+          document.querySelectorAll("img[data-src]").forEach((img) => {
+            imageObserver.observe(img);
+          });
+        }
+
+        setupParallax() {
+          this.parallaxElements = [];
+
+          document.querySelectorAll(".section-pattern").forEach((el) => {
+            this.parallaxElements.push({ element: el, speed: 0.3, offset: 0 });
+          });
+
+          document
+            .querySelectorAll(".solution-card-modern, .case-card, .value-card")
+            .forEach((el) => {
+              this.parallaxElements.push({
+                element: el,
+                speed: 0.05,
+                offset: 0,
+                type: "card",
+              });
+            });
+
+          document.querySelectorAll(".section-header").forEach((el) => {
+            this.parallaxElements.push({
+              element: el,
+              speed: 0.03,
+              offset: 0,
+              type: "text",
+            });
+          });
+
+          if (window.innerWidth > 768) {
+            this.initParallax();
+          }
+        }
+
+        initParallax() {
+          this.updateParallax();
+          let ticking = false;
+          const requestTick = () => {
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                this.updateParallax();
+                ticking = false;
+              });
+              ticking = true;
+            }
+          };
+          window.addEventListener("scroll", requestTick);
+          window.addEventListener("resize", () => {
+            this.updateParallax();
+          });
+        }
+
+        updateParallax() {
+          const scrolled = window.pageYOffset;
+          const winHeight = window.innerHeight;
+
+          this.parallaxElements.forEach((item) => {
+            const element = item.element;
+            const rect = element.getBoundingClientRect();
+            const speed = item.speed;
+
+            if (rect.bottom >= -100 && rect.top <= winHeight + 100) {
+              const elementTop = rect.top + scrolled;
+              const elementCenter = elementTop + element.offsetHeight / 2;
+              const screenCenter = scrolled + winHeight / 2;
+              const distance = elementCenter - screenCenter;
+              const yPos = distance * speed * 0.1;
+
+              if (item.type === "card") {
+                element.style.transform = `translateY(${yPos * 0.2}px)`;
+              } else {
+                const limitedYPos = Math.max(-50, Math.min(50, yPos));
+                element.style.transform = `translateY(${limitedYPos}px)`;
+              }
+            } else {
+              element.style.transform = "translateY(0)";
+            }
+          });
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", () => {
+          window.modernNav = new ModernNavigation();
+        });
+      } else {
+        window.modernNav = new ModernNavigation();
+      }
+    </script>
+    <script>
+      (function () {
+        const canvas = document.getElementById("dot-grid");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+
+        const SP = 8;
+        const DR = 0.82;
+        const BASE = 0.115;
+        const GLOW_THRESHOLD = 0.18;
+
+        let W, H, COLS, ROWS, N, bright, locked;
+        let staticCanvas = null;
+
+        const C = {
+          dimDot: "rgba(195,190,182, 0.130)",
+          glowA: (a) => `rgba(248,244,236,${a})`,
+          glowB: (a) => `rgba(210,203,190,${a})`,
+          glowC: (a) => `rgba(162,155,144,${a})`,
+          core: (a) => `rgba(255,252,244,${a})`,
+        };
+
+        const tweenPool = [];
+
+        function easeOut(t) {
+          return 1 - (1 - t) * (1 - t);
+        }
+
+        function addTween(i, peak, totalDuration, delay) {
+          tweenPool.push({
+            i,
+            peak,
+            totalDuration,
+            delay: delay || 0,
+            elapsed: 0,
+          });
+        }
+
+        function updateTweens(dtSec) {
+          for (let j = tweenPool.length - 1; j >= 0; j--) {
+            const tw = tweenPool[j];
+            if (tw.delay > 0) {
+              tw.delay -= dtSec;
+              continue;
+            }
+            tw.elapsed += dtSec;
+            const half = tw.totalDuration * 0.5;
+            if (tw.elapsed < half) {
+              bright[tw.i] =
+                BASE + (tw.peak - BASE) * easeOut(tw.elapsed / half);
+            } else if (tw.elapsed < tw.totalDuration) {
+              bright[tw.i] =
+                tw.peak -
+                (tw.peak - BASE) * easeOut((tw.elapsed - half) / half);
+            } else {
+              bright[tw.i] = BASE;
+              locked[tw.i] = 0;
+              tweenPool[j] = tweenPool[tweenPool.length - 1];
+              tweenPool.pop();
+            }
+          }
+        }
+
+        function buildStaticGrid() {
+          staticCanvas = document.createElement("canvas");
+          staticCanvas.width = W;
+          staticCanvas.height = H;
+          const sCtx = staticCanvas.getContext("2d");
+          sCtx.fillStyle = C.dimDot;
+          sCtx.beginPath();
+          for (let i = 0; i < N; i++) {
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            sCtx.moveTo(x + DR, y);
+            sCtx.arc(x, y, DR, 0, Math.PI * 2);
+          }
+          sCtx.fill();
+        }
+
+        function initGrid() {
+          W = canvas.width = window.innerWidth;
+          H = canvas.height = window.innerHeight;
+          COLS = Math.ceil(W / SP) + 1;
+          ROWS = Math.ceil(H / SP) + 1;
+          N = COLS * ROWS;
+          bright = new Float32Array(N).fill(BASE);
+          locked = new Uint8Array(N);
+          tweenPool.length = 0;
+          buildStaticGrid();
+        }
+
+        initGrid();
+        window.addEventListener("resize", initGrid);
+
+        function sparkle() {
+          const c = Math.floor(Math.random() * COLS);
+          const r = Math.floor(Math.random() * ROWS);
+          const i = r * COLS + c;
+          if (locked[i]) return;
+          locked[i] = 1;
+          addTween(
+            i,
+            BASE + 0.06 + Math.random() * 0.14,
+            (0.18 + Math.random() * 0.36) * 2,
+            0,
+          );
+        }
+
+        let sparkleTimer = null;
+        let rafId = null;
+
+        function startSparkle() {
+          if (sparkleTimer !== null) return;
+          (function loop() {
+            sparkle();
+            sparkleTimer = setTimeout(loop, 80 + Math.random() * 180);
+          })();
+        }
+
+        function stopSparkle() {
+          clearTimeout(sparkleTimer);
+          sparkleTimer = null;
+        }
+
+        const FRAME_MS = 1000 / 30;
+        let lastFrameTime = 0;
+
+        function render(now) {
+          rafId = requestAnimationFrame(render);
+          const elapsed = now - lastFrameTime;
+          if (elapsed < FRAME_MS) return;
+          lastFrameTime = now - (elapsed % FRAME_MS);
+
+          updateTweens(Math.min(elapsed, 100) / 1000);
+
+          const w = canvas.width,
+            h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+
+          ctx.globalCompositeOperation = "source-over";
+          if (staticCanvas) ctx.drawImage(staticCanvas, 0, 0);
+
+          ctx.globalCompositeOperation = "lighter";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            const glowR = DR * 1.4 + b * 5.5;
+            const grd = ctx.createRadialGradient(x, y, 0, x, y, glowR);
+            grd.addColorStop(0, C.glowA(b * 0.19));
+            grd.addColorStop(0.28, C.glowB(b * 0.09));
+            grd.addColorStop(0.62, C.glowC(b * 0.032));
+            grd.addColorStop(1, "rgba(90,86,80,0)");
+            ctx.fillStyle = grd;
+            ctx.beginPath();
+            ctx.arc(x, y, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.globalCompositeOperation = "source-over";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            ctx.fillStyle = C.core(Math.min(1, b * 1.18));
+            ctx.beginPath();
+            ctx.arc(x, y, DR * (1.05 + b * 0.38), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        rafId = requestAnimationFrame(render);
+        startSparkle();
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+            stopSparkle();
+          } else {
+            if (rafId === null) rafId = requestAnimationFrame(render);
+            startSparkle();
+          }
+        });
+      })();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="../js/gsap-contato-animations.js"></script>
+  </body>
+</html>

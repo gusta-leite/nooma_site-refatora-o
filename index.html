@@ -1,682 +1,1894 @@
-<!DOCTYPE html>
-<html lang="pt-BR" dir="ltr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nooma Digital | Desenvolvimento de Sistemas AI-Native</title>
-    <meta name="description" content="Boutique de tecnologia AI-Native. Construímos sistemas robustos com inteligência artificial nativa. Da arquitetura à entrega, sem terceirizar qualidade.">
-    
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nooma Digital | Sistemas sob Medida com IA Aceleradora</title>
+    <meta
+      name="description"
+      content="Desenvolvemos sistemas digitais robustos com IA como acelerador. Resultados reais em menos tempo, sem comprometer qualidade. Brasil, Uruguai e Europa."
+    />
+
     <!-- Meta Tags SEO -->
-    <meta name="keywords" content="AI-Native, desenvolvimento AI-Native, sistemas sob medida, inteligência artificial nativa, boutique tecnologia, sistemas robustos, arquitetura escalável, desenvolvimento sistemas brasil uruguai europa">
-    <meta name="author" content="Nooma Digital">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://nooma.digital/">
-    
+    <meta
+      name="keywords"
+      content="desenvolvimento com IA, sistemas digitais robustos, inteligência artificial desenvolvimento, automação código, MVP com IA, desenvolvimento acelerado, sistemas sob medida, arquitetura escalável, IA empresarial brasil uruguai europa"
+    />
+    <meta name="author" content="Nooma Digital" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nooma.digital/" />
+
     <!-- Hreflang tags para SEO Internacional -->
     <link rel="alternate" hreflang="pt-BR" href="https://nooma.digital/" />
-    <link rel="alternate" hreflang="en" href="https://nooma.digital/en/" />
-    <link rel="alternate" hreflang="es" href="https://nooma.digital/es/" />
     <link rel="alternate" hreflang="x-default" href="https://nooma.digital/" />
-    
+
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://nooma.digital/">
-    <meta property="og:title" content="Nooma Digital | Desenvolvimento de Sistemas AI-Native">
-    <meta property="og:description" content="Boutique de tecnologia AI-Native. Sistemas robustos com inteligência artificial nativa. Da arquitetura à entrega, sem terceirizar qualidade.">
-    <meta property="og:image" content="https://nooma.digital/img/03 Logo Nooma Branco.png">
-    <meta property="og:locale" content="pt_BR">
-    
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nooma.digital/" />
+    <meta
+      property="og:title"
+      content="Nooma Digital | Sistemas Digitais com IA Aceleradora"
+    />
+    <meta
+      property="og:description"
+      content="Desenvolvemos sistemas robustos com IA como acelerador. Entregamos valor real em menos tempo, mantendo arquitetura sólida e escalável."
+    />
+    <meta
+      property="og:image"
+      content="https://nooma.digital/img/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
+
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://nooma.digital/">
-    <meta property="twitter:title" content="Nooma Digital | Desenvolvimento de Sistemas AI-Native">
-    <meta property="twitter:description" content="Boutique de tecnologia AI-Native. Sistemas robustos com inteligência artificial nativa, da arquitetura à entrega.">
-    <meta property="twitter:image" content="https://nooma.digital/img/03 Logo Nooma Branco.png">
-    
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://nooma.digital/" />
+    <meta
+      name="twitter:title"
+      content="Nooma Digital | Sistemas Digitais com IA Aceleradora"
+    />
+    <meta
+      name="twitter:description"
+      content="Sistemas robustos com IA como acelerador. Resultados reais em menos tempo, sem comprometer qualidade."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nooma.digital/img/og-image.png"
+    />
+
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="img/03 Logo Nooma Branco.png">
-    <link rel="apple-touch-icon" href="img/03 Logo Nooma Branco.png">
-    <link rel="manifest" href="site.webmanifest">
-    <meta name="theme-color" content="#5856D6">
-    
-    <!-- Preconnect para recursos externos -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/x-icon" href="img/iconooma.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#5856D6" />
 
-    <!-- Preload do LCP (primeira imagem visível) -->
-    <link rel="preload" as="image" href="img/sistemas_robustos.webp" type="image/webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Nunito+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- CSS crítico inline para above-the-fold -->
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="modern-navigation.css">
+    <link rel="stylesheet" href="style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
 
-    <!-- Fontes otimizadas (apenas pesos necessários) -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Nooma Digital",
-      "alternateName": "NOOMA",
-      "url": "https://nooma.digital",
-      "logo": "https://nooma.digital/img/01 Logo Nooma Rosa.png",
-      "description": "Boutique de tecnologia AI-Native. Construímos sistemas robustos com inteligência artificial nativa, da arquitetura à entrega.",
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "Brasil"
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Nooma Digital",
+        "alternateName": "NOOMA",
+        "url": "https://nooma.digital",
+        "logo": "https://nooma.digital/img/logo-nooma.svg",
+        "description": "Empresa de desenvolvimento de sistemas digitais robustos com IA como acelerador, focada em resultados reais e arquitetura escalável",
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Brasil"
+          },
+          {
+            "@type": "Country",
+            "name": "Uruguai"
+          },
+          {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        ],
+        "knowsLanguage": ["pt-BR", "en", "es"],
+        "slogan": "Sistemas digitais robustos com IA como acelerador",
+        "foundingDate": "2023",
+        "priceRange": "$$$",
+        "email": "people@nooma.digital",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "BR",
+          "addressLocality": "Brasil"
         },
-        {
-          "@type": "Country", 
-          "name": "Uruguai"
-        },
-        {
-          "@type": "Place",
-          "name": "Europa"
-        }
-      ],
-      "knowsLanguage": ["pt-BR", "en", "es"],
-      "slogan": "Desenvolvimento de sistemas AI-Native",
-      "foundingDate": "2023",
-      "priceRange": "$$$",
-      "email": "people@nooma.digital",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "BR",
-        "addressLocality": "Brasil"
-      },
-      "sameAs": [
-        "https://linkedin.com/company/nooma-digital",
-        "https://github.com/nooma-digital"
-      ],
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Sistema Robusto com IA - Plano Básico",
-          "price": "14900.00",
-          "priceCurrency": "BRL",
-          "description": "Sistema funcional desenvolvido com IA como acelerador, arquitetura escalável e integração completa"
-        },
-        {
-          "@type": "Offer",
-          "name": "Produto Escalável - Plano Intermediário",
-          "price": "29000.00",
-          "priceCurrency": "BRL",
-          "description": "Até 10 telas com UI personalizada, integrações com APIs"
-        }
-      ]
-    }
+        "sameAs": [
+          "https://linkedin.com/company/nooma-digital",
+          "https://github.com/nooma-digital"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Sistema Robusto com IA - Plano Básico",
+            "price": "14900.00",
+            "priceCurrency": "BRL",
+            "description": "Sistema funcional desenvolvido com IA como acelerador, arquitetura escalável e integração completa"
+          },
+          {
+            "@type": "Offer",
+            "name": "Produto Escalável - Plano Intermediário",
+            "price": "29000.00",
+            "priceCurrency": "BRL",
+            "description": "Até 10 telas com UI personalizada, integrações com APIs"
+          }
+        ]
+      }
     </script>
-</head>
-<body class="modern-nav">
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <a href="index.html">
-                    <img src="img/03 Logo Nooma Branco.png" alt="Nooma Digital">
-                </a>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="solucoes.html">Soluções</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="carreiras.html">Carreiras</a></li>
-                <li><a href="contato.html" class="btn-contact">Fale Conosco</a></li>
-            </ul>
-            <button class="hamburger" aria-label="Abrir menu de navegação" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+
+    <!-- Clarity -->
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "wtkp8oe5x8");
+    </script>
+  </head>
+  <body class="modern-nav">
+    <!-- Dot Mesh Background -->
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
 
     <!-- Hero Section -->
     <section class="hero-modern">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <img
+              src="img/logo-nooma-branco.svg"
+              alt="Nooma Digital"
+              class="badge-logo"
+            />
+          </div>
+          <h1 class="hero-title">
+            Sistemas sob medida para<br />
+            <span class="gradient-text">desafios reais de negócio</span>
+          </h1>
+          <p class="hero-description">
+            Projetamos e desenvolvemos sistemas sob medida para empresas que
+            precisam de soluções confiáveis, escaláveis e bem construídas para
+            sustentar suas operações e crescer com segurança.
+          </p>
+          <div class="hero-metrics">
+            <div class="metric-pill">
+              <span class="metric-value">Arquitetura</span>
+              <span class="metric-label">sólida</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-value">Escala</span>
+              <span class="metric-label">desde o início</span>
+            </div>
+            <div class="metric-pill">
+              <span class="metric-value">Governança</span>
+              <span class="metric-label">& confiabilidade</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-modern-primary" href="/pages/contato.html"
+              >Falar com um especialista</a
+            >
+            <a class="btn-modern-secondary" href="/pages/case-6-semanas.html"
+              >Ver como trabalhamos</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature Grid -->
+      <div class="hero-grid">
         <div class="container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <img src="img/03 Logo Nooma Branco.png" alt="Nooma Digital" class="badge-logo">
-                </div>
-                <h1 class="hero-title">
-                    Desenvolvimento de<br>
-                    <span class="gradient-text">sistemas AI-Native</span>
-                </h1>
-                <p class="hero-description">
-                    Construímos sistemas robustos com inteligência artificial nativa. Da arquitetura à entrega, sem terceirizar qualidade.
+          <div class="feature-grid-simple">
+            <div class="feature-card-balanced">
+              <div class="feature-visual">
+                <img src="img/001.webp" alt="Sistemas sob medida" loading="lazy" />
+                <div class="feature-overlay"></div>
+              </div>
+              <div class="feature-content">
+                <h3>Sistemas Sob Medida</h3>
+                <p>
+                  Software que cresce com seu negócio. Arquitetura robusta,
+                  escalável e 100% alinhada aos seus processos.
                 </p>
-                <div class="hero-metrics">
-                    <div class="metric-pill">
-                        <span class="metric-value">Arquitetura</span>
-                        <span class="metric-label">sólida</span>
-                    </div>
-                    <div class="metric-pill">
-                        <span class="metric-value">Escala</span>
-                        <span class="metric-label">desde o início</span>
-                    </div>
-                    <div class="metric-pill">
-                        <span class="metric-value">Governança</span>
-                        <span class="metric-label">& confiabilidade</span>
-                    </div>
-                </div>
-                <div class="hero-actions">
-                    <a href="contato.html" class="btn-modern-primary">Falar com um especialista</a>
-                    <a href="case-6-semanas.html" class="btn-modern-secondary">Ver como trabalhamos</a>
-                </div>
+                <a class="feature-cta" href="/pages/solucoes.html"
+                  >Ver Soluções →</a
+                >
+              </div>
             </div>
-        </div>
-        
-        <!-- Feature Grid -->
-        <div class="hero-grid">
-            <div class="container">
-                <div class="feature-grid-simple">
-                    <div class="feature-card-balanced">
-                        <div class="feature-visual">
-                            <picture>
-                                <source srcset="img/sistemas_robustos.webp" type="image/webp">
-                                <img src="img/sistemas_robustos.png" alt="Sistemas sob medida" fetchpriority="high">
-                            </picture>
-                            <div class="feature-overlay"></div>
-                        </div>
-                        <div class="feature-content">
-                            <h3>Sistemas Sob Medida</h3>
-                            <p>Software que cresce com seu negócio. Arquitetura robusta, escalável e 100% alinhada aos seus processos.</p>
-                            <a href="solucoes.html" class="feature-cta">Ver Soluções →</a>
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card-balanced">
-                        <div class="feature-visual">
-                            <picture>
-                                <source srcset="img/desenvolvimento_agil.webp" type="image/webp">
-                                <img src="img/desenvolvimento_agil.png" alt="Entrega ágil" loading="lazy">
-                            </picture>
-                            <div class="feature-overlay"></div>
-                        </div>
-                        <div class="feature-content">
-                            <h3>Entrega Ágil</h3>
-                            <p>Desenvolvimento iterativo com resultados a cada sprint. Validação constante e ajustes baseados em feedback real.</p>
-                            <a href="case-6-semanas.html" class="feature-cta">Ver Case →</a>
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card-balanced">
-                        <div class="feature-visual">
-                            <picture>
-                                <source srcset="img/integracoes.webp" type="image/webp">
-                                <img src="img/integracoes.png" alt="IA como acelerador" loading="lazy">
-                            </picture>
-                            <div class="feature-overlay"></div>
-                        </div>
-                        <div class="feature-content">
-                            <h3>IA como Acelerador</h3>
-                            <p>Inteligência artificial para acelerar desenvolvimento mantendo qualidade. 70% mais rápido que métodos tradicionais.</p>
-                            <a href="guia-low-code.html" class="feature-cta">Baixar Guia →</a>
-                        </div>
-                    </div>
-                    
-                    <div class="feature-card-balanced">
-                        <div class="feature-visual">
-                            <picture>
-                                <source srcset="img/arquitetura_modernizacao.webp" type="image/webp">
-                                <img src="img/arquitetura_modernizacao.png" alt="Portfolio de projetos" loading="lazy">
-                            </picture>
-                            <div class="feature-overlay"></div>
-                        </div>
-                        <div class="feature-content">
-                            <h3>Portfolio & Cases</h3>
-                            <p>Projetos reais entregues para empresas. Veja como transformamos ideias em sistemas funcionais e escaláveis.</p>
-                            <a href="contato.html" class="feature-cta">Falar Conosco →</a>
-                        </div>
-                    </div>
-                </div>
+
+            <div class="feature-card-balanced">
+              <div class="feature-visual">
+                <img src="img/002.webp" alt="Entrega ágil com desenvolvimento acelerado" loading="lazy" />
+                <div class="feature-overlay"></div>
+              </div>
+              <div class="feature-content">
+                <h3>Portfolio & Cases</h3>
+                <p>
+                  Projetos reais entregues para empresas. Veja como
+                  transformamos ideias em sistemas funcionais e escaláveis.
+                </p>
+                <a class="feature-cta" href="/pages/case-6-semanas.html"
+                  >Ver Case →</a
+                >
+              </div>
             </div>
+
+            <div class="feature-card-balanced">
+              <div class="feature-visual">
+                <img src="img/003.webp" alt="Inteligência artificial como acelerador de desenvolvimento" loading="lazy" />
+                <div class="feature-overlay"></div>
+              </div>
+              <div class="feature-content">
+                <h3>IA como Acelerador</h3>
+                <p>
+                  Inteligência artificial para acelerar desenvolvimento mantendo
+                  qualidade. 70% mais rápido que métodos tradicionais.
+                </p>
+                <a class="feature-cta" href="/pages/guia-low-code.html"
+                  >Baixar Guia →</a
+                >
+              </div>
+            </div>
+
+            <div class="feature-card-balanced">
+              <div class="feature-visual">
+                <img src="img/004.webp" alt="Início de projeto de sistema digital" loading="lazy" />
+                <div class="feature-overlay"></div>
+              </div>
+              <div class="feature-content">
+                <h3>Inicie seu Projeto</h3>
+                <p>
+                  Do primeiro contato à entrega, caminhamos junto com você.
+                  Agende uma conversa e descubra o que podemos construir.
+                </p>
+                <a class="feature-cta" href="/pages/contato.html"
+                  >Agendar Conversa →</a
+                >
+              </div>
+            </div>
+          </div>
         </div>
-    
+      </div>
+    </section>
+
     <!-- Success Cases Section -->
     <section class="cases" id="casos">
-        <div class="container">
-            <div class="section-header">
-                <h2>Casos de Sucesso</h2>
-                <p>Resultados reais que transformam negócios</p>
-            </div>
-            <div class="cases-grid">
-                <div class="case-card">
-                    <div class="case-metric">
-                        <span class="metric-value">3x</span>
-                        <span class="metric-label">Aumento no Ticket Médio</span>
-                    </div>
-                    <h3>App de Pedidos para Varejo</h3>
-                    <p>Desenvolvemos um aplicativo que triplicou o ticket médio de uma empresa de varejo em menos de 90 dias.</p>
-                    <div class="case-stats">
-                        <div class="stat">
-                            <span class="stat-value">90</span>
-                            <span class="stat-label">dias</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-value">200%</span>
-                            <span class="stat-label">ROI</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="case-card">
-                    <div class="case-metric">
-                        <span class="metric-value">300</span>
-                        <span class="metric-label">Primeiros Clientes</span>
-                    </div>
-                    <h3>Plataforma B2B com IA</h3>
-                    <p>Sistema robusto desenvolvido com IA como acelerador, resultando em 300 primeiros clientes em 6 semanas de operação real.</p>
-                    <div class="case-stats">
-                        <div class="stat">
-                            <span class="stat-value">6</span>
-                            <span class="stat-label">semanas</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-value">IA</span>
-                            <span class="stat-label">acelerada</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <h2>Casos de Sucesso</h2>
+          <p>Resultados reais que transformam negócios</p>
         </div>
+        <div class="cases-grid">
+          <div class="case-card">
+            <div class="case-metric">
+              <span class="metric-value">3x</span>
+              <span class="metric-label">Aumento no Ticket Médio</span>
+            </div>
+            <h3>App de Pedidos para Varejo</h3>
+            <p>
+              Desenvolvemos um aplicativo que triplicou o ticket médio de uma
+              empresa de varejo em menos de 90 dias.
+            </p>
+            <div class="case-stats">
+              <div class="stat">
+                <span class="stat-value">90</span>
+                <span class="stat-label">dias</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">200%</span>
+                <span class="stat-label">ROI</span>
+              </div>
+            </div>
+          </div>
+          <div class="case-card">
+            <div class="case-metric">
+              <span class="metric-value">300</span>
+              <span class="metric-label">Primeiros Clientes</span>
+            </div>
+            <h3>Plataforma B2B com IA</h3>
+            <p>
+              Sistema robusto desenvolvido com IA como acelerador, resultando em
+              300 primeiros clientes em 6 semanas de operação real.
+            </p>
+            <div class="case-stats">
+              <div class="stat">
+                <span class="stat-value">6</span>
+                <span class="stat-label">semanas</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">IA</span>
+                <span class="stat-label">acelerada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- About Section -->
     <section class="about-modern" id="sobre">
-        <div class="container">
-            <div class="section-header-modern">
-                <div class="section-badge">
-                    <span>Sobre a Nooma</span>
-                </div>
-                <h2>Boutique de tecnologia AI-Native</h2>
-                <div class="about-content">
-                    <p>Não somos uma fábrica de software. Somos parceiros técnicos que entendem o negócio antes de escrever código.</p>
-                    <p>Da consultoria à implementação, acompanhamos todo o ciclo. Sistemas sob medida para operações complexas, com arquitetura sólida e evolução contínua.</p>
-                    <p>Inteligência artificial não é um adicional — está no DNA de como trabalhamos. Mais velocidade, mesma qualidade.</p>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Sobre a NOOMA</span>
+          </div>
+          <h2>Especialistas em desenvolvimento de sistemas de negócio</h2>
         </div>
+        <div class="about-layout">
+          <div class="about-decor about-decor-left" aria-hidden="true"></div>
+          <div class="about-content">
+            <p>
+              Somos uma boutique de tecnologia especializada no desenvolvimento
+              de sistemas sob medida para empresas que enfrentam desafios
+              complexos de operação, crescimento e integração.
+            </p>
+            <p>
+              Atuamos desde o entendimento profundo do problema até a entrega de
+              soluções digitais robustas, pensadas para uso real em produção,
+              com foco em arquitetura sólida, manutenção e evolução contínua.
+            </p>
+            <p>
+              Nosso trabalho não é sobre ferramentas ou modismos, mas sobre
+              construir sistemas que funcionam, escalam e acompanham o
+              crescimento do negócio.
+            </p>
+          </div>
+          <div class="about-decor about-decor-right" aria-hidden="true"></div>
+        </div>
+      </div>
     </section>
 
     <!-- How We Work Section -->
     <section class="how-we-work-modern" id="como-trabalhamos">
-        <div class="container">
-            <div class="section-header-modern">
-                <div class="section-badge">
-                    <span>Como Trabalhamos</span>
-                </div>
-                <h2>Como transformamos desafios em sistemas confiáveis</h2>
-                <p class="section-subtitle">Nossa metodologia em 4 etapas fundamentais</p>
-            </div>
-            
-            <div class="pillars-grid">
-                <!-- Diagnóstico do negócio -->
-                <div class="pillar-card diagnosis">
-                    <div class="pillar-header">
-                        <div class="pillar-icon diagnosis-icon">
-                            <div class="diagnosis-blocks">
-                                <div class="diagnosis-element element-1"></div>
-                                <div class="diagnosis-element element-2"></div>
-                                <div class="diagnosis-element element-3"></div>
-                                <div class="diagnosis-connection line-1"></div>
-                                <div class="diagnosis-connection line-2"></div>
-                            </div>
-                        </div>
-                        <h3>Diagnóstico do negócio</h3>
-                    </div>
-                    <p class="pillar-description">Entendemos o contexto, os processos e os objetivos antes de qualquer decisão técnica.</p>
-                </div>
-
-                <!-- Arquitetura e planejamento -->
-                <div class="pillar-card planning">
-                    <div class="pillar-header">
-                        <div class="pillar-icon planning-icon">
-                            <div class="architecture-blocks">
-                                <div class="arch-element foundation"></div>
-                                <div class="arch-element pillar-1"></div>
-                                <div class="arch-element pillar-2"></div>
-                                <div class="arch-element roof"></div>
-                                <div class="arch-blueprint"></div>
-                            </div>
-                        </div>
-                        <h3>Arquitetura e planejamento</h3>
-                    </div>
-                    <p class="pillar-description">Projetamos soluções pensando em estabilidade, segurança, integrações e crescimento futuro.</p>
-                </div>
-
-                <!-- Desenvolvimento sob medida -->
-                <div class="pillar-card development">
-                    <div class="pillar-header">
-                        <div class="pillar-icon development-icon">
-                            <div class="code-blocks">
-                                <div class="code-block block-1"></div>
-                                <div class="code-block block-2"></div>
-                                <div class="code-block block-3"></div>
-                            </div>
-                        </div>
-                        <h3>Desenvolvimento sob medida</h3>
-                    </div>
-                    <p class="pillar-description">Cada sistema é construído de acordo com a realidade do negócio, sem soluções genéricas.</p>
-                </div>
-
-                <!-- Evolução contínua -->
-                <div class="pillar-card evolution">
-                    <div class="pillar-header">
-                        <div class="pillar-icon evolution-icon">
-                            <div class="evolution-blocks">
-                                <div class="evolution-element step-1"></div>
-                                <div class="evolution-element step-2"></div>
-                                <div class="evolution-element step-3"></div>
-                                <div class="evolution-element step-4"></div>
-                                <div class="evolution-arrow arrow-1"></div>
-                                <div class="evolution-arrow arrow-2"></div>
-                            </div>
-                        </div>
-                        <h3>Evolução contínua</h3>
-                    </div>
-                    <p class="pillar-description">Acompanhamos a evolução do sistema com melhorias constantes, ajustes e suporte técnico responsável.</p>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Como trabalhamos</span>
+          </div>
+          <h2>Como transformamos desafios em sistemas confiáveis</h2>
+          <p class="section-subtitle">
+            Nossa metodologia em 4 etapas fundamentais
+          </p>
         </div>
+
+        <div class="pillars-grid">
+          <!-- Diagnóstico do negócio -->
+          <div class="pillar-card diagnosis">
+            <div class="pillar-header">
+              <div class="pillar-icon diagnosis-icon">
+                <i class="bi bi-kanban"></i>
+              </div>
+              <h3>Diagnóstico do negócio</h3>
+            </div>
+            <p class="pillar-description">
+              Entendemos o contexto, os processos e os objetivos antes de
+              qualquer decisão técnica.
+            </p>
+          </div>
+
+          <!-- Arquitetura e planejamento -->
+          <div class="pillar-card planning">
+            <div class="pillar-header">
+              <div class="pillar-icon planning-icon">
+                <i class="bi bi-database-add"></i>
+              </div>
+              <h3>Arquitetura e planejamento</h3>
+            </div>
+            <p class="pillar-description">
+              Projetamos soluções pensando em estabilidade, segurança,
+              integrações e crescimento futuro.
+            </p>
+          </div>
+
+          <!-- Desenvolvimento sob medida -->
+          <div class="pillar-card development">
+            <div class="pillar-header">
+              <div class="pillar-icon development-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h3>Desenvolvimento sob medida</h3>
+            </div>
+            <p class="pillar-description">
+              Cada sistema é construído de acordo com a realidade do negócio,
+              sem soluções genéricas.
+            </p>
+          </div>
+
+          <!-- Evolução contínua -->
+          <div class="pillar-card evolution">
+            <div class="pillar-header">
+              <div class="pillar-icon evolution-icon">
+                <i class="bi bi-rocket-takeoff"></i>
+              </div>
+              <h3>Evolução contínua</h3>
+            </div>
+            <p class="pillar-description">
+              Acompanhamos a evolução do sistema com melhorias constantes,
+              ajustes e suporte técnico responsável.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Solutions Section -->
     <section class="solutions" id="solucoes">
-        <div class="container">
-            <div class="section-header-modern">
-                <div class="section-badge">
-                    <span>Soluções</span>
-                </div>
-                <h2>O que desenvolvemos</h2>
-                <p class="section-subtitle">Sistemas robustos para diferentes necessidades de negócio</p>
-            </div>
-            
-            <div class="solutions-grid-modern">
-                <!-- Sistemas de negócio -->
-                <div class="solution-card-modern business-systems">
-                    <div class="solution-image-container">
-                        <picture>
-                            <source srcset="img/sistemas_empresariais.webp" type="image/webp">
-                            <img src="img/sistemas_empresariais.png" alt="Sistemas empresariais robustos - ERP, CRM e soluções corporativas" class="solution-image" loading="lazy">
-                        </picture>
-                        <div class="solution-overlay"></div>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Sistemas de negócio</h3>
-                        <p class="solution-description">Aplicações robustas para operações críticas, fluxos complexos e processos essenciais da empresa.</p>
-                    </div>
-                </div>
-
-                <!-- Plataformas web e mobile -->
-                <div class="solution-card-modern platforms">
-                    <div class="solution-image-container">
-                        <picture>
-                            <source srcset="img/web_mob.webp" type="image/webp">
-                            <img src="img/web_mob.png" alt="Desenvolvimento web e mobile - aplicativos multiplataforma e responsivos" class="solution-image" loading="lazy">
-                        </picture>
-                        <div class="solution-overlay"></div>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Plataformas web e mobile</h3>
-                        <p class="solution-description">Soluções digitais acessíveis, bem projetadas e preparadas para uso real em produção.</p>
-                    </div>
-                </div>
-
-                <!-- Integrações entre sistemas -->
-                <div class="solution-card-modern integrations">
-                    <div class="solution-image-container">
-                        <picture>
-                            <source srcset="img/integracao_sistemas.webp" type="image/webp">
-                            <img src="img/integracao_sistemas.png" alt="Integração de Sistemas" class="solution-image" loading="lazy">
-                        </picture>
-                        <div class="solution-overlay"></div>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Integrações entre sistemas</h3>
-                        <p class="solution-description">Conectamos sistemas, dados e serviços para garantir eficiência e fluidez operacional.</p>
-                    </div>
-                </div>
-
-                <!-- Arquitetura e modernização -->
-                <div class="solution-card-modern architecture">
-                    <div class="solution-image-container">
-                        <picture>
-                            <source srcset="img/arquitetura_modernizacao.webp" type="image/webp">
-                            <img src="img/arquitetura_modernizacao.png" alt="Arquitetura e Modernização" class="solution-image" loading="lazy">
-                        </picture>
-                        <div class="solution-overlay"></div>
-                    </div>
-                    <div class="solution-content">
-                        <h3>Arquitetura e modernização</h3>
-                        <p class="solution-description">Análise, reestruturação e evolução de sistemas existentes para melhorar desempenho e escalabilidade.</p>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Nossas soluções</span>
+          </div>
+          <h2>O que desenvolvemos</h2>
+          <p class="section-subtitle">
+            Sistemas robustos para diferentes necessidades de negócio
+          </p>
         </div>
+
+        <div class="solutions-list">
+          <div class="solution-row">
+            <span class="solution-number">01</span>
+            <h3 class="solution-title">Sistemas de negócio</h3>
+            <p class="solution-description">
+              Aplicações corporativas robustas e escaláveis, projetadas para
+              sustentar operações de missão crítica, orquestrar fluxos complexos
+              de ponta a ponta e garantir a eficiência contínua dos processos
+              essenciais da empresa.
+            </p>
+          </div>
+
+          <div class="solution-row">
+            <span class="solution-number">02</span>
+            <h3 class="solution-title">Plataformas web e mobile</h3>
+            <p class="solution-description">
+              Soluções digitais desenvolvidas com rigor em acessibilidade e
+              usabilidade, fundamentadas em design estratégico e arquitetura de
+              software resiliente, validadas e prontas para operação sustentável
+              e de alta performance em ambientes reais de produção.
+            </p>
+          </div>
+
+          <div class="solution-row">
+            <span class="solution-number">03</span>
+            <h3 class="solution-title">Integrações entre sistemas</h3>
+            <p class="solution-description">
+              Integração avançada de ecossistemas de software, arquiteturas de
+              dados e serviços de terceiros. A interoperabilidade contínua entre
+              plataformas elimina silos de informação, automatiza fluxos de
+              trabalho e assegura máxima eficiência técnica e fluidez em toda a
+              cadeia operacional.
+            </p>
+          </div>
+
+          <div class="solution-row">
+            <span class="solution-number">04</span>
+            <h3 class="solution-title">Arquitetura e modernização</h3>
+            <p class="solution-description">
+              Diagnóstico técnico, refatoração arquitetural e modernização de
+              sistemas legados. A evolução contínua da base de código e da
+              infraestrutura visa mitigar débitos técnicos, otimizar o consumo
+              de recursos e assegurar escalabilidade elástica, elevando o
+              desempenho para suportar demandas operacionais de alta
+              complexidade.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="tecnologia">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Tecnologia</span>
+          </div>
+          <h2>Tecnologia aplicada com critério</h2>
+          <p class="section-subtitle">
+            Trabalhamos com tecnologias modernas e amplamente adotadas pelo
+            mercado, escolhidas de acordo com o contexto de cada desafio.
+          </p>
+        </div>
+
+        <div class="tech-stack-sections">
+          <div class="tech-scroll-track">
+            <!-- Linguagens e fundamentos -->
+            <div class="tech-category">
+              <h3 class="tech-category-title">Linguagens e fundamentos</h3>
+              <div class="tech-items">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">C#</span>
+              </div>
+            </div>
+
+            <!-- Frameworks e plataformas -->
+            <div class="tech-category">
+              <h3 class="tech-category-title">
+                Frameworks e plataformas de aplicação
+              </h3>
+              <div class="tech-items">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Django</span>
+              </div>
+            </div>
+
+            <!-- Bancos de dados -->
+            <div class="tech-category">
+              <h3 class="tech-category-title">
+                Bancos de dados e armazenamento
+              </h3>
+              <div class="tech-items">
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">SQLite</span>
+              </div>
+            </div>
+
+            <!-- Cloud e DevOps -->
+            <div class="tech-category">
+              <h3 class="tech-category-title">
+                Cloud, infraestrutura e DevOps
+              </h3>
+              <div class="tech-items">
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">Microsoft Azure</span>
+                <span class="tech-tag">Google Cloud</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Kubernetes</span>
+                <span class="tech-tag">Terraform</span>
+              </div>
+            </div>
+
+            <!-- Ferramentas -->
+            <div class="tech-category">
+              <h3 class="tech-category-title">
+                Ferramentas de desenvolvimento
+              </h3>
+              <div class="tech-items">
+                <span class="tech-tag">Git</span>
+                <span class="tech-tag">Visual Studio Code</span>
+                <span class="tech-tag">IntelliJ IDEA</span>
+                <span class="tech-tag">CI/CD pipelines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-philosophy">
+          <h3>Como usamos tecnologia</h3>
+          <p style="text-align: center">
+            A tecnologia é sempre um meio para resolver problemas reais de
+            negócio. As escolhas técnicas são feitas com base em maturidade,
+            comunidade, suporte, custo operacional e aderência ao cenário do
+            cliente.
+          </p>
+        </div>
+      </div>
     </section>
 
     <!-- Target Audience Section -->
     <section class="target-audience-modern" id="para-quem-e">
-        <div class="container">
-            <div class="section-header-modern">
-                <div class="section-badge">
-                    <span>Para Quem É</span>
-                </div>
-                <h2>Empresas que levam tecnologia a sério</h2>
-                <p class="section-subtitle">Nossos clientes compartilham algumas características importantes</p>
-            </div>
-            
-            <div class="audience-grid-modern">
-                <div class="audience-card-modern growth">
-                    <div class="audience-header">
-                        <div class="audience-icon">
-                            <div class="growth-chart">
-                                <div class="growth-bars">
-                                    <div class="growth-bar bar-1"></div>
-                                    <div class="growth-bar bar-2"></div>
-                                    <div class="growth-bar bar-3"></div>
-                                    <div class="growth-bar bar-4"></div>
-                                </div>
-                                <div class="growth-trend"></div>
-                            </div>
-                        </div>
-                        <h3>Empresas em crescimento</h3>
-                    </div>
-                    <p class="audience-description">Negócios que precisam de sistemas que acompanhem seu ritmo de evolução e escalem junto com a operação.</p>
-                </div>
-
-                <div class="audience-card-modern complexity">
-                    <div class="audience-header">
-                        <div class="audience-icon">
-                            <div class="complexity-network">
-                                <div class="complexity-nodes">
-                                    <div class="comp-node node-1"></div>
-                                    <div class="comp-node node-2"></div>
-                                    <div class="comp-node node-3"></div>
-                                    <div class="comp-node node-4"></div>
-                                </div>
-                                <div class="complexity-connections"></div>
-                            </div>
-                        </div>
-                        <h3>Operações complexas</h3>
-                    </div>
-                    <p class="audience-description">Empresas com processos únicos que não se encaixam em soluções prontas do mercado.</p>
-                </div>
-
-                <div class="audience-card-modern reliability">
-                    <div class="audience-header">
-                        <div class="audience-icon">
-                            <div class="reliability-shield">
-                                <div class="shield-layers">
-                                    <div class="shield-layer layer-1"></div>
-                                    <div class="shield-layer layer-2"></div>
-                                    <div class="shield-core"></div>
-                                </div>
-                                <div class="shield-check"></div>
-                            </div>
-                        </div>
-                        <h3>Foco em confiabilidade</h3>
-                    </div>
-                    <p class="audience-description">Organizações que dependem de sistemas estáveis para suas operações críticas e não podem aceitar falhas.</p>
-                </div>
-
-                <div class="audience-card-modern vision">
-                    <div class="audience-header">
-                        <div class="audience-icon">
-                            <div class="vision-scope">
-                                <div class="scope-rings">
-                                    <div class="scope-ring ring-1"></div>
-                                    <div class="scope-ring ring-2"></div>
-                                    <div class="scope-ring ring-3"></div>
-                                </div>
-                                <div class="scope-center"></div>
-                            </div>
-                        </div>
-                        <h3>Visão de longo prazo</h3>
-                    </div>
-                    <p class="audience-description">Lideranças que pensam em construir bases tecnológicas sólidas para sustentar o crescimento dos próximos anos.</p>
-                </div>
-            </div>
-
-            <div class="audience-cta-modern">
-                <div class="audience-quote">
-                    <p>"Se sua empresa se identifica com esses critérios, provavelmente somos o parceiro ideal para transformar seus desafios em soluções digitais confiáveis."</p>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Para quem é, hoje e sempre.</span>
+          </div>
+          <h2>Empresas que crescem com a NOOMA</h2>
         </div>
+
+        <div class="audience-logo-grid">
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/fiergs.webp"
+              alt="FiERGS"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/fineasy.webp"
+              alt="Fineasy Tech"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/cliente3.webp"
+              alt="Parceiro Nooma Digital"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/cliente4.webp"
+              alt="Parceiro Nooma Digital"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img src="img/logos/ndd.webp" alt="NDD" class="audience-logo-img" loading="lazy" />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/moss.webp"
+              alt="MOSS"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/quanta.webp"
+              alt="Quanta Previdência"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/renner.webp"
+              alt="Renner"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/slc.webp"
+              alt="SLC Agrícola"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/topazio.webp"
+              alt="Banco Topázio"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/unicred.webp"
+              alt="Unicred"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="audience-logo-cell">
+            <img
+              src="img/logos/prontosul.webp"
+              alt="Grupo Prontosul"
+              class="audience-logo-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="audience-features-card">
+          <div class="audience-features-header">
+            <h2>Empresas que levam tecnologia a sério</h2>
+            <p>
+              Nossos clientes compartilham algumas características importantes
+            </p>
+          </div>
+
+          <div class="audience-grid-modern">
+            <div class="audience-card-modern">
+              <h3>Empresas em crescimento</h3>
+              <p class="audience-description">
+                Negócios que precisam de sistemas que acompanhem seu ritmo de
+                evolução e escalem com a operação.
+              </p>
+            </div>
+            <div class="audience-card-modern">
+              <h3>Operações complexas</h3>
+              <p class="audience-description">
+                Empresas com processos únicos que não se encaixam em soluções
+                prontas do mercado.
+              </p>
+            </div>
+            <div class="audience-card-modern">
+              <h3>Foco em confiabilidade</h3>
+              <p class="audience-description">
+                Organizações que dependem de sistemas estáveis para suas
+                operações críticas e não podem aceitar falhas.
+              </p>
+            </div>
+            <div class="audience-card-modern">
+              <h3>Visão de longo prazo</h3>
+              <p class="audience-description">
+                Lideranças que pensam em construir bases tecnológicas sólidas
+                para sustentar o crescimento futuro.
+              </p>
+            </div>
+          </div>
+
+          <div class="audience-quote-card">
+            <p>
+              "Se sua empresa se identifica com esses critérios, provavelmente
+              somos o parceiro ideal para transformar seus desafios em soluções
+              digitais confiáveis."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-modern" id="investimento">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Investimento</span>
+          </div>
+          <h2>Planos &amp; Investimento</h2>
+          <p class="section-subtitle">
+            Escolha o plano ideal para o crescimento da sua empresa
+          </p>
+        </div>
+
+        <div class="pricing-cards-grid">
+          <!-- Starter -->
+          <div class="pricing-card">
+            <h3 class="pricing-plan-name">Starter</h3>
+            <div class="pricing-plan-meta">
+              <p class="pricing-plan-tagline">Para começar</p>
+              <p class="pricing-plan-desc">
+                Ideal para pequenas empresas que precisam de um sistema básico e
+                funcional.
+              </p>
+            </div>
+            <div class="pricing-divider"></div>
+            <ul class="pricing-features">
+              <li>✓&nbsp; Até 3 módulos</li>
+              <li>✓&nbsp; Suporte por email</li>
+              <li>✓&nbsp; Deploy em nuvem</li>
+              <li>✓&nbsp; 1 integração externa</li>
+            </ul>
+            <p class="pricing-price">A partir de R$ 15k</p>
+            <a
+              href="/pages/contato.html"
+              class="pricing-btn pricing-btn-secondary"
+              >Falar com especialista</a
+            >
+          </div>
+
+          <!-- Crescimento (featured) -->
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-popular-badge">Mais popular</div>
+            <h3 class="pricing-plan-name">Crescimento</h3>
+            <div class="pricing-plan-meta">
+              <p class="pricing-plan-tagline">Para crescer</p>
+              <p class="pricing-plan-desc">
+                Para empresas em expansão que precisam de sistemas robustos e
+                escaláveis.
+              </p>
+            </div>
+            <div class="pricing-divider"></div>
+            <ul class="pricing-features">
+              <li>✓&nbsp; Módulos ilimitados</li>
+              <li>✓&nbsp; Suporte prioritário 24/7</li>
+              <li>✓&nbsp; Deploy multi-cloud</li>
+              <li>✓&nbsp; Integrações ilimitadas</li>
+              <li>✓&nbsp; IA integrada</li>
+              <li>✓&nbsp; Manutenção completa</li>
+            </ul>
+            <p class="pricing-price">A partir de R$ 35k</p>
+            <a
+              href="/pages/contato.html"
+              class="pricing-btn pricing-btn-primary"
+              >Falar com especialista</a
+            >
+          </div>
+
+          <!-- Scale -->
+          <div class="pricing-card">
+            <h3 class="pricing-plan-name">Scale</h3>
+            <div class="pricing-plan-meta">
+              <p class="pricing-plan-tagline">Para escalar</p>
+              <p class="pricing-plan-desc">
+                Para grandes empresas com necessidades complexas e times
+                dedicados.
+              </p>
+            </div>
+            <div class="pricing-divider"></div>
+            <ul class="pricing-features">
+              <li>✓&nbsp; Arquitetura enterprise</li>
+              <li>✓&nbsp; Time dedicado</li>
+              <li>✓&nbsp; SLA garantido</li>
+              <li>✓&nbsp; Consultoria estratégica</li>
+            </ul>
+            <p class="pricing-price">Sob consulta</p>
+            <a
+              href="/pages/contato.html"
+              class="pricing-btn pricing-btn-secondary"
+              >Falar com especialista</a
+            >
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- CTA Section -->
     <section class="cta" id="contato">
-        <div class="container">
-            <div class="cta-content-modern">
-                <h2>Se você precisa de um sistema confiável para sustentar o crescimento do seu negócio, vamos conversar.</h2>
-                <a href="contato.html" class="btn-cta-modern">Entrar em contato</a>
-            </div>
+      <div class="container">
+        <div class="cta-content-modern">
+          <h2>
+            <span class="cta-heading-small"
+              >Precisa de um sistema confiável?</span
+            >
+            <span class="cta-heading-big">Vamos conversar.</span>
+          </h2>
+          <a class="btn-cta-modern" href="/pages/contato.html"
+            >Entrar em contato ↗</a
+          >
         </div>
+      </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <img src="img/03 Logo Nooma Branco.png" alt="Nooma Digital" style="height: 40px; margin-bottom: 1rem;">
-                    <p>Referência em sistemas customizados com agilidade e segurança.</p>
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <!-- Linha superior: [links + contato] | ícones sociais -->
+          <div class="footer-top-row">
+            <!-- Grupo esquerdo: links + contato (gap 64px entre colunas) -->
+            <div class="footer-left-group">
+              <!-- Coluna de links -->
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <!-- Coluna de contato -->
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
                 </div>
-                <div class="footer-section">
-                    <h4>Links Rápidos</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="solucoes.html">Soluções</a></li>
-                        <li><a href="blog.html">Blog</a></li>
-                        <li><a href="carreiras.html">Carreiras</a></li>
-                        <li><a href="contato.html">Contato</a></li>
-                    </ul>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
                 </div>
-                <div class="footer-section">
-                    <h4>Contato</h4>
-                    <p>Para oportunidades de carreira:</p>
-                    <p>people@nooma.digital</p>
-                </div>
+              </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2020 Nooma Digital. Todos os direitos reservados.</p>
+
+            <!-- Coluna de ícones sociais -->
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
             </div>
+          </div>
+
+          <!-- Wordmark grande -->
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="img/logo-nooma.svg" alt="nooma" />
+          </div>
         </div>
+      </div>
     </footer>
 
     <!-- Modern Navigation -->
-    <button class="cmd-trigger" data-label="Buscar" aria-label="Abrir busca (atalho: Command K)">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"/>
-            <path d="m21 21-4.35-4.35"/>
-        </svg>
-        <span>Buscar</span>
-        <kbd aria-hidden="true">⌘K</kbd>
-    </button>
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
 
-    <nav class="modern-bottom-bar" aria-label="Navegação secundária">
-        <a href="index.html" class="bar-item active" data-label="Início" aria-label="Ir para página inicial" aria-current="page">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                <polyline points="9,22 9,12 15,12 15,22"/>
-            </svg>
-        </a>
-        
-        <a href="solucoes.html" class="bar-item" data-label="Soluções" aria-label="Ver soluções">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <circle cx="12" cy="12" r="3"/>
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1 1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-            </svg>
-        </a>
-        
-        <div class="bar-separator"></div>
-        
-        <a href="carreiras.html" class="bar-item" data-label="Carreiras" aria-label="Ver carreiras">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                <line x1="8" y1="21" x2="16" y2="21"/>
-                <line x1="12" y1="17" x2="12" y2="21"/>
-            </svg>
-        </a>
-        
-        <a href="contato.html" class="bar-item" data-label="Contato" aria-label="Entrar em contato">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline points="22,6 12,13 2,6"/>
-            </svg>
-        </a>
-        
-        <div class="bar-separator"></div>
-        
-    </div>
-
-    <div class="cmd-palette" role="dialog" aria-label="Busca rápida" aria-modal="true">
-        <div class="cmd-search">
-            <label for="cmd-search-input" class="visually-hidden">Buscar páginas e soluções</label>
-            <input type="text" id="cmd-search-input" placeholder="Buscar páginas, soluções..." autocomplete="off" />
-        </div>
+      <div class="cmd-palette" id="cmdPalette">
         <div class="cmd-results">
-            <div class="cmd-item" onclick="window.location.href='index.html'">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                </svg>
-                Página Inicial
-                <kbd>atual</kbd>
-            </div>
-            <div class="cmd-item" onclick="window.location.href='solucoes.html'">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="3"/>
-                </svg>
-                Soluções
-            </div>
-            <div class="cmd-item" onclick="window.location.href='blog.html'">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-                </svg>
-                Blog
-            </div>
-            <div class="cmd-item" onclick="window.location.href='carreiras.html'">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                </svg>
-                Carreiras
-            </div>
-            <div class="cmd-item" onclick="window.location.href='contato.html'">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                </svg>
-                Contato
-            </div>
+          <a class="cmd-item cmd-item--active" href="/">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </a>
+          <a class="cmd-item" href="/pages/solucoes.html">
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </a>
+          <a class="cmd-item" href="/pages/blog.html">
+            <i class="bi bi-journals"></i>
+            Blog
+          </a>
+          <a class="cmd-item" href="/pages/carreiras.html">
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </a>
+          <a class="cmd-item" href="/pages/contato.html">
+            <i class="bi bi-phone"></i>
+            Contato
+          </a>
         </div>
+      </div>
     </div>
 
-    <script src="script.js" defer></script>
-    <script src="modern-navigation.js" defer></script>
-</body>
+    <script>
+      /* === script.js === */
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            e.preventDefault();
+            if (window.smoothScrollTo) {
+              window.smoothScrollTo(target);
+            } else {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          }
+        });
+      });
+
+      // Add scroll animation to elements
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+          }
+        });
+      }, observerOptions);
+
+      // Apply animation to cards and sections
+      document
+        .querySelectorAll(".service-card, .solution-card, .tech-item")
+        .forEach((el) => {
+          el.style.opacity = "0";
+          el.style.transform = "translateY(30px)";
+          el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+          observer.observe(el);
+        });
+
+      document.querySelectorAll(".pricing-card").forEach((el, i) => {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(30px)";
+        el.style.transition = `opacity 0.6s ease ${i * 0.12}s, transform 0.6s ease ${i * 0.12}s`;
+        observer.observe(el);
+      });
+
+      // Form handling (for future contact forms)
+      function handleFormSubmit(event) {
+        event.preventDefault();
+        const formData = new FormData(event.target);
+        const data = Object.fromEntries(formData.entries());
+
+        // Simulate form submission
+        console.log("Form submitted:", data);
+
+        // Show success message
+        showNotification(
+          "Mensagem enviada com sucesso! Entraremos em contato em breve.",
+        );
+
+        // Reset form
+        event.target.reset();
+      }
+
+      // Notification system
+      function showNotification(message, type = "success") {
+        const notification = document.createElement("div");
+        notification.className = `notification notification-${type}`;
+        notification.textContent = message;
+        notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: ${type === "success" ? "#10b981" : "#ef4444"};
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        z-index: 9999;
+        animation: slideIn 0.3s ease;
+    `;
+
+        document.body.appendChild(notification);
+
+        setTimeout(() => {
+          notification.style.animation = "slideOut 0.3s ease";
+          setTimeout(() => notification.remove(), 300);
+        }, 3000);
+      }
+
+      // Add CSS animations dynamically
+      const style = document.createElement("style");
+      style.textContent = `
+    @keyframes slideIn {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    @keyframes slideOut {
+        from {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        to {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+    }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+    }
+`;
+      document.head.appendChild(style);
+
+      // Dynamic year in footer
+      document.addEventListener("DOMContentLoaded", () => {
+        const yearElements = document.querySelectorAll(".current-year");
+        const currentYear = new Date().getFullYear();
+        yearElements.forEach((el) => (el.textContent = currentYear));
+      });
+
+      // Parallax effect for hero section
+      window.addEventListener("scroll", () => {
+        const scrolled = window.pageYOffset;
+        const hero = document.querySelector(".hero");
+        if (hero && scrolled < 600) {
+          hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+        }
+      });
+
+      // Add hover effects to buttons
+      document.querySelectorAll(".btn").forEach((btn) => {
+        btn.addEventListener("mouseenter", function (e) {
+          const rect = this.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+          const ripple = document.createElement("span");
+          ripple.style.cssText = `
+            position: absolute;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            pointer-events: none;
+            width: 100px;
+            height: 100px;
+            transform: translate(-50%, -50%);
+            left: ${x}px;
+            top: ${y}px;
+            animation: ripple 0.6s ease-out;
+        `;
+
+          this.style.position = "relative";
+          this.style.overflow = "hidden";
+          this.appendChild(ripple);
+
+          setTimeout(() => ripple.remove(), 600);
+        });
+      });
+
+      // Add ripple animation
+      const rippleStyle = document.createElement("style");
+      rippleStyle.textContent = `
+    @keyframes ripple {
+        from {
+            width: 0;
+            height: 0;
+            opacity: 1;
+        }
+        to {
+            width: 300px;
+            height: 300px;
+            opacity: 0;
+        }
+    }
+`;
+      document.head.appendChild(rippleStyle);
+    </script>
+    <script>
+      /* === modern-navigation.js === */
+      // ============================================
+      // NAVEGAÇÃO MODERNA - NOOMA DIGITAL
+      // ============================================
+
+      class ModernNavigation {
+        constructor() {
+          this.init();
+          this.setupLazyLoading();
+          this.setupParallax();
+        }
+
+        init() {
+          this.createCommandPalette();
+
+          // Event listeners
+          this.setupEventListeners();
+
+          // Inicializar estado
+          this.currentSection = 0;
+          this.updateActiveSection();
+        }
+
+        createCommandPalette() {
+          if (document.querySelector(".cmd-trigger")) return;
+
+          const cmdTrigger = document.createElement("div");
+          cmdTrigger.className = "cmd-trigger";
+          cmdTrigger.innerHTML = `
+            <span>Menu</span>
+            <kbd>⌘K</kbd>
+        `;
+          document.body.appendChild(cmdTrigger);
+
+          const cmdPalette = document.createElement("div");
+          cmdPalette.className = "cmd-palette";
+          cmdPalette.id = "cmdPalette";
+          cmdPalette.innerHTML = `
+            <div class="cmd-search">
+                <input type="text" id="cmdSearch" placeholder="Digite para navegar ou buscar..." />
+            </div>
+            <div class="cmd-results" id="cmdResults">
+                <div class="cmd-item" data-action="home">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    </svg>
+                    <span>Ir para Home</span>
+                    <kbd>⌘1</kbd>
+                </div>
+                <div class="cmd-item" data-action="solucoes">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    </svg>
+                    <span>Ver Soluções</span>
+                    <kbd>⌘2</kbd>
+                </div>
+                <div class="cmd-item" data-action="casos">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="20" x2="18" y2="10"/>
+                        <line x1="12" y1="20" x2="12" y2="4"/>
+                    </svg>
+                    <span>Casos de Sucesso</span>
+                    <kbd>⌘3</kbd>
+                </div>
+                <div class="cmd-item" data-action="contact">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07"/>
+                    </svg>
+                    <span>Entrar em Contato</span>
+                    <kbd>⌘C</kbd>
+                </div>
+            </div>
+        `;
+          document.body.appendChild(cmdPalette);
+        }
+
+        setupEventListeners() {
+          // Command palette
+          document.addEventListener("keydown", (e) => {
+            // CMD+K to open palette
+            if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+              e.preventDefault();
+              this.toggleCommandPalette();
+            }
+
+            // ESC to close palette
+            if (e.key === "Escape") {
+              this.closeCommandPalette();
+            }
+
+            // Shortcuts
+            if (e.metaKey || e.ctrlKey) {
+              switch (e.key) {
+                case "1":
+                  this.navigateToSection("home");
+                  break;
+                case "2":
+                  this.navigateToSection("solucoes");
+                  break;
+                case "3":
+                  this.navigateToSection("casos");
+                  break;
+                case "c":
+                  window.location.href = "/pages/contato.html";
+                  break;
+              }
+            }
+          });
+
+          // CMD trigger click
+          document
+            .querySelector(".cmd-trigger")
+            ?.addEventListener("click", () => {
+              this.toggleCommandPalette();
+            });
+
+          // Close on click outside
+          document.addEventListener("click", (e) => {
+            const palette = document.getElementById("cmdPalette");
+            const trigger = document.querySelector(".cmd-trigger");
+            if (
+              palette?.classList.contains("active") &&
+              !palette.contains(e.target) &&
+              !trigger?.contains(e.target)
+            ) {
+              this.closeCommandPalette();
+            }
+          });
+
+          // CMD palette items
+          document.querySelectorAll(".cmd-item").forEach((item) => {
+            item.addEventListener("click", (e) => {
+              const action = e.currentTarget.dataset.action;
+              this.executeCommand(action);
+            });
+          });
+
+          // CMD search
+          const cmdSearch = document.getElementById("cmdSearch");
+          if (cmdSearch) {
+            cmdSearch.addEventListener("input", (e) => {
+              this.filterCommands(e.target.value);
+            });
+          }
+
+          // Scroll event for indicators
+          window.addEventListener("scroll", () => {
+            this.updateActiveSection();
+          });
+        }
+
+        navigateToSection(sectionId) {
+          // Verifica se estamos na página index
+          const isIndexPage =
+            window.location.pathname.endsWith("index.html") ||
+            window.location.pathname === "/" ||
+            window.location.pathname.endsWith("/");
+
+          // Se não estamos na página index e a seção é uma das principais
+          if (
+            !isIndexPage &&
+            ["home", "sobre", "solucoes", "casos", "tecnologia"].includes(
+              sectionId,
+            )
+          ) {
+            // Redireciona para index.html com a âncora
+            if (sectionId === "home") {
+              window.location.href = "/";
+            } else {
+              window.location.href = `/#${sectionId}`;
+            }
+            return;
+          }
+
+          // Se estamos na página index, tenta fazer scroll para a seção
+          const element = document.getElementById(sectionId);
+          if (element) {
+            if (window.smoothScrollTo) {
+              window.smoothScrollTo(element);
+            } else {
+              element.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          } else if (sectionId === "carreiras") {
+            window.location.href = "/pages/carreiras.html";
+          } else if (sectionId === "home" && !element) {
+            // Se não encontrar seção home, vai para o topo ou index.html
+            window.location.href = "/";
+          }
+          this.closeCommandPalette();
+        }
+
+        toggleCommandPalette() {
+          const palette = document.getElementById("cmdPalette");
+          const isOpen = palette.classList.contains("active");
+
+          if (isOpen) {
+            this.closeCommandPalette();
+          } else {
+            palette.classList.add("active");
+          }
+        }
+
+        closeCommandPalette() {
+          document.getElementById("cmdPalette")?.classList.remove("active");
+        }
+
+        executeCommand(action) {
+          switch (action) {
+            case "home":
+            case "sobre":
+            case "solucoes":
+            case "casos":
+            case "tecnologia":
+              this.navigateToSection(action);
+              break;
+            case "contact":
+              window.location.href = "/pages/contato.html";
+              break;
+            case "carreiras":
+              window.location.href = "/pages/carreiras.html";
+              break;
+          }
+          this.closeCommandPalette();
+        }
+
+        filterCommands(query) {
+          const items = document.querySelectorAll(".cmd-item");
+          items.forEach((item) => {
+            const text = item.textContent.toLowerCase();
+            item.style.display = text.includes(query.toLowerCase())
+              ? "flex"
+              : "none";
+          });
+        }
+
+        updateActiveSection() {
+          // Mapeamento por limiares: cada item do menu cobre uma região contínua da página,
+          // na mesma ordem da rolagem (home -> casos -> sobre -> soluções).
+          // Seções órfãs (como-trabalhamos, tecnologia, para-quem-e, contato, footer)
+          // são absorvidas pelo item de menu vizinho anterior.
+          const scrollPosition = window.scrollY + window.innerHeight / 2;
+
+          const casos = document.getElementById("casos");
+          const sobre = document.getElementById("sobre");
+          const solucoes = document.getElementById("solucoes");
+
+          let activeSection = "home";
+          if (solucoes && scrollPosition >= solucoes.offsetTop) {
+            activeSection = "solucoes";
+          } else if (sobre && scrollPosition >= sobre.offsetTop) {
+            activeSection = "sobre";
+          } else if (casos && scrollPosition >= casos.offsetTop) {
+            activeSection = "casos";
+          }
+
+          // Atualiza bottom bar
+          document.querySelectorAll(".bar-item").forEach((item) => {
+            item.classList.remove("active");
+          });
+          const activeItem = document.querySelector(
+            `.bar-item[data-section="${activeSection}"]`,
+          );
+          if (activeItem) {
+            activeItem.classList.add("active");
+          }
+        }
+
+        // ============================================
+        // LAZY LOADING
+        // ============================================
+        setupLazyLoading() {
+          // Configurar Intersection Observer para lazy loading
+          const imageObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  const img = entry.target;
+
+                  // Se a imagem tem data-src, carrega a imagem
+                  if (img.dataset.src) {
+                    img.src = img.dataset.src;
+                    img.classList.add("loaded");
+
+                    // Remove data-src após carregar
+                    img.removeAttribute("data-src");
+
+                    // Para de observar esta imagem
+                    observer.unobserve(img);
+                  }
+                }
+              });
+            },
+            {
+              root: null,
+              rootMargin: "50px",
+              threshold: 0.01,
+            },
+          );
+
+          // Aplicar lazy loading em todas as imagens com data-src
+          document.querySelectorAll("img[data-src]").forEach((img) => {
+            imageObserver.observe(img);
+          });
+
+          // Converter imagens existentes para lazy loading
+          this.convertToLazyLoading();
+        }
+
+        convertToLazyLoading() {
+          // Desabilitado por agora - as imagens já estão carregadas
+          // Esta função estava causando o problema de imagens sumindo
+          return;
+
+          // Código comentado para referência futura
+          /*
+        // Pegar todas as imagens exceto logos e ícones pequenos
+        const images = document.querySelectorAll('img:not(.no-lazy)');
+        
+        images.forEach((img, index) => {
+            // Skip logo e imagens muito pequenas
+            if (img.src.includes('Logo') || img.width < 100) {
+                img.classList.add('no-lazy');
+                return;
+            }
+
+            // Se está abaixo do fold (não visível inicialmente)
+            if (img.getBoundingClientRect().top > window.innerHeight) {
+                const originalSrc = img.src;
+                img.dataset.src = originalSrc;
+                
+                // Placeholder com blur
+                img.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"%3E%3Crect width="1" height="1" fill="%23333"%3E%3C/rect%3E%3C/svg%3E';
+                img.classList.add('lazy-load');
+                
+                // Re-observar com o novo setup
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const lazyImg = entry.target;
+                            lazyImg.src = lazyImg.dataset.src;
+                            lazyImg.classList.add('loaded');
+                            lazyImg.classList.remove('lazy-load');
+                            observer.unobserve(lazyImg);
+                        }
+                    });
+                }, { rootMargin: '50px' });
+                
+                observer.observe(img);
+            }
+        });
+        */
+        }
+
+        // ============================================
+        // PARALLAX EFFECTS
+        // ============================================
+        setupParallax() {
+          // Identificar elementos para parallax
+          this.parallaxElements = [];
+
+          // REMOVIDO: Parallax de imagens para evitar problemas de visibilidade
+          // Apenas aplicar em elementos decorativos e cards
+
+          // Background patterns (se existirem)
+          document.querySelectorAll(".section-pattern").forEach((el) => {
+            this.parallaxElements.push({
+              element: el,
+              speed: 0.3,
+              offset: 0,
+            });
+          });
+
+          // Cards com efeito muito sutil
+          document
+            .querySelectorAll(".solution-card-modern, .case-card, .value-card")
+            .forEach((el, index) => {
+              this.parallaxElements.push({
+                element: el,
+                speed: 0.05, // Muito mais sutil
+                offset: 0,
+                type: "card",
+              });
+            });
+
+          // Section headers com efeito sutil
+          document.querySelectorAll(".section-header").forEach((el) => {
+            this.parallaxElements.push({
+              element: el,
+              speed: 0.03,
+              offset: 0,
+              type: "text",
+            });
+          });
+
+          // Iniciar parallax apenas se não for mobile
+          if (window.innerWidth > 768) {
+            this.initParallax();
+          }
+        }
+
+        initParallax() {
+          // Aplicar transformação inicial
+          this.updateParallax();
+
+          // Throttle para performance
+          let ticking = false;
+
+          const requestTick = () => {
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                this.updateParallax();
+                ticking = false;
+              });
+              ticking = true;
+            }
+          };
+
+          // Eventos
+          window.addEventListener("scroll", requestTick);
+          window.addEventListener("resize", () => {
+            this.updateParallax();
+          });
+        }
+
+        updateParallax() {
+          const scrolled = window.pageYOffset;
+          const winHeight = window.innerHeight;
+
+          this.parallaxElements.forEach((item) => {
+            const element = item.element;
+            const rect = element.getBoundingClientRect();
+            const speed = item.speed;
+
+            // Só aplica parallax se elemento está visível
+            if (rect.bottom >= -100 && rect.top <= winHeight + 100) {
+              // Calcular o deslocamento baseado na posição do elemento na viewport
+              const elementTop = rect.top + scrolled;
+              const elementCenter = elementTop + element.offsetHeight / 2;
+              const screenCenter = scrolled + winHeight / 2;
+              const distance = elementCenter - screenCenter;
+              const yPos = distance * speed * 0.1; // Reduzido para ser mais sutil
+
+              if (item.type === "card") {
+                // Para cards, efeito muito mais sutil
+                const cardTransform = `translateY(${yPos * 0.2}px)`;
+                element.style.transform = cardTransform;
+              } else {
+                // Para imagens - efeito mais controlado
+                // Limitar o movimento para não sair do container
+                const limitedYPos = Math.max(-50, Math.min(50, yPos));
+                element.style.transform = `translateY(${limitedYPos}px)`;
+              }
+            } else {
+              // Reset transform quando fora da viewport
+              element.style.transform = "translateY(0)";
+            }
+          });
+        }
+      }
+
+      // Inicializar quando DOM estiver pronto
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", () => {
+          window.modernNav = new ModernNavigation();
+        });
+      } else {
+        window.modernNav = new ModernNavigation();
+      }
+    </script>
+
+    <!-- Dot Mesh Background Animation -->
+    <script>
+      (function () {
+        const canvas = document.getElementById("dot-grid");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+
+        const SP = 8;
+        const DR = 0.82;
+        const BASE = 0.115;
+        const GLOW_THRESHOLD = 0.18;
+
+        let W, H, COLS, ROWS, N, bright, locked;
+        let staticCanvas = null;
+
+        const C = {
+          dimDot: "rgba(195,190,182, 0.130)",
+          glowA: (a) => `rgba(248,244,236,${a})`,
+          glowB: (a) => `rgba(210,203,190,${a})`,
+          glowC: (a) => `rgba(162,155,144,${a})`,
+          core: (a) => `rgba(255,252,244,${a})`,
+        };
+
+        const tweenPool = [];
+
+        function easeOut(t) {
+          return 1 - (1 - t) * (1 - t);
+        }
+
+        function addTween(i, peak, totalDuration, delay) {
+          tweenPool.push({
+            i,
+            peak,
+            totalDuration,
+            delay: delay || 0,
+            elapsed: 0,
+          });
+        }
+
+        function updateTweens(dtSec) {
+          for (let j = tweenPool.length - 1; j >= 0; j--) {
+            const tw = tweenPool[j];
+            if (tw.delay > 0) {
+              tw.delay -= dtSec;
+              continue;
+            }
+            tw.elapsed += dtSec;
+            const half = tw.totalDuration * 0.5;
+            if (tw.elapsed < half) {
+              bright[tw.i] =
+                BASE + (tw.peak - BASE) * easeOut(tw.elapsed / half);
+            } else if (tw.elapsed < tw.totalDuration) {
+              bright[tw.i] =
+                tw.peak -
+                (tw.peak - BASE) * easeOut((tw.elapsed - half) / half);
+            } else {
+              bright[tw.i] = BASE;
+              locked[tw.i] = 0;
+              tweenPool[j] = tweenPool[tweenPool.length - 1];
+              tweenPool.pop();
+            }
+          }
+        }
+
+        function buildStaticGrid() {
+          staticCanvas = document.createElement("canvas");
+          staticCanvas.width = W;
+          staticCanvas.height = H;
+          const sCtx = staticCanvas.getContext("2d");
+          sCtx.fillStyle = C.dimDot;
+          sCtx.beginPath();
+          for (let i = 0; i < N; i++) {
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            sCtx.moveTo(x + DR, y);
+            sCtx.arc(x, y, DR, 0, Math.PI * 2);
+          }
+          sCtx.fill();
+        }
+
+        function initGrid() {
+          W = canvas.width = window.innerWidth;
+          H = canvas.height = window.innerHeight;
+          COLS = Math.ceil(W / SP) + 1;
+          ROWS = Math.ceil(H / SP) + 1;
+          N = COLS * ROWS;
+          bright = new Float32Array(N).fill(BASE);
+          locked = new Uint8Array(N);
+          tweenPool.length = 0;
+          buildStaticGrid();
+        }
+
+        initGrid();
+        window.addEventListener("resize", initGrid);
+
+        function sparkle() {
+          const c = Math.floor(Math.random() * COLS);
+          const r = Math.floor(Math.random() * ROWS);
+          const i = r * COLS + c;
+          if (locked[i]) return;
+          locked[i] = 1;
+          addTween(
+            i,
+            BASE + 0.06 + Math.random() * 0.14,
+            (0.18 + Math.random() * 0.36) * 2,
+            0,
+          );
+        }
+
+        let sparkleTimer = null;
+        let rafId = null;
+
+        function startSparkle() {
+          if (sparkleTimer !== null) return;
+          (function loop() {
+            sparkle();
+            sparkleTimer = setTimeout(loop, 80 + Math.random() * 180);
+          })();
+        }
+
+        function stopSparkle() {
+          clearTimeout(sparkleTimer);
+          sparkleTimer = null;
+        }
+
+        const FRAME_MS = 1000 / 30;
+        let lastFrameTime = 0;
+
+        function render(now) {
+          rafId = requestAnimationFrame(render);
+          const elapsed = now - lastFrameTime;
+          if (elapsed < FRAME_MS) return;
+          lastFrameTime = now - (elapsed % FRAME_MS);
+
+          updateTweens(Math.min(elapsed, 100) / 1000);
+
+          const w = canvas.width,
+            h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+
+          ctx.globalCompositeOperation = "source-over";
+          if (staticCanvas) ctx.drawImage(staticCanvas, 0, 0);
+
+          ctx.globalCompositeOperation = "lighter";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            const glowR = DR * 1.4 + b * 5.5;
+            const grd = ctx.createRadialGradient(x, y, 0, x, y, glowR);
+            grd.addColorStop(0, C.glowA(b * 0.19));
+            grd.addColorStop(0.28, C.glowB(b * 0.09));
+            grd.addColorStop(0.62, C.glowC(b * 0.032));
+            grd.addColorStop(1, "rgba(90,86,80,0)");
+            ctx.fillStyle = grd;
+            ctx.beginPath();
+            ctx.arc(x, y, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.globalCompositeOperation = "source-over";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            ctx.fillStyle = C.core(Math.min(1, b * 1.18));
+            ctx.beginPath();
+            ctx.arc(x, y, DR * (1.05 + b * 0.38), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        rafId = requestAnimationFrame(render);
+        startSparkle();
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+            stopSparkle();
+          } else {
+            if (rafId === null) rafId = requestAnimationFrame(render);
+            startSparkle();
+          }
+        });
+      })();
+    </script>
+    <script src="js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="js/gsap-animations.js"></script>
+  </body>
 </html>

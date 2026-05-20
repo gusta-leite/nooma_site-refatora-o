@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Nooma Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #0e0e0c;
+        --text: #ebeaea;
+        --text-soft: rgba(235, 234, 234, 0.8);
+        --text-mute: rgba(235, 234, 234, 0.45);
+        --grad-from: #364da1;
+        --grad-to: #d32583;
+        --accent: #e04d9b;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        background: var(--bg);
+        overflow: hidden;
+        font-family: "Space Mono", monospace;
+      }
+
+      /* ── ASCII canvas ── */
+      #ascii-bg {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      /* ── vignette overlay ── */
+      .vignette {
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 80% 70% at 50% 50%,
+          transparent 30%,
+          rgba(14, 14, 12, 0.72) 75%,
+          rgba(14, 14, 12, 0.96) 100%
+        );
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      /* ── content ── */
+      .page {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: clamp(1.5rem, 4vw, 3rem);
+      }
+
+      .card {
+        width: 100%;
+        max-width: 1180px;
+        border: 1px solid var(--accent);
+        border-radius: 24px;
+        padding: clamp(1.75rem, 4vw, 3rem);
+        background: linear-gradient(
+          115deg,
+          rgba(211, 37, 131, 0.12) 0%,
+          rgba(54, 77, 161, 0.12) 100%
+        );
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+      }
+
+      .hero-title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(2.75rem, 7.5vw, 5.625rem);
+        line-height: 0.95;
+        letter-spacing: -0.02em;
+        color: var(--text);
+        margin: 0;
+      }
+
+      .hero-title .grad {
+        background: linear-gradient(
+          90deg,
+          var(--grad-from) 0%,
+          var(--grad-to) 100%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+      }
+
+      .hero-sub {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 400;
+        font-size: clamp(1rem, 1.6vw, 1.5rem);
+        line-height: 1.17;
+        letter-spacing: -0.01em;
+        color: var(--text-soft);
+        margin: 0;
+      }
+
+      .hero-sub a {
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(235, 234, 234, 0.25);
+        transition:
+          border-color 0.25s,
+          color 0.25s;
+      }
+
+      .hero-sub a:hover {
+        color: var(--text);
+        border-bottom-color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="ascii-bg" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <main class="page">
+      <div class="card">
+        <h1 class="hero-title">
+          A página que você está procurando<span class="grad">
+            não existe.</span
+          >
+        </h1>
+        <p class="hero-sub">
+          Confira o URL ou volte para a <a href="/">página inicial</a>
+        </p>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        const canvas = document.getElementById("ascii-bg");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+
+        const SP = 8;
+        const DR = 0.82;
+        const BASE = 0.115;
+        const GLOW_THRESHOLD = 0.18;
+
+        let W, H, COLS, ROWS, N, bright, locked;
+        let staticCanvas = null;
+
+        const C = {
+          dimDot: "rgba(195,190,182, 0.130)",
+          glowA: (a) => `rgba(248,244,236,${a})`,
+          glowB: (a) => `rgba(210,203,190,${a})`,
+          glowC: (a) => `rgba(162,155,144,${a})`,
+          core: (a) => `rgba(255,252,244,${a})`,
+        };
+
+        const tweenPool = [];
+
+        function easeOut(t) {
+          return 1 - (1 - t) * (1 - t);
+        }
+
+        function addTween(i, peak, totalDuration, delay) {
+          tweenPool.push({
+            i,
+            peak,
+            totalDuration,
+            delay: delay || 0,
+            elapsed: 0,
+          });
+        }
+
+        function updateTweens(dtSec) {
+          for (let j = tweenPool.length - 1; j >= 0; j--) {
+            const tw = tweenPool[j];
+            if (tw.delay > 0) {
+              tw.delay -= dtSec;
+              continue;
+            }
+            tw.elapsed += dtSec;
+            const half = tw.totalDuration * 0.5;
+            if (tw.elapsed < half) {
+              bright[tw.i] =
+                BASE + (tw.peak - BASE) * easeOut(tw.elapsed / half);
+            } else if (tw.elapsed < tw.totalDuration) {
+              bright[tw.i] =
+                tw.peak -
+                (tw.peak - BASE) * easeOut((tw.elapsed - half) / half);
+            } else {
+              bright[tw.i] = BASE;
+              locked[tw.i] = 0;
+              tweenPool[j] = tweenPool[tweenPool.length - 1];
+              tweenPool.pop();
+            }
+          }
+        }
+
+        function buildStaticGrid() {
+          staticCanvas = document.createElement("canvas");
+          staticCanvas.width = W;
+          staticCanvas.height = H;
+          const sCtx = staticCanvas.getContext("2d");
+          sCtx.fillStyle = C.dimDot;
+          sCtx.beginPath();
+          for (let i = 0; i < N; i++) {
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            sCtx.moveTo(x + DR, y);
+            sCtx.arc(x, y, DR, 0, Math.PI * 2);
+          }
+          sCtx.fill();
+        }
+
+        function initGrid() {
+          W = canvas.width = window.innerWidth;
+          H = canvas.height = window.innerHeight;
+          COLS = Math.ceil(W / SP) + 1;
+          ROWS = Math.ceil(H / SP) + 1;
+          N = COLS * ROWS;
+          bright = new Float32Array(N).fill(BASE);
+          locked = new Uint8Array(N);
+          tweenPool.length = 0;
+          buildStaticGrid();
+        }
+
+        initGrid();
+        window.addEventListener("resize", initGrid);
+
+        // ── mouse lighting ───────────────────────────────────────
+        const MOUSE_RADIUS = 80;
+        const MOUSE_PEAK = 0.78;
+        const MOUSE_FALLOFF = 2.0;
+        const TRAIL_DECAY = 0.78;
+        const FOLLOW_EASE = 0.22;
+
+        let mouseBright = new Float32Array(N);
+        // Real cursor position (instant) and eased follower (fluid)
+        let realX = -9999,
+          realY = -9999;
+        let easeX = -9999,
+          easeY = -9999;
+        let prevX = -9999,
+          prevY = -9999;
+
+        window.addEventListener("resize", () => {
+          mouseBright = new Float32Array(N);
+        });
+
+        window.addEventListener("mousemove", (e) => {
+          realX = e.clientX;
+          realY = e.clientY;
+          // First contact — snap eased follower to cursor so it doesn't fly in from (-9999)
+          if (easeX < 0) {
+            easeX = realX;
+            easeY = realY;
+            prevX = realX;
+            prevY = realY;
+          }
+        });
+        window.addEventListener("mouseleave", () => {
+          realX = -9999;
+          realY = -9999;
+        });
+
+        function stampInfluence(cx, cy) {
+          const r = MOUSE_RADIUS;
+          const c0 = Math.max(0, Math.floor((cx - r) / SP));
+          const c1 = Math.min(COLS - 1, Math.ceil((cx + r) / SP));
+          const r0 = Math.max(0, Math.floor((cy - r) / SP));
+          const r1 = Math.min(ROWS - 1, Math.ceil((cy + r) / SP));
+          const r2 = r * r;
+
+          for (let row = r0; row <= r1; row++) {
+            for (let col = c0; col <= c1; col++) {
+              const px = col * SP + SP * 0.5;
+              const py = row * SP + SP * 0.5;
+              const dx = px - cx,
+                dy = py - cy;
+              const d2 = dx * dx + dy * dy;
+              if (d2 > r2) continue;
+              const t = 1 - Math.sqrt(d2) / r;
+              const val = MOUSE_PEAK * Math.pow(t, MOUSE_FALLOFF);
+              const idx = row * COLS + col;
+              if (val > mouseBright[idx]) mouseBright[idx] = val;
+            }
+          }
+        }
+
+        function updateMouse() {
+          // Single-stage decay — short, water-like trail
+          for (let i = 0; i < N; i++) {
+            const v = mouseBright[i];
+            if (v === 0) continue;
+            mouseBright[i] = v * TRAIL_DECAY;
+            if (mouseBright[i] < 0.003) mouseBright[i] = 0;
+          }
+
+          if (realX < 0) return;
+
+          // Ease the follower toward the real cursor — feels like water surface
+          // catching up to a stick dragged through it
+          easeX += (realX - easeX) * FOLLOW_EASE;
+          easeY += (realY - easeY) * FOLLOW_EASE;
+
+          // Step along the segment from prev → current to avoid gaps when fast
+          const segDX = easeX - prevX,
+            segDY = easeY - prevY;
+          const segLen = Math.sqrt(segDX * segDX + segDY * segDY);
+          const stepSize = SP * 1.5;
+          const steps = Math.max(1, Math.ceil(segLen / stepSize));
+
+          for (let s = 1; s <= steps; s++) {
+            const t = s / steps;
+            stampInfluence(prevX + segDX * t, prevY + segDY * t);
+          }
+
+          prevX = easeX;
+          prevY = easeY;
+        }
+
+        function sparkle() {
+          const c = Math.floor(Math.random() * COLS);
+          const r = Math.floor(Math.random() * ROWS);
+          const i = r * COLS + c;
+          if (locked[i]) return;
+          locked[i] = 1;
+          addTween(
+            i,
+            BASE + 0.06 + Math.random() * 0.14,
+            (0.18 + Math.random() * 0.36) * 2,
+            0,
+          );
+        }
+
+        let sparkleTimer = null;
+        let rafId = null;
+
+        function startSparkle() {
+          if (sparkleTimer !== null) return;
+          (function loop() {
+            sparkle();
+            sparkleTimer = setTimeout(loop, 80 + Math.random() * 180);
+          })();
+        }
+
+        function stopSparkle() {
+          clearTimeout(sparkleTimer);
+          sparkleTimer = null;
+        }
+
+        const FRAME_MS = 1000 / 30;
+        let lastFrameTime = 0;
+
+        function render(now) {
+          rafId = requestAnimationFrame(render);
+          const elapsed = now - lastFrameTime;
+          if (elapsed < FRAME_MS) return;
+          lastFrameTime = now - (elapsed % FRAME_MS);
+
+          updateTweens(Math.min(elapsed, 100) / 1000);
+          updateMouse();
+
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.globalCompositeOperation = "source-over";
+          if (staticCanvas) ctx.drawImage(staticCanvas, 0, 0);
+
+          ctx.globalCompositeOperation = "lighter";
+          for (let i = 0; i < N; i++) {
+            const b = Math.min(1, bright[i] + mouseBright[i]);
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            const glowR = DR * 1.4 + b * 5.5;
+            const grd = ctx.createRadialGradient(x, y, 0, x, y, glowR);
+            grd.addColorStop(0, C.glowA(b * 0.19));
+            grd.addColorStop(0.28, C.glowB(b * 0.09));
+            grd.addColorStop(0.62, C.glowC(b * 0.032));
+            grd.addColorStop(1, "rgba(90,86,80,0)");
+            ctx.fillStyle = grd;
+            ctx.beginPath();
+            ctx.arc(x, y, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.globalCompositeOperation = "source-over";
+          for (let i = 0; i < N; i++) {
+            const b = Math.min(1, bright[i] + mouseBright[i]);
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            ctx.fillStyle = C.core(Math.min(1, b * 1.18));
+            ctx.beginPath();
+            ctx.arc(x, y, DR * (1.05 + b * 0.38), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        rafId = requestAnimationFrame(render);
+        startSparkle();
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+            stopSparkle();
+          } else {
+            if (rafId === null) rafId = requestAnimationFrame(render);
+            startSparkle();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

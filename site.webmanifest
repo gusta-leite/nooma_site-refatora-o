@@ -4,14 +4,26 @@
     "description": "Sistemas Digitais com IA Aceleradora",
     "icons": [
         {
-            "src": "img/03 Logo Nooma Branco.png",
+            "src": "img/apple-touch-icon.png",
+            "sizes": "180x180",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "img/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "img/icon-512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any maskable"
         }
     ],
     "theme_color": "#5856D6",
-    "background_color": "#0A0B14",
+    "background_color": "#111111",
     "display": "standalone",
     "start_url": "/"
 }

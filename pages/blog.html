@@ -1,0 +1,2089 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Blog | Insights sobre Desenvolvimento e Tecnologia - Nooma Digital
+    </title>
+    <meta
+      name="description"
+      content="Artigos sobre desenvolvimento de software, arquitetura de sistemas, IA aplicada e transformação digital. Conteúdo técnico e prático para empresas que levam tecnologia a sério."
+    />
+    <meta
+      name="keywords"
+      content="blog tecnologia, AI-Native, desenvolvimento software, arquitetura sistemas, IA desenvolvimento, transformação digital, MVP, sistemas sob medida"
+    />
+    <meta name="author" content="Nooma Digital" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nooma.digital/pages/blog.html" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nooma.digital/pages/blog.html" />
+    <meta
+      property="og:title"
+      content="Blog | Insights sobre Desenvolvimento - Nooma Digital"
+    />
+    <meta
+      property="og:description"
+      content="Artigos sobre desenvolvimento de software, arquitetura de sistemas e IA aplicada."
+    />
+    <meta
+      property="og:image"
+      content="https://nooma.digital/img/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://nooma.digital/pages/blog.html" />
+    <meta
+      name="twitter:title"
+      content="Blog | Insights sobre Desenvolvimento - Nooma Digital"
+    />
+    <meta
+      name="twitter:description"
+      content="Artigos sobre desenvolvimento de software, arquitetura de sistemas e IA aplicada."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nooma.digital/img/og-image.png"
+    />
+
+    <!-- Schema.org Blog -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Blog Nooma Digital",
+        "description": "Artigos sobre desenvolvimento de software, arquitetura de sistemas e IA aplicada",
+        "url": "https://nooma.digital/blog.html",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nooma Digital",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://nooma.digital/img/og-image.png"
+          }
+        }
+      }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png" />
+    <meta name="theme-color" content="#5856D6" />
+    <link rel="stylesheet" href="../style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Blog Styles */
+      .blog-hero {
+        padding: 5.75rem 0 0;
+        text-align: center;
+      }
+
+      .blog-hero .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--pill-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: 24px;
+        padding: 12px 24px;
+        margin-bottom: 2rem;
+      }
+
+      .blog-hero .badge-logo {
+        background: transparent;
+        border: none;
+        padding: 0;
+        height: 41px;
+        max-width: 120px;
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+      }
+
+      .blog-hero .hero-title {
+        font-size: clamp(2.5rem, 7vw, 5.625rem);
+        font-weight: 800;
+        margin-bottom: var(--space-md);
+      }
+
+      .blog-hero .hero-description {
+        max-width: 600px;
+        margin: 0 auto;
+        color: var(--text-secondary);
+        font-size: 1.1rem;
+      }
+
+      /* Categories */
+      .blog-categories {
+        display: flex;
+        justify-content: center;
+        gap: var(--space-sm);
+        margin-top: var(--space-xl);
+        flex-wrap: wrap;
+      }
+
+      .category-tag {
+        padding: 0.5rem 0.875rem; /* 8px 14px */
+        background: rgba(235, 234, 234, 0.06);
+        border: 1px solid rgba(235, 234, 234, 0.1);
+        border-radius: 8px;
+        color: rgba(235, 234, 234, 0.85);
+        font-family: "Nunito Sans", "Inter", sans-serif;
+        font-size: 0.8125rem; /* 13px */
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .category-tag:hover {
+        background: rgba(235, 234, 234, 0.1);
+        border-color: rgba(235, 234, 234, 0.2);
+        color: #ebeaea;
+      }
+
+      .category-tag.active {
+        background: linear-gradient(to right, #d32583, #364da1);
+        border-color: rgba(235, 234, 234, 0.1);
+        color: rgba(235, 234, 234, 0.85);
+      }
+
+      /* Blog Grid */
+      .blog-section {
+        padding: 2.5rem 0 5rem;
+        margin-bottom: 0;
+      }
+
+      .blog-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-xl);
+      }
+
+      .blog-card {
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .blog-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(79, 105, 196, 0.4);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      .blog-card-image {
+        width: 100%;
+        height: 200px;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--accent-purple) 100%
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .blog-card-image::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+        opacity: 0.5;
+      }
+
+      .blog-card-image svg {
+        width: 60px;
+        height: 60px;
+        stroke: white;
+        position: relative;
+        z-index: 1;
+      }
+
+      .blog-card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* ===========================================
+           Dummies de imagem dos artigos — visuais do Figma
+           Cada card tem um background colorido (40% opacidade da cor da categoria)
+           e um "Symbol" central (pílula 200×64) com a cor pura + caractere ▣.
+           =========================================== */
+      .blog-card-image.blog-dummy {
+        background: rgba(224, 77, 155, 0.4); /* fallback rosa */
+      }
+      /* Some o pattern de grid nos dummies */
+      .blog-card-image.blog-dummy::before {
+        display: none;
+      }
+
+      .blog-dummy-symbol {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        height: 64px;
+        border-radius: 16px;
+        background: #e04d9b; /* fallback */
+        color: #ebeaea;
+        font-family: "Inter", "Noto Sans", sans-serif !important;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 1;
+        overflow: hidden;
+      }
+
+      /* Cores por dummy (mesma paleta das categorias) */
+      .blog-dummy.dummy-case {
+        background: rgba(224, 77, 155, 0.4);
+      }
+      .blog-dummy.dummy-case .blog-dummy-symbol {
+        background: #e04d9b;
+      }
+
+      .blog-dummy.dummy-desenvolvimento {
+        background: rgba(79, 105, 196, 0.4);
+      }
+      .blog-dummy.dummy-desenvolvimento .blog-dummy-symbol {
+        background: #4f69c4;
+      }
+
+      .blog-dummy.dummy-gestao {
+        background: rgba(159, 76, 190, 0.4);
+      }
+      .blog-dummy.dummy-gestao .blog-dummy-symbol {
+        background: #9f4cbe;
+      }
+
+      .blog-dummy.dummy-arquitetura {
+        background: rgba(177, 190, 76, 0.4);
+      }
+      .blog-dummy.dummy-arquitetura .blog-dummy-symbol {
+        background: #b1be4c;
+      }
+
+      .blog-dummy.dummy-ia {
+        background: rgba(76, 190, 106, 0.4);
+      }
+      .blog-dummy.dummy-ia .blog-dummy-symbol {
+        background: #4cbe6a;
+      }
+
+      /* Variante "refactor" — fundo vermelho, mesmo categoria sendo Desenvolvimento (espelha o protótipo) */
+      .blog-dummy.dummy-refactor {
+        background: rgba(190, 76, 78, 0.4);
+      }
+      .blog-dummy.dummy-refactor .blog-dummy-symbol {
+        background: #be4c4e;
+      }
+
+      /* Featured post: dummy maior — Symbol 400×128, char 64px */
+      .featured-post .blog-dummy-symbol {
+        width: 400px;
+        height: 128px;
+        border-radius: 32px;
+        font-size: 64px;
+      }
+
+      .blog-card-content {
+        padding: var(--space-lg);
+      }
+
+      .blog-card-meta {
+        display: flex;
+        align-items: center;
+        gap: var(--space-sm);
+        margin-bottom: var(--space-sm);
+      }
+
+      .blog-card-date {
+        color: var(--text-secondary);
+        font-size: 0.85rem;
+      }
+
+      .blog-card-title {
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        font-size: 1.25rem; /* 20px */
+        font-weight: 700;
+        line-height: 1.4; /* 28px */
+        letter-spacing: -0.02em; /* -0.4px */
+        margin-bottom: var(--space-sm);
+      }
+
+      .blog-card-title a {
+        color: var(--text-primary);
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .blog-card-title a:hover {
+        color: var(--primary-color);
+      }
+
+      .blog-card-excerpt {
+        font-family: "Nunito Sans", "Inter", sans-serif;
+        color: rgba(235, 234, 234, 0.85);
+        font-size: 0.875rem; /* 14px */
+        font-weight: 400;
+        line-height: 1.57; /* ~22px */
+        margin-bottom: var(--space-md);
+      }
+
+      .blog-card-link {
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        color: #d32583; /* rosa Nooma do gradiente do Figma */
+        font-weight: 500;
+        font-size: 0.8125rem; /* 13px */
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: gap 0.3s ease;
+      }
+
+      .blog-card-link:hover {
+        gap: 0.75rem;
+      }
+
+      /* Featured Post */
+      .featured-post {
+        grid-column: span 3;
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 0;
+      }
+
+      .featured-post .blog-card-image {
+        height: 100%;
+        min-height: 350px;
+        border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+      }
+
+      .featured-post .blog-card-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: var(--space-2xl);
+      }
+
+      .featured-post .blog-card-title {
+        font-size: 1.75rem; /* 28px */
+        line-height: 1.286; /* 36px */
+        letter-spacing: -0.02em; /* -0.56px */
+      }
+
+      .featured-post .blog-card-excerpt {
+        font-size: 0.9375rem; /* 15px */
+        line-height: 1.6; /* 24px */
+      }
+
+      .featured-post .blog-card-link {
+        font-size: 0.875rem; /* 14px */
+      }
+
+      .featured-badge {
+        background: linear-gradient(
+          to right,
+          #d32583,
+          #364da1
+        ); /* gradiente Nooma do Figma */
+        color: #ebeaea;
+        padding: 0.25rem 0.625rem;
+        border-radius: 50px;
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        font-size: 0.625rem; /* 10px */
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em; /* tracking 1px */
+        line-height: normal;
+        margin-right: var(--space-xs);
+      }
+
+      /* Newsletter — replica visual do .cta-card do protótipo (solucoes.html) */
+      .newsletter-section {
+        padding: 1.92rem var(--space-lg) 5rem;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        background: transparent;
+      }
+
+      .newsletter-section .container {
+        display: flex;
+        justify-content: center;
+        padding: 0;
+      }
+
+      .newsletter-content {
+        background: rgba(79, 105, 196, 0.12);
+        border: 1px solid #4f69c4;
+        border-radius: 24px;
+        padding: 46px 64px;
+        width: 100%;
+        max-width: 1320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        text-align: center;
+        margin: 0 auto;
+      }
+
+      .newsletter-content h2 {
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        font-weight: 700;
+        font-size: clamp(24px, 3vw, 36px);
+        line-height: 1.28;
+        letter-spacing: -0.36px;
+        color: var(--text-primary);
+        max-width: 962px;
+        margin-bottom: 0;
+      }
+
+      .newsletter-content p {
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-secondary);
+        max-width: 700px;
+        margin-bottom: 0;
+      }
+
+      .newsletter-form {
+        display: flex;
+        gap: var(--space-sm);
+        max-width: 520px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .newsletter-form input {
+        flex: 1;
+        padding: 0.875rem 1.25rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 8px;
+        color: white;
+        font-size: 1rem;
+        font-family: "Nunito Sans", "Inter", sans-serif;
+      }
+
+      .newsletter-form input::placeholder {
+        color: var(--text-secondary);
+      }
+
+      .newsletter-form input:focus {
+        outline: none;
+        border-color: #4f69c4;
+      }
+
+      .newsletter-form button {
+        flex: 0 0 auto;
+        min-width: auto;
+        padding: 12px 24px;
+        background: linear-gradient(90deg, #d32583 0%, #364da1 80%);
+        border: 1px solid transparent;
+        border-radius: 8px;
+        color: var(--text-primary);
+        font-family: "Space Grotesk", "Inter", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        height: 51px;
+        cursor: pointer;
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 8px 28px rgba(211, 37, 131, 0.24);
+        white-space: nowrap;
+      }
+
+      .newsletter-form button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 36px rgba(211, 37, 131, 0.38);
+      }
+
+      @media (max-width: 768px) {
+        .newsletter-section {
+          padding: 5.75rem var(--space-sm) 5rem;
+        }
+        .newsletter-content {
+          padding: 32px 24px;
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 1024px) {
+        .blog-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .featured-post {
+          grid-column: span 2;
+          grid-template-columns: 1fr;
+        }
+
+        .featured-post .blog-card-image {
+          border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+          min-height: 250px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .blog-hero .hero-title {
+          font-size: clamp(2rem, 9vw, 3rem);
+        }
+
+        .blog-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .featured-post {
+          grid-column: span 1;
+        }
+
+        .newsletter-form {
+          flex-direction: column;
+        }
+
+        .blog-categories {
+          justify-content: flex-start;
+          overflow-x: auto;
+          padding-bottom: var(--space-sm);
+        }
+      }
+
+      /* ===========================================
+           TIPOGRAFIA GLOBAL — alinhamento com Figma
+           Space Grotesk para títulos, Nunito Sans para o resto
+           =========================================== */
+      html,
+      body,
+      body * {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      .hero-title,
+      .section-title,
+      .blog-card-title,
+      .blog-card-title a,
+      .featured-badge,
+      .blog-card-category,
+      .gradient-text,
+      .metric-value,
+      .newsletter-content h2,
+      .footer-section h4 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+      }
+
+      /* Code mantém monospace */
+      code,
+      pre,
+      kbd,
+      samp,
+      .code-line,
+      .terminal-text {
+        font-family:
+          "SF Mono", "Monaco", "Inconsolata", "Courier New", monospace !important;
+      }
+    </style>
+  </head>
+  <body class="modern-nav">
+    <!-- Dot Mesh Background -->
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+      <div class="container">
+        <div class="hero-badge">
+          <img
+            src="../img/logo-nooma-branco.svg"
+            alt="Nooma Digital"
+            class="badge-logo"
+          />
+        </div>
+        <h1 class="hero-title">
+          Blog <span class="gradient-text">Nooma</span>
+        </h1>
+        <p class="hero-description">
+          Insights sobre desenvolvimento de software, arquitetura de sistemas e
+          como usar tecnologia para resolver problemas reais de negócio.
+        </p>
+
+        <div class="blog-categories">
+          <span class="category-tag active" data-filter="todos">Todos</span>
+          <span class="category-tag" data-filter="desenvolvimento"
+            >Desenvolvimento</span
+          >
+          <span class="category-tag" data-filter="arquitetura"
+            >Arquitetura</span
+          >
+          <span class="category-tag" data-filter="ia">IA</span>
+          <span class="category-tag" data-filter="cases">Cases</span>
+          <span class="category-tag" data-filter="gestao">Gestão</span>
+          <span class="category-tag" data-filter="ux">UX</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-section">
+      <div class="container">
+        <div class="blog-grid">
+          <!-- Featured Post -->
+          <article class="blog-card featured-post" data-category="cases">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/01.webp"
+                alt="Como entregamos um sistema completo em 6 semanas"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-case">Case</span>
+                <span class="blog-card-date">15 Mar 2025</span>
+              </div>
+              <h2 class="blog-card-title">
+                <a
+                  href="/pages/blog/como-entregamos-sistema-completo-6-semanas.html"
+                  >Como entregamos um sistema completo em 6 semanas (e
+                  conseguimos 300 clientes)</a
+                >
+              </h2>
+              <p class="blog-card-excerpt">
+                Um case real de como combinamos planejamento estratégico, IA
+                como acelerador e arquitetura sólida para entregar um sistema
+                B2B funcional em tempo recorde — sem sacrificar qualidade ou
+                criar dívida técnica.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/como-entregamos-sistema-completo-6-semanas.html"
+              >
+                Ler artigo completo <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="blog-card" data-category="desenvolvimento">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/02.webp"
+                alt="Quanto tempo leva para desenvolver um MVP?"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-desenvolvimento"
+                  >Desenvolvimento</span
+                >
+                <span class="blog-card-date">08 Mar 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/quanto-tempo-desenvolver-mvp.html"
+                  >Quanto tempo leva para desenvolver um MVP?</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                A resposta honesta: depende. Mas neste artigo explicamos os
+                fatores que influenciam e como estimar de forma realista.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/quanto-tempo-desenvolver-mvp.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="blog-card" data-category="gestao">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/03.webp"
+                alt="Quanto custa desenvolver um sistema sob medida?"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-gestao">Gestão</span>
+                <span class="blog-card-date">01 Mar 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/quanto-custa-desenvolver-sistema.html"
+                  >Quanto custa desenvolver um sistema sob medida?</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                Quebramos o tabu e explicamos como funciona a precificação de
+                projetos de software. Com exemplos reais.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/quanto-custa-desenvolver-sistema.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 4 -->
+          <article class="blog-card" data-category="arquitetura">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/04.webp"
+                alt="Sistema genérico vs sob medida: qual escolher?"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-arquitetura"
+                  >Arquitetura</span
+                >
+                <span class="blog-card-date">22 Fev 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/sistema-generico-vs-sob-medida.html"
+                  >Sistema genérico vs sob medida: qual escolher?</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                Nem sempre sob medida é a resposta. Mas quando é, a diferença é
+                brutal. Veja como decidir.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/sistema-generico-vs-sob-medida.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 5 -->
+          <article class="blog-card" data-category="ia">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/05.webp"
+                alt="Como usamos IA para desenvolver 70% mais rápido"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-ia">IA</span>
+                <span class="blog-card-date">15 Fev 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/como-ia-acelera-desenvolvimento.html"
+                  >Como usamos IA para desenvolver 70% mais rápido</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                IA não substitui desenvolvedor. Ela elimina trabalho repetitivo.
+                Veja como aplicamos na prática.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/como-ia-acelera-desenvolvimento.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 6 -->
+          <article class="blog-card" data-category="desenvolvimento">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/06.webp"
+                alt="5 sinais de que seu sistema precisa ser refeito"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-desenvolvimento"
+                  >Desenvolvimento</span
+                >
+                <span class="blog-card-date">08 Fev 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/5-sinais-sistema-precisa-ser-refeito.html"
+                  >5 sinais de que seu sistema precisa ser refeito</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                A maioria das empresas espera o sistema quebrar de vez. Mas
+                esses sinais aparecem antes.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/5-sinais-sistema-precisa-ser-refeito.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 7 -->
+          <article class="blog-card" data-category="ia">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/07.webp"
+                alt="O que é desenvolvimento AI-Native"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-ia">IA</span>
+                <span class="blog-card-date">18 Mar 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/o-que-e-desenvolvimento-ai-native.html"
+                  >O que é desenvolvimento AI-Native (e por que muda tudo)</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                AI-Native não é sobre usar ChatGPT no dia a dia. É uma mudança
+                fundamental em como software é pensado, construído e evoluído.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/o-que-e-desenvolvimento-ai-native.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 8 -->
+          <article class="blog-card" data-category="gestao">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/08.webp"
+                alt="Por que projetos de software atrasam"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-gestao">Gestão</span>
+                <span class="blog-card-date">05 Abr 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/por-que-projetos-software-atrasam.html"
+                  >Por que projetos de software atrasam (e como evitar)</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                Escopo mal definido, estimativas irreais, comunicação falha. Os
+                projetos atrasam pelos mesmos motivos de sempre — e todos são
+                evitáveis.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/por-que-projetos-software-atrasam.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Post 9 -->
+          <article class="blog-card" data-category="ux">
+            <div class="blog-card-image">
+              <img
+                src="../img/blog/09.webp"
+                alt="Sistema que ninguém usa é dinheiro perdido"
+              />
+            </div>
+            <div class="blog-card-content">
+              <div class="blog-card-meta">
+                <span class="blog-card-category cat-ux">UX</span>
+                <span class="blog-card-date">22 Abr 2025</span>
+              </div>
+              <h3 class="blog-card-title">
+                <a href="/pages/blog/ux-que-ninguem-usa-e-dinheiro-perdido.html"
+                  >Sistema que ninguém usa é dinheiro perdido: o papel do UX</a
+                >
+              </h3>
+              <p class="blog-card-excerpt">
+                UX não é sobre deixar bonito. É sobre fazer o sistema ser usado.
+                E um sistema que não é usado não gera nenhum valor.
+              </p>
+              <a
+                class="blog-card-link"
+                href="/pages/blog/ux-que-ninguem-usa-e-dinheiro-perdido.html"
+              >
+                Ler mais <span>→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Receba insights direto no seu email</h2>
+          <p>
+            Conteúdo técnico e prático sobre desenvolvimento de software. Sem
+            spam, prometemos.
+          </p>
+          <form class="newsletter-form" action="/pages/sucesso.html" data-netlify="true" method="POST" name="newsletter">
+            <input type="hidden" name="form-name" value="newsletter" />
+            <input
+              type="email"
+              name="email"
+              placeholder="seu@email.com"
+              required
+            />
+            <button type="submit">Inscrever</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <div class="footer-top-row">
+            <div class="footer-left-group">
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
+                </div>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="../img/logo-nooma.svg" alt="nooma" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
+      <div class="cmd-palette" id="cmdPalette">
+        <div class="cmd-results">
+          <div class="cmd-item" onclick="window.location.href = '/'">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </div>
+          <div
+            class="cmd-item cmd-item--active"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
+            <i class="bi bi-journals"></i>
+            Blog
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
+            <i class="bi bi-phone"></i>
+            Contato
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      /* === script.js === */
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Add scroll animation to elements
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+          }
+        });
+      }, observerOptions);
+
+      // Apply animation to cards and sections
+      document
+        .querySelectorAll(
+          ".service-card, .solution-card, .case-card, .tech-item",
+        )
+        .forEach((el) => {
+          el.style.opacity = "0";
+          el.style.transform = "translateY(30px)";
+          el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+          observer.observe(el);
+        });
+
+      // Form handling (for future contact forms)
+      function handleFormSubmit(event) {
+        event.preventDefault();
+        const formData = new FormData(event.target);
+        const data = Object.fromEntries(formData.entries());
+
+        // Simulate form submission
+        console.log("Form submitted:", data);
+
+        // Show success message
+        showNotification(
+          "Mensagem enviada com sucesso! Entraremos em contato em breve.",
+        );
+
+        // Reset form
+        event.target.reset();
+      }
+
+      // Notification system
+      function showNotification(message, type = "success") {
+        const notification = document.createElement("div");
+        notification.className = `notification notification-${type}`;
+        notification.textContent = message;
+        notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: ${type === "success" ? "#10b981" : "#ef4444"};
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        z-index: 9999;
+        animation: slideIn 0.3s ease;
+    `;
+
+        document.body.appendChild(notification);
+
+        setTimeout(() => {
+          notification.style.animation = "slideOut 0.3s ease";
+          setTimeout(() => notification.remove(), 300);
+        }, 3000);
+      }
+
+      // Add CSS animations dynamically
+      const style = document.createElement("style");
+      style.textContent = `
+    @keyframes slideIn {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    @keyframes slideOut {
+        from {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        to {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+    }
+`;
+      document.head.appendChild(style);
+
+      // Dynamic year in footer
+      document.addEventListener("DOMContentLoaded", () => {
+        const yearElements = document.querySelectorAll(".current-year");
+        const currentYear = new Date().getFullYear();
+        yearElements.forEach((el) => (el.textContent = currentYear));
+      });
+
+      // Add hover effects to buttons
+      document.querySelectorAll(".btn").forEach((btn) => {
+        btn.addEventListener("mouseenter", function (e) {
+          const rect = this.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+
+          const ripple = document.createElement("span");
+          ripple.style.cssText = `
+            position: absolute;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            pointer-events: none;
+            width: 100px;
+            height: 100px;
+            transform: translate(-50%, -50%);
+            left: ${x}px;
+            top: ${y}px;
+            animation: ripple 0.6s ease-out;
+        `;
+
+          this.style.position = "relative";
+          this.style.overflow = "hidden";
+          this.appendChild(ripple);
+
+          setTimeout(() => ripple.remove(), 600);
+        });
+      });
+
+      // Add ripple animation
+      const rippleStyle = document.createElement("style");
+      rippleStyle.textContent = `
+    @keyframes ripple {
+        from {
+            width: 0;
+            height: 0;
+            opacity: 1;
+        }
+        to {
+            width: 300px;
+            height: 300px;
+            opacity: 0;
+        }
+    }
+`;
+      document.head.appendChild(rippleStyle);
+
+      /* === modern-navigation.js === */
+      // ============================================
+      // NAVEGAÇÃO MODERNA - NOOMA DIGITAL
+      // ============================================
+
+      class ModernNavigation {
+        constructor() {
+          this.init();
+          this.setupLazyLoading();
+          this.setupParallax();
+        }
+
+        init() {
+          // Criar estrutura do Bottom Bar
+          this.createBottomBar();
+          this.createCommandPalette();
+
+          // Event listeners
+          this.setupEventListeners();
+
+          // Inicializar estado
+          this.currentSection = 0;
+          this.updateActiveSection();
+        }
+
+        createBottomBar() {
+          const bottomBar = document.createElement("nav");
+          bottomBar.className = "modern-bottom-bar";
+          // Cada ícone agora corresponde semanticamente ao seu label:
+          // home=casa, casos=gráfico de barras, sobre=info, soluções=maleta.
+          bottomBar.innerHTML = `
+            <div class="bar-item" data-section="home" data-label="Home">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+            </div>
+            <div class="bar-item" data-section="casos" data-label="Casos">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="20" x2="18" y2="10"/>
+                    <line x1="12" y1="20" x2="12" y2="4"/>
+                    <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+            </div>
+            <div class="bar-item" data-section="sobre" data-label="Sobre">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="12" y1="16" x2="12" y2="12"/>
+                    <line x1="12" y1="8" x2="12.01" y2="8"/>
+                </svg>
+            </div>
+            <div class="bar-item" data-section="solucoes" data-label="Soluções">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+            </div>
+            <div class="bar-separator"></div>
+            <div class="bar-item" data-section="carreiras" data-label="Carreiras">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+            </div>
+            <div class="bar-separator"></div>
+            <div class="bar-item special" data-action="contact" data-label="Contato">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+            </div>
+        `;
+          document.body.appendChild(bottomBar);
+        }
+
+        createCommandPalette() {
+          if (document.querySelector(".cmd-trigger")) return;
+
+          const cmdTrigger = document.createElement("div");
+          cmdTrigger.className = "cmd-trigger";
+          cmdTrigger.innerHTML = `
+            <span>Menu</span>
+            <kbd>⌘K</kbd>
+        `;
+          document.body.appendChild(cmdTrigger);
+
+          const cmdPalette = document.createElement("div");
+          cmdPalette.className = "cmd-palette";
+          cmdPalette.id = "cmdPalette";
+          cmdPalette.innerHTML = `
+            <div class="cmd-search">
+                <input type="text" id="cmdSearch" placeholder="Digite para navegar ou buscar..." />
+            </div>
+            <div class="cmd-results" id="cmdResults">
+                <div class="cmd-item" data-action="home">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    </svg>
+                    <span>Ir para Home</span>
+                    <kbd>⌘1</kbd>
+                </div>
+                <div class="cmd-item" data-action="solucoes">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    </svg>
+                    <span>Ver Soluções</span>
+                    <kbd>⌘2</kbd>
+                </div>
+                <div class="cmd-item" data-action="casos">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="20" x2="18" y2="10"/>
+                        <line x1="12" y1="20" x2="12" y2="4"/>
+                    </svg>
+                    <span>Casos de Sucesso</span>
+                    <kbd>⌘3</kbd>
+                </div>
+                <div class="cmd-item" data-action="contact">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07"/>
+                    </svg>
+                    <span>Entrar em Contato</span>
+                    <kbd>⌘C</kbd>
+                </div>
+            </div>
+        `;
+          document.body.appendChild(cmdPalette);
+        }
+
+        setupEventListeners() {
+          // Bottom bar navigation
+          document.querySelectorAll(".bar-item").forEach((item) => {
+            item.addEventListener("click", (e) => {
+              const section = e.currentTarget.dataset.section;
+              const action = e.currentTarget.dataset.action;
+
+              if (section) {
+                this.navigateToSection(section);
+              } else if (action === "contact") {
+                window.location.href = "/pages/contato.html";
+              }
+            });
+          });
+
+          // Command palette
+          document.addEventListener("keydown", (e) => {
+            // CMD+K to open palette
+            if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+              e.preventDefault();
+              this.toggleCommandPalette();
+            }
+
+            // ESC to close palette
+            if (e.key === "Escape") {
+              this.closeCommandPalette();
+            }
+
+            // Shortcuts
+            if (e.metaKey || e.ctrlKey) {
+              switch (e.key) {
+                case "1":
+                  this.navigateToSection("home");
+                  break;
+                case "2":
+                  this.navigateToSection("solucoes");
+                  break;
+                case "3":
+                  this.navigateToSection("casos");
+                  break;
+                case "c":
+                  window.location.href = "/pages/contato.html";
+                  break;
+              }
+            }
+          });
+
+          // CMD trigger click
+          document
+            .querySelector(".cmd-trigger")
+            ?.addEventListener("click", () => {
+              this.toggleCommandPalette();
+            });
+
+          // Close on click outside
+          document.addEventListener("click", (e) => {
+            const palette = document.getElementById("cmdPalette");
+            const trigger = document.querySelector(".cmd-trigger");
+            if (
+              palette?.classList.contains("active") &&
+              !palette.contains(e.target) &&
+              !trigger?.contains(e.target)
+            ) {
+              this.closeCommandPalette();
+            }
+          });
+
+          // CMD palette items
+          document.querySelectorAll(".cmd-item").forEach((item) => {
+            item.addEventListener("click", (e) => {
+              const action = e.currentTarget.dataset.action;
+              this.executeCommand(action);
+            });
+          });
+
+          // CMD search
+          const cmdSearch = document.getElementById("cmdSearch");
+          if (cmdSearch) {
+            cmdSearch.addEventListener("input", (e) => {
+              this.filterCommands(e.target.value);
+            });
+          }
+
+          // Scroll event for indicators
+          window.addEventListener("scroll", () => {
+            this.updateActiveSection();
+          });
+        }
+
+        navigateToSection(sectionId) {
+          // Verifica se estamos na página index
+          const isIndexPage =
+            window.location.pathname.endsWith("index.html") ||
+            window.location.pathname === "/" ||
+            window.location.pathname.endsWith("/");
+
+          // Se não estamos na página index e a seção é uma das principais
+          if (
+            !isIndexPage &&
+            ["home", "sobre", "solucoes", "casos", "tecnologia"].includes(
+              sectionId,
+            )
+          ) {
+            // Redireciona para index.html com a âncora
+            if (sectionId === "home") {
+              window.location.href = "/";
+            } else {
+              window.location.href = `/#${sectionId}`;
+            }
+            return;
+          }
+
+          // Se estamos na página index, tenta fazer scroll para a seção
+          const element = document.getElementById(sectionId);
+          if (element) {
+            element.scrollIntoView({ behavior: "smooth", block: "start" });
+          } else if (sectionId === "carreiras") {
+            window.location.href = "/pages/carreiras.html";
+          } else if (sectionId === "home" && !element) {
+            // Se não encontrar seção home, vai para o topo ou index.html
+            window.location.href = "/";
+          }
+          this.closeCommandPalette();
+        }
+
+        toggleCommandPalette() {
+          const palette = document.getElementById("cmdPalette");
+          const isOpen = palette.classList.contains("active");
+          if (isOpen) {
+            this.closeCommandPalette();
+          } else {
+            palette.classList.add("active");
+          }
+        }
+
+        closeCommandPalette() {
+          document.getElementById("cmdPalette")?.classList.remove("active");
+        }
+
+        executeCommand(action) {
+          switch (action) {
+            case "home":
+            case "sobre":
+            case "solucoes":
+            case "casos":
+            case "tecnologia":
+              this.navigateToSection(action);
+              break;
+            case "contact":
+              window.location.href = "/pages/contato.html";
+              break;
+            case "carreiras":
+              window.location.href = "/pages/carreiras.html";
+              break;
+          }
+          this.closeCommandPalette();
+        }
+
+        filterCommands(query) {
+          const items = document.querySelectorAll(".cmd-item");
+          items.forEach((item) => {
+            const text = item.textContent.toLowerCase();
+            item.style.display = text.includes(query.toLowerCase())
+              ? "flex"
+              : "none";
+          });
+        }
+
+        updateActiveSection() {
+          // Mapeamento por limiares (thresholds) em vez de "qual section o scroll está dentro".
+          // O menu tem 4 regiões contíguas que cobrem a página inteira, na mesma ordem da rolagem:
+          //   home    -> do topo até o início de #casos
+          //   casos   -> #casos
+          //   sobre   -> #sobre + #como-trabalhamos (seção órfã absorvida pelo vizinho anterior)
+          //   solucoes-> de #solucoes até o footer (cobre tecnologia, para-quem-e, contato e footer)
+          //
+          // Isso evita o "pulo" do indicador quando a rolagem passava por seções sem item de menu.
+          const scrollPosition = window.scrollY + window.innerHeight / 2;
+
+          const casos = document.getElementById("casos");
+          const sobre = document.getElementById("sobre");
+          const solucoes = document.getElementById("solucoes");
+
+          let activeSection = "home";
+          if (solucoes && scrollPosition >= solucoes.offsetTop) {
+            activeSection = "solucoes";
+          } else if (sobre && scrollPosition >= sobre.offsetTop) {
+            activeSection = "sobre";
+          } else if (casos && scrollPosition >= casos.offsetTop) {
+            activeSection = "casos";
+          }
+
+          // Atualiza bottom bar
+          document.querySelectorAll(".bar-item").forEach((item) => {
+            item.classList.remove("active");
+          });
+          const activeItem = document.querySelector(
+            `.bar-item[data-section="${activeSection}"]`,
+          );
+          if (activeItem) {
+            activeItem.classList.add("active");
+          }
+        }
+
+        // ============================================
+        // LAZY LOADING
+        // ============================================
+        setupLazyLoading() {
+          // Configurar Intersection Observer para lazy loading
+          const imageObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  const img = entry.target;
+
+                  // Se a imagem tem data-src, carrega a imagem
+                  if (img.dataset.src) {
+                    img.src = img.dataset.src;
+                    img.classList.add("loaded");
+
+                    // Remove data-src após carregar
+                    img.removeAttribute("data-src");
+
+                    // Para de observar esta imagem
+                    observer.unobserve(img);
+                  }
+                }
+              });
+            },
+            {
+              root: null,
+              rootMargin: "50px",
+              threshold: 0.01,
+            },
+          );
+
+          // Aplicar lazy loading em todas as imagens com data-src
+          document.querySelectorAll("img[data-src]").forEach((img) => {
+            imageObserver.observe(img);
+          });
+
+          // Converter imagens existentes para lazy loading
+          this.convertToLazyLoading();
+        }
+
+        convertToLazyLoading() {
+          // Desabilitado por agora - as imagens já estão carregadas
+          // Esta função estava causando o problema de imagens sumindo
+          return;
+
+          // Código comentado para referência futura
+          /*
+      // Pegar todas as imagens exceto logos e ícones pequenos
+      const images = document.querySelectorAll('img:not(.no-lazy)');
+      
+      images.forEach((img, index) => {
+          // Skip logo e imagens muito pequenas
+          if (img.src.includes('Logo') || img.width < 100) {
+              img.classList.add('no-lazy');
+              return;
+          }
+
+          // Se está abaixo do fold (não visível inicialmente)
+          if (img.getBoundingClientRect().top > window.innerHeight) {
+              const originalSrc = img.src;
+              img.dataset.src = originalSrc;
+              
+              // Placeholder com blur
+              img.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"%3E%3Crect width="1" height="1" fill="%23333"%3E%3C/rect%3E%3C/svg%3E';
+              img.classList.add('lazy-load');
+              
+              // Re-observar com o novo setup
+              const observer = new IntersectionObserver((entries) => {
+                  entries.forEach(entry => {
+                      if (entry.isIntersecting) {
+                          const lazyImg = entry.target;
+                          lazyImg.src = lazyImg.dataset.src;
+                          lazyImg.classList.add('loaded');
+                          lazyImg.classList.remove('lazy-load');
+                          observer.unobserve(lazyImg);
+                      }
+                  });
+              }, { rootMargin: '50px' });
+              
+              observer.observe(img);
+          }
+      });
+      */
+        }
+
+        // ============================================
+        // PARALLAX EFFECTS
+        // ============================================
+        setupParallax() {
+          // Identificar elementos para parallax
+          this.parallaxElements = [];
+
+          // REMOVIDO: Parallax de imagens para evitar problemas de visibilidade
+          // Apenas aplicar em elementos decorativos e cards
+
+          // Background patterns (se existirem)
+          document.querySelectorAll(".section-pattern").forEach((el) => {
+            this.parallaxElements.push({
+              element: el,
+              speed: 0.3,
+              offset: 0,
+            });
+          });
+
+          // Cards com efeito muito sutil
+          document
+            .querySelectorAll(".solution-card-modern, .case-card, .value-card")
+            .forEach((el, index) => {
+              this.parallaxElements.push({
+                element: el,
+                speed: 0.05, // Muito mais sutil
+                offset: 0,
+                type: "card",
+              });
+            });
+
+          // Section headers com efeito sutil
+          document.querySelectorAll(".section-header").forEach((el) => {
+            this.parallaxElements.push({
+              element: el,
+              speed: 0.03,
+              offset: 0,
+              type: "text",
+            });
+          });
+
+          // Iniciar parallax apenas se não for mobile
+          if (window.innerWidth > 768) {
+            this.initParallax();
+          }
+        }
+
+        initParallax() {
+          // Aplicar transformação inicial
+          this.updateParallax();
+
+          // Throttle para performance
+          let ticking = false;
+
+          const requestTick = () => {
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                this.updateParallax();
+                ticking = false;
+              });
+              ticking = true;
+            }
+          };
+
+          // Eventos
+          window.addEventListener("scroll", requestTick);
+          window.addEventListener("resize", () => {
+            this.updateParallax();
+          });
+        }
+
+        updateParallax() {
+          const scrolled = window.pageYOffset;
+          const winHeight = window.innerHeight;
+
+          this.parallaxElements.forEach((item) => {
+            const element = item.element;
+            const rect = element.getBoundingClientRect();
+            const speed = item.speed;
+
+            // Só aplica parallax se elemento está visível
+            if (rect.bottom >= -100 && rect.top <= winHeight + 100) {
+              // Calcular o deslocamento baseado na posição do elemento na viewport
+              const elementTop = rect.top + scrolled;
+              const elementCenter = elementTop + element.offsetHeight / 2;
+              const screenCenter = scrolled + winHeight / 2;
+              const distance = elementCenter - screenCenter;
+              const yPos = distance * speed * 0.1; // Reduzido para ser mais sutil
+
+              if (item.type === "card") {
+                // Para cards, efeito muito mais sutil
+                const cardTransform = `translateY(${yPos * 0.2}px)`;
+                element.style.transform = cardTransform;
+              } else {
+                // Para imagens - efeito mais controlado
+                // Limitar o movimento para não sair do container
+                const limitedYPos = Math.max(-50, Math.min(50, yPos));
+                element.style.transform = `translateY(${limitedYPos}px)`;
+              }
+            } else {
+              // Reset transform quando fora da viewport
+              element.style.transform = "translateY(0)";
+            }
+          });
+        }
+      }
+
+      (function () {
+        const canvas = document.getElementById("dot-grid");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+
+        const SP = 8;
+        const DR = 0.82;
+        const BASE = 0.115;
+        const GLOW_THRESHOLD = 0.18;
+
+        let W, H, COLS, ROWS, N, bright, locked;
+        let staticCanvas = null;
+
+        const C = {
+          dimDot: "rgba(195,190,182, 0.130)",
+          glowA: (a) => `rgba(248,244,236,${a})`,
+          glowB: (a) => `rgba(210,203,190,${a})`,
+          glowC: (a) => `rgba(162,155,144,${a})`,
+          core: (a) => `rgba(255,252,244,${a})`,
+        };
+
+        const tweenPool = [];
+
+        function easeOut(t) {
+          return 1 - (1 - t) * (1 - t);
+        }
+
+        function addTween(i, peak, totalDuration, delay) {
+          tweenPool.push({
+            i,
+            peak,
+            totalDuration,
+            delay: delay || 0,
+            elapsed: 0,
+          });
+        }
+
+        function updateTweens(dtSec) {
+          for (let j = tweenPool.length - 1; j >= 0; j--) {
+            const tw = tweenPool[j];
+            if (tw.delay > 0) {
+              tw.delay -= dtSec;
+              continue;
+            }
+            tw.elapsed += dtSec;
+            const half = tw.totalDuration * 0.5;
+            if (tw.elapsed < half) {
+              bright[tw.i] =
+                BASE + (tw.peak - BASE) * easeOut(tw.elapsed / half);
+            } else if (tw.elapsed < tw.totalDuration) {
+              bright[tw.i] =
+                tw.peak -
+                (tw.peak - BASE) * easeOut((tw.elapsed - half) / half);
+            } else {
+              bright[tw.i] = BASE;
+              locked[tw.i] = 0;
+              tweenPool[j] = tweenPool[tweenPool.length - 1];
+              tweenPool.pop();
+            }
+          }
+        }
+
+        function buildStaticGrid() {
+          staticCanvas = document.createElement("canvas");
+          staticCanvas.width = W;
+          staticCanvas.height = H;
+          const sCtx = staticCanvas.getContext("2d");
+          sCtx.fillStyle = C.dimDot;
+          sCtx.beginPath();
+          for (let i = 0; i < N; i++) {
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            sCtx.moveTo(x + DR, y);
+            sCtx.arc(x, y, DR, 0, Math.PI * 2);
+          }
+          sCtx.fill();
+        }
+
+        function initGrid() {
+          W = canvas.width = window.innerWidth;
+          H = canvas.height = window.innerHeight;
+          COLS = Math.ceil(W / SP) + 1;
+          ROWS = Math.ceil(H / SP) + 1;
+          N = COLS * ROWS;
+          bright = new Float32Array(N).fill(BASE);
+          locked = new Uint8Array(N);
+          tweenPool.length = 0;
+          buildStaticGrid();
+        }
+
+        initGrid();
+        window.addEventListener("resize", initGrid);
+
+        function sparkle() {
+          const c = Math.floor(Math.random() * COLS);
+          const r = Math.floor(Math.random() * ROWS);
+          const i = r * COLS + c;
+          if (locked[i]) return;
+          locked[i] = 1;
+          addTween(
+            i,
+            BASE + 0.06 + Math.random() * 0.14,
+            (0.18 + Math.random() * 0.36) * 2,
+            0,
+          );
+        }
+
+        let sparkleTimer = null;
+        let rafId = null;
+
+        function startSparkle() {
+          if (sparkleTimer !== null) return;
+          (function loop() {
+            sparkle();
+            sparkleTimer = setTimeout(loop, 80 + Math.random() * 180);
+          })();
+        }
+
+        function stopSparkle() {
+          clearTimeout(sparkleTimer);
+          sparkleTimer = null;
+        }
+
+        const FRAME_MS = 1000 / 30;
+        let lastFrameTime = 0;
+
+        function render(now) {
+          rafId = requestAnimationFrame(render);
+          const elapsed = now - lastFrameTime;
+          if (elapsed < FRAME_MS) return;
+          lastFrameTime = now - (elapsed % FRAME_MS);
+
+          updateTweens(Math.min(elapsed, 100) / 1000);
+
+          const w = canvas.width,
+            h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+
+          ctx.globalCompositeOperation = "source-over";
+          if (staticCanvas) ctx.drawImage(staticCanvas, 0, 0);
+
+          ctx.globalCompositeOperation = "lighter";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            const glowR = DR * 1.4 + b * 5.5;
+            const grd = ctx.createRadialGradient(x, y, 0, x, y, glowR);
+            grd.addColorStop(0, C.glowA(b * 0.19));
+            grd.addColorStop(0.28, C.glowB(b * 0.09));
+            grd.addColorStop(0.62, C.glowC(b * 0.032));
+            grd.addColorStop(1, "rgba(90,86,80,0)");
+            ctx.fillStyle = grd;
+            ctx.beginPath();
+            ctx.arc(x, y, glowR, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.globalCompositeOperation = "source-over";
+          for (let i = 0; i < N; i++) {
+            const b = bright[i];
+            if (b < GLOW_THRESHOLD) continue;
+            const col = i % COLS,
+              row = (i / COLS) | 0;
+            const x = col * SP + SP * 0.5,
+              y = row * SP + SP * 0.5;
+            ctx.fillStyle = C.core(Math.min(1, b * 1.18));
+            ctx.beginPath();
+            ctx.arc(x, y, DR * (1.05 + b * 0.38), 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        rafId = requestAnimationFrame(render);
+        startSparkle();
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+            stopSparkle();
+          } else {
+            if (rafId === null) rafId = requestAnimationFrame(render);
+            startSparkle();
+          }
+        });
+      })();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="../js/gsap-blog-animations.js"></script>
+    <script>
+      (function () {
+        const tags = document.querySelectorAll(".category-tag[data-filter]");
+        const cards = document.querySelectorAll(".blog-card[data-category]");
+        const featuredPost = document.querySelector(".featured-post");
+
+        tags.forEach((tag) => {
+          tag.addEventListener("click", () => {
+            tags.forEach((t) => t.classList.remove("active"));
+            tag.classList.add("active");
+
+            const filter = tag.dataset.filter;
+
+            cards.forEach((card) => {
+              const match =
+                filter === "todos" || card.dataset.category === filter;
+              card.style.display = match ? "" : "none";
+            });
+
+            if (featuredPost) {
+              const featuredVisible = featuredPost.style.display !== "none";
+              featuredPost.classList.toggle(
+                "featured-post",
+                featuredVisible && filter === "todos",
+              );
+            }
+          });
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        const trigger = document.querySelector(".cmd-trigger");
+        const palette = document.getElementById("cmdPalette");
+        if (!trigger || !palette) return;
+        trigger.addEventListener("click", () =>
+          palette.classList.toggle("active"),
+        );
+        document.addEventListener("click", (e) => {
+          if (
+            palette.classList.contains("active") &&
+            !palette.contains(e.target) &&
+            !trigger.contains(e.target)
+          )
+            palette.classList.remove("active");
+        });
+        document.addEventListener("keydown", (e) => {
+          if ((e.metaKey || e.ctrlKey) && e.key === "k") {
+            e.preventDefault();
+            palette.classList.toggle("active");
+          }
+          if (e.key === "Escape") palette.classList.remove("active");
+        });
+      })();
+    </script>
+  </body>
+</html>

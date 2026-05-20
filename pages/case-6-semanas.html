@@ -1,0 +1,1946 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Case: Desenvolvimento Acelerado com IA — 75% Mais Rápido | Nooma
+    </title>
+    <meta
+      name="description"
+      content="Case real: 75% de redução no tempo de desenvolvimento com IA mantendo arquitetura robusta e qualidade. Comparativo Tradicional vs IA por etapa."
+    />
+    <meta
+      name="keywords"
+      content="case nooma, desenvolvimento com IA, IA acelera desenvolvimento, redução de custos software, claude sonnet, github copilot"
+    />
+    <link rel="canonical" href="https://nooma.digital/pages/case-6-semanas.html" />
+
+    <meta
+      property="og:title"
+      content="Case: Desenvolvimento Acelerado com IA — 75% Mais Rápido | Nooma"
+    />
+    <meta
+      property="og:description"
+      content="Case real: como aceleramos o desenvolvimento em 75% mantendo qualidade."
+    />
+    <meta
+      property="og:url"
+      content="https://nooma.digital/pages/case-6-semanas.html"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="https://nooma.digital/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://nooma.digital/pages/case-6-semanas.html" />
+    <meta name="twitter:title" content="Case: Desenvolvimento Acelerado com IA — 75% Mais Rápido | Nooma" />
+    <meta name="twitter:description" content="Case real: 75% de redução no tempo de desenvolvimento com IA mantendo arquitetura robusta e qualidade." />
+    <meta name="twitter:image" content="https://nooma.digital/img/og-image.png" />
+
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="theme-color" content="#111111" />
+
+    <link rel="stylesheet" href="../style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+
+      :root {
+        --bg-page: #111;
+        --bg-card: rgba(28, 28, 30, 0.6);
+        --bg-card-strong: rgba(28, 28, 30, 0.7);
+        --bg-elev: #191919;
+        --bg-elev-2: #1e1e1e;
+        --bg-table: #181819;
+
+        --text: #ebeaea;
+        --text-strong: rgba(235, 234, 234, 0.95);
+        --text-soft: rgba(235, 234, 234, 0.85);
+        --text-mute: rgba(235, 234, 234, 0.8);
+        --text-dim: rgba(235, 234, 234, 0.65);
+        --text-faint: rgba(235, 234, 234, 0.55);
+        --text-fade: rgba(235, 234, 234, 0.4);
+
+        --pink: #d32583;
+        --pink-bright: #e04d9b;
+        --blue-deep: #364da1;
+        --blue: #4f69c4;
+        --purple: #9f4cbe;
+        --green: #b1be4c;
+        --mint: #4cbe6a;
+        --red: #be4c4e;
+        --legacy-blue: #007aff;
+
+        --border-soft: rgba(235, 234, 234, 0.08);
+        --border: rgba(235, 234, 234, 0.1);
+        --border-strong: rgba(235, 234, 234, 0.15);
+
+        --glass: rgba(235, 234, 234, 0.05);
+        --glass-2: rgba(235, 234, 234, 0.06);
+
+        --grad-primary: linear-gradient(90deg, #d32583 0%, #364da1 80%);
+        --grad-hero-text: linear-gradient(90deg, #364da1 0%, #d32583 100%);
+        --grad-mesh:
+          radial-gradient(
+            circle at 18% 20%,
+            rgba(211, 37, 131, 0.1) 0%,
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 82% 75%,
+            rgba(54, 77, 161, 0.1) 0%,
+            transparent 45%
+          );
+
+        --r-xs: 6px;
+        --r-sm: 8px;
+        --r-md: 12px;
+        --r-lg: 14px;
+        --r-xl: 16px;
+        --r-2xl: 20px;
+        --r-3xl: 24px;
+        --r-pill: 32px;
+
+        --t: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        --t-slow: 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      body {
+        font-family: "Nunito Sans", system-ui, sans-serif;
+        background-color: var(--bg-page);
+        background-image: var(--grad-mesh);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+        border: 0;
+        background: none;
+        color: inherit;
+      }
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      ul {
+        list-style: none;
+      }
+
+      .shell {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 32px;
+      }
+      .section {
+        padding: 8px 32px;
+      }
+      .section--hero {
+        padding: 120px 32px 80px;
+      }
+      .cta-wrap {
+        padding: 96px 32px;
+      }
+
+      .topnav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(17, 17, 17, 0.65);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-bottom: 1px solid var(--border-soft);
+      }
+      .topnav__inner {
+        max-width: 1440px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 32px;
+      }
+      .topnav__brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        color: var(--text);
+      }
+      .topnav__brand-mark {
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        background: var(--grad-primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text);
+        font-weight: 700;
+        font-family: "Inter", sans-serif;
+        font-size: 17px;
+      }
+      .topnav__menu {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+      }
+      .topnav__link {
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-dim);
+        transition: var(--t);
+      }
+      .topnav__link:hover {
+        color: var(--text);
+        background: var(--glass);
+      }
+      .topnav__link.is-active {
+        color: var(--text);
+      }
+      .topnav__cta {
+        margin-left: 8px;
+        padding: 9px 16px;
+        border-radius: 8px;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        background: var(--grad-primary);
+        color: var(--text);
+        transition: var(--t);
+        box-shadow: 0 6px 22px rgba(211, 37, 131, 0.18);
+      }
+      .topnav__cta:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 28px rgba(211, 37, 131, 0.32);
+      }
+      .topnav__burger {
+        display: none;
+        flex-direction: column;
+        gap: 4px;
+        padding: 8px;
+        cursor: pointer;
+      }
+      .topnav__burger span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: var(--text);
+        border-radius: 2px;
+        transition: var(--t);
+      }
+
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 48px 32px;
+        text-align: center;
+      }
+      .hero__badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-3xl);
+        padding: 12px 24px;
+      }
+      .hero__badge img {
+        height: 40px;
+        width: auto;
+      }
+      .hero__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(35px, 5.8vw, 75px);
+        line-height: 0.95;
+        letter-spacing: -1.8px;
+        color: var(--text);
+        max-width: 1380px;
+      }
+      .hero__title .grad {
+        background: var(--grad-hero-text);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-mute);
+        max-width: 902px;
+        letter-spacing: -0.18px;
+      }
+      .hero__metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+      }
+      .metric-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 16px;
+        min-width: 215px;
+        font-size: 12px;
+        font-family: "Space Grotesk", sans-serif;
+      }
+      .metric-pill__val {
+        color: var(--pink);
+        font-weight: 500;
+      }
+      .metric-pill__lbl {
+        color: rgba(235, 234, 234, 0.9);
+      }
+      .hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+        max-width: 670px;
+        width: 100%;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 24px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        border-radius: 8px;
+        transition: var(--t);
+        white-space: nowrap;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+        flex: 1 0 0;
+        min-width: 280px;
+        height: 51px;
+        color: var(--text);
+      }
+      .btn--primary {
+        background: var(--grad-primary);
+        box-shadow: 0 8px 28px rgba(211, 37, 131, 0.24);
+      }
+      .btn--primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 36px rgba(211, 37, 131, 0.38);
+      }
+      .btn--secondary {
+        background: var(--glass);
+        border: 1px solid var(--border-strong);
+      }
+      .btn--secondary:hover {
+        background: var(--glass-2);
+        border-color: rgba(235, 234, 234, 0.25);
+      }
+      .btn--solid-light {
+        background: var(--text);
+        color: var(--pink);
+        flex: 0 0 auto;
+        min-width: auto;
+      }
+      .btn--solid-light:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(235, 234, 234, 0.2);
+      }
+      .btn--ghost-light {
+        background: transparent;
+        border: 1px solid var(--text);
+        flex: 0 0 auto;
+        min-width: auto;
+      }
+      .btn--ghost-light:hover {
+        background: rgba(235, 234, 234, 0.08);
+      }
+
+      .section-head {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+        max-width: 1238px;
+        margin: 0 auto;
+      }
+      .section-head--narrow {
+        max-width: 800px;
+      }
+      .section-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: var(--r-pill);
+        padding: 4px 12px;
+        height: 28px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        color: var(--pink);
+        font-size: 12px;
+        line-height: 0.95;
+      }
+      .section-title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(30px, 3.6vw, 42px);
+        line-height: 1.18;
+        letter-spacing: -0.63px;
+        color: var(--text);
+        max-width: 1238px;
+      }
+      .section-subtitle {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 16px;
+        line-height: 28px;
+        color: var(--text-mute);
+        letter-spacing: -0.16px;
+        max-width: 720px;
+      }
+
+      .grid-4-1320 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .grid-3-1320 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .grid-2-1318 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        max-width: 1318px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .solution-card {
+        background: var(--bg-card-strong);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-2xl);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: var(--t);
+      }
+      .solution-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .solution-card__image {
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-2xl) var(--r-2xl) 0 0;
+      }
+      .solution-card__symbol {
+        height: 80px;
+        width: 360px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-2xl);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        color: var(--text);
+        font-size: 40px;
+      }
+      .solution-card__body {
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .solution-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--text);
+      }
+      .solution-card__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+      }
+      .solution-card__features {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .solution-card__feature {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .solution-card__check {
+        width: 20px;
+        height: 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-xs);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 12px;
+        flex-shrink: 0;
+      }
+      .solution-card__feature span {
+        font-size: 14px;
+        color: var(--text-soft);
+      }
+      .solution-card__tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        background: var(--glass-2);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 8px 14px;
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 500;
+        font-size: 13px;
+        color: var(--text-soft);
+      }
+      .solution-card__cta {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        transition: var(--t);
+      }
+      .solution-card__cta:hover {
+        transform: translateX(4px);
+      }
+
+      .sc--blue .solution-card__image {
+        background: rgba(79, 105, 196, 0.4);
+      }
+      .sc--blue .solution-card__symbol {
+        background: var(--blue);
+      }
+      .sc--blue .solution-card__check {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .sc--blue .solution-card__cta {
+        color: var(--blue);
+      }
+
+      .sc--purple .solution-card__image {
+        background: rgba(159, 76, 190, 0.4);
+      }
+      .sc--purple .solution-card__symbol {
+        background: var(--purple);
+      }
+      .sc--purple .solution-card__check {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .sc--purple .solution-card__cta {
+        color: var(--purple);
+      }
+
+      .sc--pink .solution-card__image {
+        background: rgba(224, 77, 155, 0.4);
+      }
+      .sc--pink .solution-card__symbol {
+        background: var(--pink-bright);
+      }
+      .sc--pink .solution-card__check {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .sc--pink .solution-card__cta {
+        color: var(--pink-bright);
+      }
+
+      .sc--green .solution-card__image {
+        background: rgba(177, 190, 76, 0.4);
+      }
+      .sc--green .solution-card__symbol {
+        background: var(--green);
+      }
+      .sc--green .solution-card__check {
+        background: rgba(177, 190, 76, 0.18);
+        border: 1px solid rgba(177, 190, 76, 0.4);
+        color: var(--green);
+      }
+      .sc--green .solution-card__cta {
+        color: var(--green);
+      }
+
+      .pillar-card {
+        background: var(--bg-card-soft) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 16px !important;
+        padding: 16px !important;
+        display: flex !important;
+        flex-direction: column;
+        gap: 12px;
+        min-height: auto;
+      }
+      .pillar-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(235, 234, 234, 0.16);
+      }
+      .pillar-card__icon {
+        width: 100%;
+        height: 56px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--r-lg);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+      }
+      .pillar-card__icon--small {
+        width: 100px;
+      }
+      .pillar-card__icon--square {
+        width: 56px;
+      }
+      .pillar-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        color: var(--text);
+        line-height: 24px;
+      }
+      .pillar-card__desc {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+        letter-spacing: -0.14px;
+      }
+      .pic--blue {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid rgba(79, 105, 196, 0.4);
+        color: var(--blue);
+      }
+      .pic--purple {
+        background: rgba(159, 76, 190, 0.18);
+        border: 1px solid rgba(159, 76, 190, 0.4);
+        color: var(--purple);
+      }
+      .pic--pink {
+        background: rgba(224, 77, 155, 0.18);
+        border: 1px solid rgba(224, 77, 155, 0.4);
+        color: var(--pink-bright);
+      }
+      .pic--green {
+        background: rgba(177, 190, 76, 0.18);
+        border: 1px solid rgba(177, 190, 76, 0.4);
+        color: var(--green);
+      }
+      .pic--mint {
+        background: rgba(76, 190, 106, 0.18);
+        border: 1px solid rgba(76, 190, 106, 0.4);
+        color: var(--mint);
+      }
+
+      /* Audience Section */
+      .pic--red-soft {
+        background: rgba(190, 76, 78, 0.18);
+        border: 1px solid rgba(190, 76, 78, 0.4);
+        color: rgb(190, 76, 78);
+        font-size: 28px;
+      }
+      .audience-top-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        width: 100%;
+        max-width: 1320px;
+      }
+      .audience-card {
+        gap: 16px !important;
+        padding: 28px !important;
+      }
+      .solution-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        max-width: 1320px;
+      }
+      .solution-card {
+        background: rgba(28, 28, 30, 0.7);
+        border: 1px solid rgba(235, 234, 234, 0.08);
+        border-radius: 20px;
+        padding: 0 0 8px;
+        overflow: hidden;
+        transition: var(--t);
+      }
+      .solution-card__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 28px 8px;
+        gap: 16px;
+      }
+      .solution-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--text);
+      }
+      .solution-card__badge {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 10px;
+        letter-spacing: 0.8px;
+        padding: 4px 10px;
+        border-radius: 50px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .badge--green {
+        background: rgba(76, 190, 106, 0.18);
+        border: 1px solid #4cbe6a;
+        color: #4cbe6a;
+      }
+      .solution-card__body {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 96px;
+        padding: 16px 28px 24px;
+      }
+      .solution-card__col-title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--text);
+        margin-bottom: 8px;
+      }
+      .solution-card__col-text {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+      }
+      .solution-card__metrics {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        padding: 0 28px 16px;
+      }
+      .solution-metric {
+        background: rgba(76, 190, 106, 0.04);
+        border: 1px solid rgba(76, 190, 106, 0.08);
+        border-radius: 16px;
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        transition: var(--t);
+      }
+      .solution-metric:hover {
+        background: rgba(76, 190, 106, 0.1);
+        border-color: rgba(76, 190, 106, 0.3);
+        transform: translateY(-3px);
+      }
+      .solution-metric__num {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 24px;
+        color: var(--text);
+      }
+      .solution-metric__lbl {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+      }
+      @media (max-width: 900px) {
+        .audience-top-cards {
+          grid-template-columns: 1fr;
+        }
+        .solution-card__body {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+        .solution-card__metrics {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .solution-card__header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+
+      .cta-wrap {
+        padding: 46px 32px;
+        display: flex;
+        justify-content: center;
+      }
+      .cta-card {
+        background: rgba(79, 105, 196, 0.18);
+        border: 1px solid var(--blue);
+        border-radius: var(--r-3xl);
+        padding: 46px 64px;
+        width: 100%;
+        max-width: 1320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        text-align: center;
+      }
+      .cta-card--pink {
+        background: rgba(79, 105, 196, 0.18);
+        border-color: var(--blue);
+      }
+      .cta-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: clamp(24px, 3vw, 36px);
+        line-height: 1.28;
+        letter-spacing: -0.36px;
+        color: var(--text);
+        max-width: 962px;
+      }
+      .cta-card__desc {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--text-soft);
+        max-width: 700px;
+      }
+      .cta-card .btn {
+        flex: 0 0 auto;
+        min-width: auto;
+        padding: 12px 24px;
+      }
+      .cta-card__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+      }
+
+      .footer {
+        background: var(--bg-card);
+        padding: 56px 32px;
+        border-top: 1px solid var(--border-soft);
+      }
+      .footer__inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+      }
+      .footer__cols {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 64px;
+      }
+      .footer__col {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .footer__col h4 {
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        color: var(--text);
+        font-size: 14px;
+        margin-bottom: 4px;
+      }
+      .footer__brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 4px;
+      }
+      .footer__logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 8px;
+        background: var(--legacy-blue);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text);
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 22px;
+      }
+      .footer__name {
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        color: var(--text);
+        font-size: 18px;
+      }
+      .footer__tag {
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: rgba(235, 234, 234, 0.6);
+        max-width: 280px;
+      }
+      .footer__col a,
+      .footer__col p {
+        font-family: "Inter", sans-serif;
+        font-size: 14px;
+        color: var(--text-dim);
+      }
+      .footer__col a {
+        transition: var(--t);
+      }
+      .footer__col a:hover {
+        color: var(--text);
+      }
+      .footer__email {
+        color: var(--legacy-blue) !important;
+        font-weight: 500 !important;
+      }
+      .footer__copy {
+        font-family: "Inter", sans-serif;
+        color: var(--text-fade);
+        font-size: 13px;
+        text-align: center;
+      }
+
+      @media (max-width: 1080px) {
+        .grid-4-1320 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-3-1320 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-2-1318 {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 760px) {
+        .topnav__menu {
+          display: none;
+        }
+        .topnav__burger {
+          display: flex;
+        }
+        .grid-4-1320,
+        .grid-3-1320 {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 32px 16px;
+          gap: 24px;
+        }
+        .hero__title {
+          letter-spacing: -1px;
+        }
+        .section,
+        .section--hero,
+        .cta-wrap {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+
+        .cta-card {
+          padding: 32px 24px;
+        }
+        .footer {
+          padding: 40px 16px;
+        }
+        .footer__cols {
+          gap: 32px;
+        }
+        .btn {
+          min-width: auto;
+        }
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .reveal {
+        opacity: 0;
+        animation: fadeUp 0.75s ease forwards;
+      }
+      .reveal.d1 {
+        animation-delay: 0.06s;
+      }
+      .reveal.d2 {
+        animation-delay: 0.12s;
+      }
+      .reveal.d3 {
+        animation-delay: 0.18s;
+      }
+      .reveal.d4 {
+        animation-delay: 0.24s;
+      }
+      .reveal.d5 {
+        animation-delay: 0.3s;
+      }
+      .reveal.d6 {
+        animation-delay: 0.36s;
+      }
+    </style>
+
+    <style>
+      .case-hero {
+        background-image: linear-gradient(
+          135.81deg,
+          rgba(211, 37, 131, 0.6) 4.26%,
+          rgba(54, 77, 161, 0.6) 80.05%
+        );
+        position: relative;
+        overflow: hidden;
+      }
+      .case-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image:
+          radial-gradient(
+            circle at 20% 30%,
+            rgba(255, 255, 255, 0.06) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 80% 70%,
+            rgba(255, 255, 255, 0.04) 0%,
+            transparent 50%
+          );
+        pointer-events: none;
+      }
+      .case-hero > * {
+        position: relative;
+        z-index: 1;
+      }
+      .case-hero .hero__title {
+        font-family: "Inter", sans-serif;
+        letter-spacing: -1.5px;
+      }
+      .case-hero .hero__desc {
+        font-family: "Inter", sans-serif;
+      }
+      .case-hero__chip {
+        background: var(--glass);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        font-family: "Inter", sans-serif;
+        font-size: 12px;
+        color: rgba(235, 234, 234, 0.9);
+        padding: 8px 12px;
+      }
+
+      .vs-wrap {
+        background: rgba(211, 37, 131, 0.08);
+        border: 1px solid rgba(211, 37, 131, 0.2);
+        border-radius: var(--r-3xl);
+        padding: 36px;
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        gap: 24px;
+        align-items: stretch;
+      }
+      .vs-card {
+        background: var(--bg-card-strong);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-2xl);
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .vs-card__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--text);
+      }
+      .vs-card__sub {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        color: var(--text-mute);
+        line-height: 22px;
+      }
+      .vs-step {
+        background: rgba(255, 255, 255, 0.03);
+        border-left: 4px solid #666;
+        border-radius: var(--r-md);
+        padding: 16px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .vs-card--neg .vs-step {
+        border-left-color: var(--red);
+      }
+      .vs-card--pos .vs-step {
+        border-left-color: var(--blue);
+      }
+      .vs-step__num {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 700;
+        font-size: 22px;
+        min-width: 60px;
+        text-align: center;
+      }
+      .vs-card--neg .vs-step__num {
+        color: var(--red);
+      }
+      .vs-card--pos .vs-step__num {
+        color: var(--blue);
+      }
+      .vs-step__txt {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        color: rgba(235, 234, 234, 0.85);
+      }
+      .vs-summary {
+        margin-top: 8px;
+        background: var(--bg-elev-2);
+        border: 1px solid var(--border-soft);
+        border-radius: 8px;
+        padding: 8px 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .vs-summary__val {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        letter-spacing: -0.36px;
+      }
+      .vs-card--neg .vs-summary__val {
+        color: var(--red);
+      }
+      .vs-card--pos .vs-summary__val {
+        color: var(--blue);
+      }
+      .vs-summary__lbl {
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--text-mute);
+        letter-spacing: -0.14px;
+      }
+
+      .vs-bubble-wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        align-self: center;
+      }
+      .vs-bubble {
+        width: 80px;
+        height: 80px;
+        background-image: linear-gradient(
+          135deg,
+          rgb(233, 30, 99) 0%,
+          rgb(99, 102, 241) 70.71%
+        );
+        border-radius: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 22px;
+        color: var(--text);
+        box-shadow: 0 0 40px rgba(233, 30, 99, 0.3);
+      }
+      .vs-stats {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        align-items: center;
+      }
+      .vs-stats span {
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        font-size: 12px;
+        color: var(--text-soft);
+      }
+
+      .stats-strip {
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+      .stat-card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--r-xl);
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .stat-card__num {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 500;
+        font-size: 64px;
+        line-height: 1;
+        color: var(--text);
+        background: var(--text);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .stat-card__lbl {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+        color: var(--text-mute);
+      }
+
+      .tech-2x3 {
+        max-width: 1320px;
+        width: 100%;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      @media (max-width: 1080px) {
+        .vs-wrap {
+          grid-template-columns: 1fr;
+        }
+        .vs-bubble-wrap {
+          padding: 16px 0;
+        }
+        .stats-strip {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .tech-2x3 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 760px) {
+        .stats-strip {
+          grid-template-columns: 1fr;
+        }
+        .tech-2x3 {
+          grid-template-columns: 1fr;
+        }
+        .stat-card__num {
+          font-size: 48px;
+        }
+      }
+    </style>
+  </head>
+  <body class="modern-nav">
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
+
+    <main>
+      <section class="hero section--hero case-hero">
+        <div class="hero__badge reveal d1">
+          <img src="../img/logo-nooma-branco.svg" alt="Nooma Digital" />
+        </div>
+        <h1 class="hero__title reveal d2">
+          Desenvolvimento Acelerado com IA<br />
+          <span class="">75% Mais Rápido que o Tradicional</span>
+        </h1>
+        <p class="hero__desc reveal d3">
+          O guia definitivo para CEOs, CTOs e gestores sobre desenvolvimento
+          acelerado com Inteligência Artificial
+        </p>
+        <div class="case-hero__chip reveal d4">
+          IA-Powered | 75% menos tempo | Arquitetura robusta mantida
+        </div>
+      </section>
+
+      <section class="section">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head reveal">
+            <h2 class="section-title">O Desafio</h2>
+            <p class="section-subtitle">
+              Empresa precisava modernizar sistema legado crítico em tempo
+              recorde, sem comprometer qualidade
+            </p>
+          </div>
+
+          <div class="grid-4-1320">
+            <article class="pillar-card reveal d1">
+              <h3 class="pillar-card__title">Modernização</h3>
+              <p class="pillar-card__desc">
+                Transformação completa de sistema legado crítico
+              </p>
+            </article>
+            <article class="pillar-card reveal d2">
+              <h3 class="pillar-card__title">Arquitetura e planejamento</h3>
+              <p class="pillar-card__desc">
+                Design responsivo e experiência moderna
+              </p>
+            </article>
+            <article class="pillar-card reveal d3">
+              <h3 class="pillar-card__title">Desenvolvimento sob medida</h3>
+              <p class="pillar-card__desc">
+                Conectividade com sistemas existentes
+              </p>
+            </article>
+            <article class="pillar-card reveal d4">
+              <h3 class="pillar-card__title">Evolução contínua</h3>
+              <p class="pillar-card__desc">
+                Alta disponibilidade e baixa latência
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head section-head--narrow reveal">
+            <h2 class="section-title">Tradicional vs IA</h2>
+            <p class="section-subtitle">
+              Comparativo de processo e tempo por etapa
+            </p>
+          </div>
+
+          <div class="vs-wrap reveal d1">
+            <div class="vs-card vs-card--neg">
+              <h3 class="vs-card__title">Método Tradicional</h3>
+              <p class="vs-card__sub">Desenvolvimento Manual Sequencial</p>
+              <div class="vs-step">
+                <span class="vs-step__num">20%</span
+                ><span class="vs-step__txt"
+                  >Levantamento e documentação extensiva</span
+                >
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">15%</span
+                ><span class="vs-step__txt">Design e prototipação manual</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">35%</span
+                ><span class="vs-step__txt">Codificação linha por linha</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">20%</span
+                ><span class="vs-step__txt">Testes manuais e correções</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">10%</span
+                ><span class="vs-step__txt">Deploy e configuração manual</span>
+              </div>
+              <div class="vs-summary">
+                <span class="vs-summary__val">Baseline: 100% do tempo</span>
+                <span class="vs-summary__lbl">Alto custo operacional</span>
+              </div>
+            </div>
+
+            <div class="vs-bubble-wrap">
+              <div class="vs-bubble">VS</div>
+              <div class="vs-stats">
+                <span>70% mais rápido</span>
+                <span>65% menos custo</span>
+              </div>
+            </div>
+
+            <div class="vs-card vs-card--pos">
+              <h3 class="vs-card__title">Desenvolvimento com IA</h3>
+              <p class="vs-card__sub">IA + Automação + Metodologias Ágeis</p>
+              <div class="vs-step">
+                <span class="vs-step__num">20%</span
+                ><span class="vs-step__txt">Discovery sprint automatizado</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">15%</span
+                ><span class="vs-step__txt">Prototipação acelerada com IA</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">35%</span
+                ><span class="vs-step__txt">Geração de código assistida</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">20%</span
+                ><span class="vs-step__txt">Testes automatizados</span>
+              </div>
+              <div class="vs-step">
+                <span class="vs-step__num">10%</span
+                ><span class="vs-step__txt">Deploy contínuo automatizado</span>
+              </div>
+              <div class="vs-summary">
+                <span class="vs-summary__val"
+                  >Total: 30% do tempo tradicional</span
+                >
+                <span class="vs-summary__lbl">70% de economia de recursos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head section-head--narrow reveal">
+            <h2 class="section-title">Resultados Mensuráveis</h2>
+          </div>
+
+          <div class="stats-strip">
+            <div class="stat-card reveal d1">
+              <div class="stat-card__num">70%</div>
+              <div class="stat-card__lbl">Redução de Tempo</div>
+            </div>
+            <div class="stat-card reveal d2">
+              <div class="stat-card__num">65%</div>
+              <div class="stat-card__lbl">Economia de Custos</div>
+            </div>
+            <div class="stat-card reveal d3">
+              <div class="stat-card__num">3.4×</div>
+              <div class="stat-card__lbl">Melhoria na Qualidade</div>
+            </div>
+            <div class="stat-card reveal d4">
+              <div class="stat-card__num">35%</div>
+              <div class="stat-card__lbl">Aumento de Produtividade</div>
+            </div>
+          </div>
+
+          <div
+            class="section-head section-head--narrow reveal"
+            style="margin-top: 72px; text-align: center"
+          >
+            <h2 class="section-title">
+              Como a Nooma pode transformar sua operação
+            </h2>
+            <p class="section-subtitle">
+              Sistemas inteligentes que resolvem desafios reais de negócio.
+            </p>
+            <p class="section-subtitle">
+              Entregamos valor rapidamente sem comprometer qualidade.
+            </p>
+          </div>
+
+          <!-- Audience Section -->
+          <div class="audience-top-cards reveal">
+            <div class="pillar-card audience-card">
+              <div class="pillar-card__icon pic--red-soft">
+                <i class="bi bi-lightning-charge"></i>
+              </div>
+              <p class="pillar-card__title">Entrega Acelerada</p>
+              <p class="pillar-card__desc">
+                Sistemas funcionais em semanas, não meses. IA como acelerador
+                sem comprometer qualidade.
+              </p>
+            </div>
+            <div class="pillar-card audience-card">
+              <div class="pillar-card__icon pic--red-soft">
+                <i class="bi bi-shield"></i>
+              </div>
+              <p class="pillar-card__title">Arquitetura Sólida</p>
+              <p class="pillar-card__desc">
+                Código limpo, documentado e preparado para escalar junto com o
+                seu negócio.
+              </p>
+            </div>
+            <div class="pillar-card audience-card">
+              <div class="pillar-card__icon pic--red-soft">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <p class="pillar-card__title">ROI Mensurável</p>
+              <p class="pillar-card__desc">
+                Cada projeto é desenhado para gerar retorno claro e demonstrável
+                para o negócio.
+              </p>
+            </div>
+          </div>
+
+          <div class="solution-cards">
+            <!-- Card 1: Frota de Caminhões -->
+            <div class="solution-card reveal">
+              <div class="solution-card__header">
+                <p class="solution-card__title">
+                  Sistema de Manutenção Preditiva para Frota de Caminhões
+                </p>
+                <span class="solution-card__badge badge--green"
+                  >LOGÍSTICA E TRANSPORTE</span
+                >
+              </div>
+              <div class="solution-card__body">
+                <div class="solution-card__col">
+                  <p class="solution-card__col-title">Desafio</p>
+                  <p class="solution-card__col-text">
+                    Uma transportadora com 150 caminhões enfrentava paradas não
+                    planejadas custando R$ 8.000/dia por veículo. A manutenção
+                    era reativa, causando atrasos e insatisfação.
+                  </p>
+                </div>
+                <div class="solution-card__col">
+                  <p class="solution-card__col-title">Solução</p>
+                  <p class="solution-card__col-text">
+                    Sistema integrado aos sensores dos veículos coleta dados de
+                    telemetria. ML identifica padrões que precedem falhas,
+                    agendando manutenções preventivas.
+                  </p>
+                </div>
+              </div>
+              <div class="solution-card__metrics">
+                <div class="solution-metric">
+                  <p class="solution-metric__num">-65%</p>
+                  <p class="solution-metric__lbl">Paradas não planejadas</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">R$ 2.1M</p>
+                  <p class="solution-metric__lbl">Economia anual estimada</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">+23%</p>
+                  <p class="solution-metric__lbl">Vida útil dos veículos</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">6 semanas</p>
+                  <p class="solution-metric__lbl">Tempo de implementação</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Roteirização -->
+            <div class="solution-card reveal">
+              <div class="solution-card__header">
+                <p class="solution-card__title">
+                  Plataforma de Roteirização Inteligente para Entregas Urbanas
+                </p>
+                <span class="solution-card__badge badge--green"
+                  >E-COMMERCE E LAST-MILE</span
+                >
+              </div>
+              <div class="solution-card__body">
+                <div class="solution-card__col">
+                  <p class="solution-card__col-title">Desafio</p>
+                  <p class="solution-card__col-text">
+                    Uma empresa de entregas com 200 entregadores gastava horas
+                    planejando rotas manualmente. Atrasos frequentes e custo
+                    elevado de combustível.
+                  </p>
+                </div>
+                <div class="solution-card__col">
+                  <p class="solution-card__col-title">Solução</p>
+                  <p class="solution-card__col-text">
+                    Plataforma que otimiza rotas em tempo real considerando
+                    tráfego, janelas de entrega e capacidade dos veículos.
+                    Integrada aos principais mapas.
+                  </p>
+                </div>
+              </div>
+              <div class="solution-card__metrics">
+                <div class="solution-metric">
+                  <p class="solution-metric__num">-40%</p>
+                  <p class="solution-metric__lbl">Tempo de rota</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">-30%</p>
+                  <p class="solution-metric__lbl">Custo de combustível</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">+95%</p>
+                  <p class="solution-metric__lbl">Entregas no prazo</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">4 semanas</p>
+                  <p class="solution-metric__lbl">Tempo de implementação</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Clínicas -->
+            <div class="solution-card reveal">
+              <div class="solution-card__header">
+                <p class="solution-card__title">
+                  Dashboard de Gestão Operacional para Rede de Clínicas
+                </p>
+                <span class="solution-card__badge badge--green"
+                  >SAÚDE E BEM-ESTAR</span
+                >
+              </div>
+              <div class="solution-card__body">
+                <div class="solution-card__col">
+                  <p class="solution-card__col-title">Desafio</p>
+                  <p class="solution-card__col-text">
+                    Rede com 12 clínicas sem visibilidade centralizada de
+                    agendamentos, ocupação e faturamento. Gestores tomavam
+                    decisões sem dados confiáveis.
+                  </p>
+                </div>
+                <div class="solution-card__col">
+                  <p class="solution-card__col-title">Solução</p>
+                  <p class="solution-card__col-text">
+                    Dashboard integrado ao sistema de agendamento que consolida
+                    KPIs de todas as unidades. Alertas automáticos e projeções
+                    de receita.
+                  </p>
+                </div>
+              </div>
+              <div class="solution-card__metrics">
+                <div class="solution-metric">
+                  <p class="solution-metric__num">+35%</p>
+                  <p class="solution-metric__lbl">Taxa de ocupação</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">-50%</p>
+                  <p class="solution-metric__lbl">Tempo admin</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">+28%</p>
+                  <p class="solution-metric__lbl">Faturamento</p>
+                </div>
+                <div class="solution-metric">
+                  <p class="solution-metric__num">8 semanas</p>
+                  <p class="solution-metric__lbl">Tempo de implementação</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 36px;
+            align-items: center;
+            padding: 24px 0;
+          "
+        >
+          <div class="section-head section-head--narrow reveal">
+            <h2 class="section-title">Tecnologias Aplicadas</h2>
+            <p class="section-subtitle">
+              Ferramentas que permitiram acelerar sem comprometer qualidade
+            </p>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              gap: 20px;
+              width: 100%;
+              align-items: center;
+            "
+          >
+            <div class="tech-2x3">
+              <article class="pillar-card reveal d1">
+                <h3 class="pillar-card__title">Claude Sonnet</h3>
+                <p class="pillar-card__desc">IA para arquitetura e código</p>
+              </article>
+              <article class="pillar-card reveal d2">
+                <h3 class="pillar-card__title">GitHub Copilot</h3>
+                <p class="pillar-card__desc">Assistente de programação</p>
+              </article>
+              <article class="pillar-card reveal d3">
+                <h3 class="pillar-card__title">Azure DevOps</h3>
+                <p class="pillar-card__desc">Pipeline automatizado</p>
+              </article>
+            </div>
+            <div class="tech-2x3">
+              <article class="pillar-card reveal d4">
+                <h3 class="pillar-card__title">Terraform</h3>
+                <p class="pillar-card__desc">Infraestrutura como código</p>
+              </article>
+              <article class="pillar-card reveal d5">
+                <h3 class="pillar-card__title">Docker</h3>
+                <p class="pillar-card__desc">Containerização inteligente</p>
+              </article>
+              <article class="pillar-card reveal d6">
+                <h3 class="pillar-card__title">Kubernetes</h3>
+                <p class="pillar-card__desc">Orquestração escalável</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-wrap">
+        <div class="cta-card cta-card--pink reveal">
+          <h2 class="cta-card__title">Acelere Seu Desenvolvimento com IA</h2>
+          <p class="cta-card__desc">
+            Descubra como podemos reduzir em até 70% o tempo de desenvolvimento
+            mantendo qualidade e arquitetura robusta.
+          </p>
+          <div class="cta-card__actions">
+            <a href="/pages/contato.html" class="btn btn--solid-light"
+              >Solicitar Orçamento</a
+            >
+            <a href="/pages/guia-low-code.html" class="btn btn--ghost-light"
+              >Baixar Guia Gratuito</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <div class="footer-top-row">
+            <div class="footer-left-group">
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
+                </div>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="../img/logo-nooma.svg" alt="nooma" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
+      <div class="cmd-palette" id="cmdPalette">
+        <div class="cmd-results">
+          <div class="cmd-item" onclick="window.location.href = '/'">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
+            <i class="bi bi-journals"></i>
+            Blog
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
+            <i class="bi bi-phone"></i>
+            Contato
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="../js/gsap-case-animations.js"></script>
+  </body>
+</html>

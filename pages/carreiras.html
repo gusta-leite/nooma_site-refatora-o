@@ -1,0 +1,2564 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Carreiras | Vagas em Desenvolvimento de Sistemas - Nooma Digital
+    </title>
+    <meta
+      name="description"
+      content="Faça parte de uma equipe que constrói sistemas digitais confiáveis para empresas. Trabalhe remoto em projetos desafiadores com tecnologias modernas e impacto real no mercado."
+    />
+    <meta
+      name="keywords"
+      content="vagas desenvolvimento, trabalho remoto tecnologia, carreira desenvolvedor, vagas programador brasil, emprego TI, trabalhar com IA, vagas software engineer"
+    />
+    <meta name="author" content="Nooma Digital" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nooma.digital/pages/carreiras.html" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nooma.digital/pages/carreiras.html" />
+    <meta
+      property="og:title"
+      content="Carreiras | Vagas em Desenvolvimento - Nooma Digital"
+    />
+    <meta
+      property="og:description"
+      content="Faça parte de uma equipe que constrói sistemas digitais confiáveis. Trabalho remoto, projetos desafiadores e tecnologias modernas."
+    />
+    <meta
+      property="og:image"
+      content="https://nooma.digital/img/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nooma Digital" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:url"
+      content="https://nooma.digital/pages/carreiras.html"
+    />
+    <meta
+      name="twitter:title"
+      content="Carreiras | Vagas em Desenvolvimento - Nooma Digital"
+    />
+    <meta
+      name="twitter:description"
+      content="Faça parte de uma equipe que constrói sistemas digitais confiáveis. Trabalho remoto e projetos com impacto real."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nooma.digital/img/og-image.png"
+    />
+
+    <!-- Schema.org JobPosting -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Nooma Digital",
+        "url": "https://nooma.digital",
+        "logo": "https://nooma.digital/img/logo-nooma-branco.svg",
+        "description": "Empresa de desenvolvimento de sistemas digitais robustos com IA como acelerador",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "BR"
+        },
+        "employee": {
+          "@type": "EmployeeRole",
+          "roleName": "Desenvolvedor"
+        }
+      }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../img/iconooma.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta name="theme-color" content="#5856D6" />
+    <link rel="stylesheet" href="../style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      /* === styles-extra.css === */
+      /* Additional styles for pricing and third card */
+      .price-tag {
+        font-size: 2rem;
+        font-weight: 800;
+        color: var(--text-light);
+        margin: 1.5rem 0 0.5rem;
+      }
+
+      .price-time {
+        font-size: 0.875rem;
+        color: var(--text-gray);
+        margin-bottom: 1.5rem;
+      }
+
+      @media (max-width: 992px) {
+        .solutions-grid {
+          grid-template-columns: 1fr;
+          max-width: 600px;
+        }
+      }
+
+      .solutions-grid .btn {
+        width: 100%;
+        margin-top: 1rem;
+      }
+
+      /* Add third solution card styles */
+      .solution-card.advanced {
+        background: var(--card-hover-bg);
+      }
+
+      .solution-card.advanced .solution-badge {
+        color: var(--text-light);
+        border-color: var(--text-muted);
+      }
+
+      /* Update navbar scroll behavior */
+      .navbar.scrolled {
+        background: rgba(42, 42, 42, 0.98) !important;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        position: fixed !important;
+        border-bottom: 1px solid var(--border-color);
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Nunito+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .careers-hero {
+        padding: 4rem 0;
+        background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+      }
+
+      .values-section {
+        padding: 4rem 0;
+        background: var(--light-color);
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+
+      .value-card {
+        background: var(--card-bg);
+        padding: 2rem;
+        border-radius: 1rem;
+        text-align: center;
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s;
+        border: 1px solid var(--border-color);
+        color: var(--text-light);
+      }
+
+      .value-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        border-color: var(--primary-color);
+      }
+
+      .value-card h3 {
+        color: var(--text-light);
+      }
+
+      .value-card p {
+        color: var(--text-muted);
+      }
+
+      .value-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .benefits-section {
+        padding: 4rem 0;
+      }
+
+      .benefits-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+
+      .benefit-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .benefit-icon {
+        color: var(--secondary-color);
+        font-size: 1.5rem;
+      }
+
+      .positions-section {
+        padding: 4rem 0;
+        background: var(--light-color);
+      }
+
+      .position-card {
+        background: var(--card-bg);
+        border-radius: 1rem;
+        padding: 2rem;
+        margin-bottom: 1.5rem;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        transition: all 0.3s;
+        cursor: pointer;
+        border: 1px solid var(--border-color);
+        color: var(--text-light);
+      }
+
+      .position-card:hover {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        transform: translateX(5px);
+        border-color: var(--primary-color);
+      }
+
+      .position-card h3 {
+        color: var(--text-light);
+      }
+
+      .position-card p {
+        color: var(--text-muted);
+      }
+
+      .position-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        margin-bottom: 1rem;
+      }
+
+      .position-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 1rem;
+      }
+
+      .position-tag {
+        background: var(--light-color);
+        padding: 0.25rem 0.75rem;
+        border-radius: 2rem;
+        font-size: 0.875rem;
+      }
+
+      .culture-section {
+        padding: 4rem 0;
+      }
+
+      .culture-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+      }
+
+      .culture-visual {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 1rem;
+        padding: 3rem;
+        color: white;
+        text-align: center;
+      }
+
+      .apply-section {
+        padding: 4rem 0;
+        background: var(--light-color);
+      }
+
+      .apply-form {
+        max-width: 600px;
+        margin: 0 auto;
+        background: var(--card-bg);
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        border: 1px solid var(--border-color);
+      }
+
+      .apply-form label {
+        color: var(--text-light);
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+      }
+
+      .apply-form input,
+      .apply-form select,
+      .apply-form textarea {
+        width: 100%;
+        padding: 0.75rem;
+        background: var(--dark-bg);
+        color: var(--text-light);
+        border: 1px solid var(--border-color);
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        transition: all 0.3s;
+      }
+
+      .apply-form input:focus,
+      .apply-form select:focus,
+      .apply-form textarea:focus {
+        outline: none;
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+      }
+
+      .apply-form textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .apply-form .form-group {
+        margin-bottom: 1.5rem;
+      }
+
+      .apply-form select option {
+        background: var(--dark-bg);
+        color: var(--text-light);
+      }
+
+      .apply-form input[type="file"] {
+        padding: 1rem;
+        cursor: pointer;
+        background: var(--dark-bg);
+        border: 2px dashed var(--border-color);
+        transition: all 0.3s;
+      }
+
+      .apply-form input[type="file"]:hover {
+        border-color: var(--primary-color);
+        background: rgba(233, 30, 99, 0.05);
+      }
+
+      .apply-form input[type="file"]:focus {
+        border-style: solid;
+        border-color: var(--primary-color);
+        background: rgba(233, 30, 99, 0.05);
+      }
+
+      @media (max-width: 768px) {
+        .benefits-list {
+          grid-template-columns: 1fr;
+        }
+
+        .culture-content {
+          grid-template-columns: 1fr;
+        }
+
+        .position-header {
+          flex-direction: column;
+        }
+      }
+
+      /* ================================================================
+   FIGMA REFACTOR - Carreiras
+   Aplicação do design system do Figma (Nooma — Refatoração LP)
+   Node 53:656 — Carreiras
+   ================================================================ */
+      :root {
+        /* Texto */
+        --fg-primary: #ebeaea;
+        --fg-secondary: rgba(235, 234, 234, 0.85);
+        --fg-tertiary: rgba(235, 234, 234, 0.8);
+        --fg-quaternary: rgba(235, 234, 234, 0.7);
+        --fg-faint: rgba(235, 234, 234, 0.55);
+
+        /* Backgrounds */
+        --bg-page: #111;
+        --bg-card-solid: #191919;
+        --bg-card-soft: rgba(28, 28, 30, 0.6);
+        --bg-card-strong: rgba(28, 28, 30, 0.7);
+        --bg-stat-box: #1e1e1e;
+        --border-subtle: rgba(235, 234, 234, 0.08);
+        --border-soft: rgba(235, 234, 234, 0.1);
+        --border-pill: rgba(235, 234, 234, 0.15);
+        --pill-bg: rgba(235, 234, 234, 0.05);
+        --tag-bg: rgba(235, 234, 234, 0.06);
+
+        /* Paleta principal Figma */
+        --c-blue: #4f69c4;
+        --c-purple: #9f4cbe;
+        --c-pink: #e04d9b;
+        --c-lime: #b1be4c;
+        --c-magenta: #d32583;
+        --c-indigo: #364da1;
+
+        /* Cores legacy preservadas */
+        --c-old-blue: #007aff;
+        --c-old-purple: #5856d6;
+        --c-old-orange: #ff9500;
+        --c-old-green: #00d084;
+
+        /* Gradientes Figma */
+        --gradient-hero-text: linear-gradient(90deg, #364da1 0%, #d32583 100%);
+        --gradient-cta-btn: linear-gradient(90deg, #d32583 0%, #364da1 80.288%);
+        --gradient-case-border: linear-gradient(
+          90deg,
+          #364da1 0%,
+          #7e3797 50%,
+          #d32583 100%
+        );
+      }
+
+      /* ===== BODY + DOT MESH ===== */
+      body {
+        background: var(--bg-page) !important;
+        color: var(--fg-primary) !important;
+        background-image: none !important;
+        font-family: "Inter", sans-serif;
+      }
+
+      /* Esconder gradients antigos das seções */
+      .careers-hero::before,
+      .values-section::before,
+      .benefits-section-modern::before,
+      .positions-section-modern::before,
+      .culture-section-modern::before,
+      .apply-section-modern::before,
+      .hero-modern::before,
+      .hero::before {
+        display: none !important;
+      }
+
+      /* Camada do dot-mesh fica atrás de tudo */
+      #dot-grid {
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 0;
+        pointer-events: none;
+      }
+
+      /* Garante que conteúdo fique acima do canvas
+   (elementos com position:fixed mantêm z-index original) */
+      .navbar,
+      section,
+      footer {
+        position: relative;
+        z-index: 1;
+      }
+
+      /* ===== NAVBAR ===== */
+      .navbar {
+        background: rgba(17, 17, 17, 0.55) !important;
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(235, 234, 234, 0.06);
+      }
+
+      .navbar .nav-menu a {
+        color: var(--fg-secondary) !important;
+      }
+
+      .navbar .nav-menu a:hover {
+        color: var(--fg-primary) !important;
+      }
+
+      .btn-contact {
+        background: var(--c-old-blue) !important;
+      }
+
+      .btn-contact:hover {
+        background: #0064d6 !important;
+      }
+
+      /* ===== CONTAINER PADRÃO ===== */
+      .container,
+      .container-narrow {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      /* ===== TIPOGRAFIA GLOBAL DOS HEADERS ===== */
+      .section-header h2,
+      .section-header-modern h2 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 700 !important;
+        font-size: 42px !important;
+        line-height: 50px !important;
+        letter-spacing: -0.015em !important;
+        color: var(--fg-primary) !important;
+        text-align: center;
+        text-transform: none !important;
+        margin: 0 0 8px !important;
+      }
+
+      .section-header > p,
+      .section-header-modern .section-subtitle,
+      .section-header-modern > p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 16px !important;
+        line-height: 28px !important;
+        letter-spacing: -0.01em !important;
+        color: var(--fg-tertiary) !important;
+        text-align: center;
+      }
+
+      .section-badge {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        background: var(--pill-bg) !important;
+        border: 1px solid var(--border-soft) !important;
+        border-radius: 32px !important;
+        height: 28px;
+        padding: 4px 12px !important;
+        margin: 0 auto 16px !important;
+        width: auto;
+        min-width: 120px;
+      }
+
+      .section-badge span {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 12px !important;
+        line-height: 0.95 !important;
+        letter-spacing: 0 !important;
+        color: var(--c-magenta) !important;
+        text-transform: none !important;
+      }
+
+      /* ===== HERO (CAREERS) ===== */
+      .careers-hero {
+        background: transparent !important;
+        padding: 4rem 0 1rem !important;
+        min-height: auto !important;
+      }
+
+      .careers-hero .container {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      .careers-hero .section-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        max-width: 1376px;
+        margin: 0 auto;
+      }
+
+      /* Badge com logo nooma */
+      .hero-logo-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--pill-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: 24px;
+        padding: 12px 24px;
+        margin: 0;
+      }
+
+      .hero-logo-img {
+        height: 41px;
+        width: 120px;
+        display: block;
+        object-fit: contain;
+      }
+
+      .careers-hero h1 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 700 !important;
+        font-size: clamp(2.5rem, 7vw, 5.3125rem) !important;
+        line-height: 0.95 !important;
+        letter-spacing: -0.02em !important;
+        color: var(--fg-primary) !important;
+        margin: 0 !important;
+        text-align: center;
+        text-transform: none !important;
+        background: none !important;
+        -webkit-text-fill-color: var(--fg-primary) !important;
+      }
+
+      .careers-hero .section-header > p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 18px !important;
+        line-height: 28px !important;
+        letter-spacing: -0.01em !important;
+        color: var(--fg-tertiary) !important;
+        max-width: 902px !important;
+        margin: 0 auto !important;
+        text-align: center;
+      }
+
+      /* ===== VALUES SECTION (4 cards = "Como Trabalhamos") ===== */
+      .values-section {
+        background: transparent !important;
+        padding: 2rem 0 3rem !important;
+      }
+
+      .values-section .container {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      .values-section .section-header {
+        margin-bottom: 36px !important;
+        text-align: center;
+      }
+
+      .values-grid {
+        display: grid !important;
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 24px !important;
+        max-width: 1312px;
+        margin: 0 auto;
+      }
+
+      .value-card {
+        background: var(--bg-card-solid) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 16px !important;
+        overflow: hidden;
+        padding: 0 !important;
+        display: flex;
+        flex-direction: column;
+        transition: all 0.3s ease;
+      }
+
+      .value-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(235, 234, 234, 0.15) !important;
+      }
+
+      .value-card .value-icon {
+        width: 100% !important;
+        height: 160px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border-radius: 12px !important;
+        overflow: hidden;
+        background: none !important;
+      }
+
+      .value-card .value-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .value-card h3 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 18px !important;
+        line-height: 24px !important;
+        color: var(--fg-primary) !important;
+        margin: 24px 24px 12px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        text-align: left !important;
+      }
+
+      .value-card p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        letter-spacing: -0.01em !important;
+        color: var(--fg-tertiary) !important;
+        margin: 0 24px 24px !important;
+        text-align: left !important;
+      }
+
+      /* ===== BENEFITS SECTION (8 cards 4x2) ===== */
+      .benefits-section-modern {
+        background: transparent !important;
+        padding: 2rem 0 3rem !important;
+      }
+
+      .benefits-section-modern .container {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      .benefits-section-modern .section-header-modern {
+        margin-bottom: 36px;
+      }
+
+      .benefits-grid-modern {
+        display: grid !important;
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 20px !important;
+        max-width: 1320px;
+        margin: 0 auto;
+      }
+
+      .benefit-card-modern {
+        background: var(--bg-card-soft) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 16px !important;
+        padding: 28px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px !important;
+        align-items: stretch !important;
+        text-align: left !important;
+        min-height: 220px;
+        transition: all 0.3s ease;
+      }
+
+      .benefit-card-modern:hover {
+        transform: translateY(-2px);
+        border-color: rgba(235, 234, 234, 0.15) !important;
+      }
+
+      /* Icon ocupa toda a largura, altura 56px - como Figma */
+      .benefit-card-modern .benefit-icon-modern {
+        width: 100% !important;
+        height: 56px !important;
+        border-radius: 14px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        position: relative;
+        overflow: hidden;
+        font-size: 24px !important;
+      }
+
+      .benefit-card-modern:nth-child(4n + 1) .benefit-icon-modern {
+        background: rgba(79, 105, 196, 0.18) !important;
+        border: 1px solid rgba(79, 105, 196, 0.4) !important;
+        color: #4f69c4 !important;
+      }
+      .benefit-card-modern:nth-child(4n + 2) .benefit-icon-modern {
+        background: rgba(159, 76, 190, 0.18) !important;
+        border: 1px solid rgba(159, 76, 190, 0.4) !important;
+        color: #9f4cbe !important;
+      }
+      .benefit-card-modern:nth-child(4n + 3) .benefit-icon-modern {
+        background: rgba(224, 77, 155, 0.18) !important;
+        border: 1px solid rgba(224, 77, 155, 0.4) !important;
+        color: #e04d9b !important;
+      }
+      .benefit-card-modern:nth-child(4n) .benefit-icon-modern {
+        background: rgba(177, 190, 76, 0.18) !important;
+        border: 1px solid rgba(177, 190, 76, 0.4) !important;
+        color: #b1be4c !important;
+      }
+
+      /* Segunda fileira: B1BE4C, E04D9B, 9F4CBE, 4F69C4 */
+      .benefit-card-modern:nth-child(5) .benefit-icon-modern {
+        background: rgba(177, 190, 76, 0.18) !important;
+        border: 1px solid rgba(177, 190, 76, 0.4) !important;
+        color: #b1be4c !important;
+      }
+      .benefit-card-modern:nth-child(6) .benefit-icon-modern {
+        background: rgba(224, 77, 155, 0.18) !important;
+        border: 1px solid rgba(224, 77, 155, 0.4) !important;
+        color: #e04d9b !important;
+      }
+      .benefit-card-modern:nth-child(7) .benefit-icon-modern {
+        background: rgba(159, 76, 190, 0.18) !important;
+        border: 1px solid rgba(159, 76, 190, 0.4) !important;
+        color: #9f4cbe !important;
+      }
+      .benefit-card-modern:nth-child(8) .benefit-icon-modern {
+        background: rgba(79, 105, 196, 0.18) !important;
+        border: 1px solid rgba(79, 105, 196, 0.4) !important;
+        color: #4f69c4 !important;
+      }
+
+      .benefit-card-modern h3 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 18px !important;
+        line-height: 24px !important;
+        color: var(--fg-primary) !important;
+        margin: 0 !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .benefit-card-modern p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        line-height: 22px !important;
+        letter-spacing: -0.01em !important;
+        color: var(--fg-tertiary) !important;
+        margin: 0 !important;
+      }
+
+      /* ===== POSITIONS SECTION ===== */
+      .positions-section-modern {
+        background: transparent !important;
+        padding: 2rem 0 3rem !important;
+      }
+
+      .positions-section-modern .container {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      .positions-section-modern .section-header-modern {
+        margin-bottom: 24px;
+      }
+
+      /* Esconder badge "Vagas" do legacy - Figma não tem */
+      .positions-section-modern .section-header-modern .section-badge {
+        display: none !important;
+      }
+
+      /* Filter pills - "Todas" rosa ativo, demais cinza escuro */
+      .position-filters {
+        display: flex !important;
+        justify-content: center !important;
+        gap: 8px !important;
+        margin: 0 auto 36px !important;
+        flex-wrap: wrap;
+        background: transparent !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+
+      .position-filters .filter-btn {
+        background: var(--bg-stat-box) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 4px !important;
+        padding: 4px 12px !important;
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 700 !important;
+        font-size: 18px !important;
+        color: var(--fg-primary) !important;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        line-height: normal !important;
+        min-height: 31px;
+      }
+
+      .position-filters .filter-btn:hover {
+        background: rgba(45, 45, 45, 0.5) !important;
+        border-color: rgba(235, 234, 234, 0.15) !important;
+      }
+
+      .position-filters .filter-btn.active {
+        background: rgba(224, 77, 155, 0.6) !important;
+        border-color: rgba(235, 234, 234, 0.08) !important;
+        color: var(--fg-primary) !important;
+      }
+
+      .position-card-modern.position-hidden {
+        display: none !important;
+      }
+
+      .positions-empty {
+        text-align: center;
+        padding: 80px 0;
+      }
+      .positions-empty__title {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 50px;
+        letter-spacing: -0.54px;
+        color: #ebeaea;
+        margin: 0 0 8px;
+      }
+      .positions-empty__sub {
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 16px;
+        color: rgba(235, 234, 234, 0.8);
+        margin: 0;
+      }
+
+      /* Positions grid 2 cols */
+      .positions-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 24px !important;
+        max-width: 1318px;
+        margin: 0 auto;
+      }
+
+      .position-card-modern {
+        background: var(--bg-card-solid) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 20px !important;
+        padding: 32px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px !important;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .position-card-modern:hover {
+        transform: translateY(-2px);
+        border-color: rgba(235, 234, 234, 0.15) !important;
+      }
+
+      /* Borda gradient no rodapé do card */
+      .position-card-modern::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        height: 3px;
+        width: 100%;
+        background: var(--gradient-case-border);
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        z-index: 1;
+      }
+
+      /* Top row: icon + level tag */
+      .position-card-modern .position-header-modern {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      /* Icon block colorido */
+      .position-card-modern .position-icon {
+        width: 100px !important;
+        height: 56px !important;
+        border-radius: 14px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        background: rgba(224, 77, 155, 0.18) !important;
+        border: 1px solid rgba(224, 77, 155, 0.4) !important;
+        color: #e04d9b !important;
+        font-size: 24px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .position-card-modern[data-category="arquitetura"] .position-icon {
+        background: rgba(159, 76, 190, 0.18) !important;
+        border-color: rgba(159, 76, 190, 0.4) !important;
+        color: #9f4cbe !important;
+      }
+
+      /* Level tag à direita */
+      .position-card-modern .position-level {
+        background: var(--tag-bg) !important;
+        border: 1px solid var(--border-soft) !important;
+        border-radius: 8px !important;
+        padding: 8px 14px !important;
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 13px !important;
+        color: var(--fg-secondary) !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        margin: 0 !important;
+      }
+
+      /* Title */
+      .position-card-modern h3 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 22px !important;
+        color: var(--fg-primary) !important;
+        margin: 0 !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+        text-align: left !important;
+      }
+
+      /* Descrição */
+      .position-card-modern > p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 16px !important;
+        line-height: 22px !important;
+        letter-spacing: -0.01em !important;
+        color: var(--fg-quaternary) !important;
+        margin: 0 !important;
+        text-align: left !important;
+      }
+
+      /* Skills tags */
+      .position-card-modern .position-skills {
+        display: flex !important;
+        flex-wrap: wrap;
+        gap: 8px !important;
+        margin: 0 !important;
+      }
+
+      .position-card-modern .skill-tag {
+        background: var(--tag-bg) !important;
+        border: 1px solid var(--border-soft) !important;
+        border-radius: 8px !important;
+        padding: 8px 14px !important;
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 13px !important;
+        line-height: normal !important;
+        color: var(--fg-secondary) !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .position-card-modern .skill-tag.skill-tag--dev {
+        background: rgba(224, 77, 155, 0.15) !important;
+        border: 1px solid rgba(224, 77, 155, 0.4) !important;
+        color: #e04d9b !important;
+      }
+      .position-card-modern .skill-tag.skill-tag--design {
+        background: rgba(177, 190, 76, 0.15) !important;
+        border: 1px solid rgba(177, 190, 76, 0.4) !important;
+        color: #b1be4c !important;
+      }
+      .position-card-modern .skill-tag.skill-tag--arquitetura {
+        background: rgba(159, 76, 190, 0.15) !important;
+        border: 1px solid rgba(159, 76, 190, 0.4) !important;
+        color: #9f4cbe !important;
+      }
+
+      /* Details (Local, Regime) */
+      .position-card-modern .position-details {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 6px !important;
+        margin: 0 !important;
+      }
+
+      .position-card-modern .detail-item {
+        display: flex !important;
+        gap: 8px !important;
+        align-items: flex-start !important;
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-size: 13px !important;
+        line-height: normal !important;
+      }
+
+      .position-card-modern .detail-label {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 600 !important;
+        font-size: 13px !important;
+        color: rgba(255, 255, 255, 0.7) !important;
+        margin: 0 !important;
+      }
+
+      .position-card-modern .detail-item span:not(.detail-label) {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 13px !important;
+        color: rgba(255, 255, 255, 0.85) !important;
+      }
+
+      /* Botão Aplicar com gradient */
+      .position-card-modern .btn-apply-modern {
+        background: var(--gradient-cta-btn) !important;
+        border: none !important;
+        border-radius: 8px !important;
+        padding: 14px 24px !important;
+        height: 51px;
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 16px !important;
+        color: var(--fg-primary) !important;
+        cursor: pointer;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: auto !important;
+        align-self: flex-start;
+        margin: 0 !important;
+        box-shadow: 0 4px 14px rgba(211, 37, 131, 0.25);
+        transition: all 0.3s ease;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .position-card-modern .btn-apply-modern:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(211, 37, 131, 0.35);
+      }
+
+      .position-card-modern .btn-apply-modern svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+      }
+
+      /* ===== CULTURE SECTION ===== */
+      .culture-section-modern {
+        background: transparent !important;
+        padding: 2rem 0 3rem !important;
+      }
+
+      .culture-section-modern .container {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      .culture-section-modern .section-header-modern {
+        margin-bottom: 36px;
+      }
+
+      /* Layout: 3 cards à esquerda + 1 visual à direita */
+      .culture-content-modern {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 24px !important;
+        max-width: 1318px;
+        margin: 0 auto;
+        align-items: stretch;
+      }
+
+      .culture-info {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 24px !important;
+      }
+
+      .culture-highlight {
+        background: var(--bg-card-strong) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 20px !important;
+        padding: 24px 28px !important;
+        transition: all 0.3s ease;
+      }
+
+      .culture-highlight:hover {
+        transform: translateY(-2px);
+        border-color: rgba(235, 234, 234, 0.15) !important;
+      }
+
+      .culture-highlight h3 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 20px !important;
+        color: var(--fg-primary) !important;
+        margin: 0 0 8px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .culture-highlight p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        line-height: 22px !important;
+        color: var(--fg-tertiary) !important;
+        margin: 0 !important;
+      }
+
+      /* Visual à direita - Gather */
+      .culture-visual-modern {
+        display: flex;
+        align-items: stretch;
+      }
+
+      .gather-workspace {
+        background: var(--bg-card-strong) !important;
+        border: 1px solid var(--border-subtle) !important;
+        border-radius: 20px !important;
+        overflow: hidden;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+
+      .gather-workspace .gather-image {
+        width: 100%;
+        height: 323px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .gather-workspace .workspace-overlay {
+        background: transparent !important;
+        padding: 24px 28px !important;
+        position: static !important;
+        width: 100% !important;
+        border-radius: 0 !important;
+        display: block !important;
+        transform: none !important;
+      }
+
+      .gather-workspace .workspace-info h4 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 20px !important;
+        color: var(--fg-primary) !important;
+        margin: 0 0 8px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .gather-workspace .workspace-info p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        line-height: 22px !important;
+        color: var(--fg-tertiary) !important;
+        margin: 0 !important;
+      }
+
+      /* ===== APPLY SECTION ===== */
+      .apply-section-modern {
+        background: transparent !important;
+        padding: 2rem 0 3rem !important;
+        background-image: linear-gradient(
+          180deg,
+          rgba(211, 37, 131, 0) 0%,
+          rgba(211, 37, 131, 0.1) 25%,
+          rgba(211, 37, 131, 0.1) 75%,
+          rgba(211, 37, 131, 0) 100%
+        ) !important;
+      }
+
+      .apply-section-modern .container {
+        max-width: 1376px !important;
+        padding: 0 32px !important;
+      }
+
+      .apply-section-modern .section-header-modern {
+        margin-bottom: 36px;
+      }
+
+      /* Grid form + info sidebar */
+      .apply-grid-modern {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) 369px !important;
+        gap: 32px !important;
+        max-width: 1320px;
+        margin: 0 auto;
+        align-items: stretch;
+      }
+
+      /* Form Card */
+      .apply-form-modern {
+        background: rgba(28, 28, 30, 0.5) !important;
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-radius: 20px !important;
+        padding: 40px !important;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .apply-form-modern .form-header h3 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 22px !important;
+        color: #fff !important;
+        margin: 0 0 6px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .apply-form-modern .form-header p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        color: rgba(255, 255, 255, 0.65) !important;
+        margin: 0 !important;
+      }
+
+      .apply-form-modern .modern-form {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .apply-form-modern .form-row {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 16px !important;
+        margin: 0 !important;
+      }
+
+      .apply-form-modern .form-group {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+        margin: 0 !important;
+      }
+
+      .apply-form-modern .form-group label {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 13px !important;
+        color: rgba(255, 255, 255, 0.85) !important;
+        margin: 0 !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .apply-form-modern .form-group input[type="text"],
+      .apply-form-modern .form-group input[type="email"],
+      .apply-form-modern .form-group input[type="tel"],
+      .apply-form-modern .form-group input[type="url"],
+      .apply-form-modern .form-group select,
+      .apply-form-modern .form-group textarea {
+        background: rgba(255, 255, 255, 0.04) !important;
+        border: 1px solid rgba(255, 255, 255, 0.12) !important;
+        border-radius: 10px !important;
+        padding: 14px 16px !important;
+        height: 48px !important;
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        color: var(--fg-primary) !important;
+        width: 100% !important;
+        margin: 0 !important;
+        outline: none;
+        transition: all 0.2s ease;
+        box-shadow: none !important;
+      }
+
+      .apply-form-modern .form-group input::placeholder,
+      .apply-form-modern .form-group textarea::placeholder {
+        color: rgba(255, 255, 255, 0.4) !important;
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+      }
+
+      .apply-form-modern .form-group input:focus,
+      .apply-form-modern .form-group select:focus,
+      .apply-form-modern .form-group textarea:focus {
+        border-color: rgba(211, 37, 131, 0.6) !important;
+        background: rgba(255, 255, 255, 0.06) !important;
+      }
+
+      .apply-form-modern .form-group select {
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23ebeaea' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+        background-repeat: no-repeat !important;
+        background-position: right 16px center !important;
+        padding-right: 40px !important;
+        cursor: pointer;
+      }
+
+      .apply-form-modern .form-group select option {
+        background: #1c1c1e;
+        color: var(--fg-primary);
+      }
+
+      .apply-form-modern .form-group textarea {
+        height: 100px !important;
+        min-height: 100px !important;
+        resize: vertical;
+        padding: 16px !important;
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+      }
+
+      /* File input - estilizado como dashed Figma */
+      .apply-form-modern .form-group input[type="file"] {
+        background: rgba(255, 255, 255, 0.04) !important;
+        border: 1px dashed rgba(255, 255, 255, 0.12) !important;
+        border-radius: 10px !important;
+        padding: 16px !important;
+        height: 60px !important;
+        cursor: pointer;
+        color: rgba(255, 255, 255, 0.85) !important;
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 14px !important;
+        width: 100% !important;
+        transition: all 0.2s ease;
+      }
+
+      .apply-form-modern .form-group input[type="file"]:hover {
+        background: rgba(255, 255, 255, 0.06) !important;
+        border-color: rgba(79, 105, 196, 0.6) !important;
+      }
+
+      .apply-form-modern .form-group input[type="file"]:focus {
+        border-color: rgba(79, 105, 196, 0.8) !important;
+        border-style: dashed !important;
+      }
+
+      .apply-form-modern .form-group input[type="file"]::file-selector-button {
+        background: rgba(79, 105, 196, 0.2) !important;
+        border: none !important;
+        border-radius: 6px !important;
+        padding: 6px 12px !important;
+        color: var(--c-blue) !important;
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 700 !important;
+        font-size: 13px !important;
+        cursor: pointer;
+        margin-right: 12px;
+        transition: all 0.2s ease;
+      }
+
+      .apply-form-modern
+        .form-group
+        input[type="file"]::file-selector-button:hover {
+        background: rgba(79, 105, 196, 0.3) !important;
+      }
+
+      .apply-form-modern .form-group small {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 12px !important;
+        color: rgba(255, 255, 255, 0.5) !important;
+        margin-top: 4px !important;
+      }
+
+      /* Checkbox */
+      .apply-form-modern .form-checkbox {
+        display: flex !important;
+        align-items: center !important;
+        gap: 12px !important;
+        margin: 0 !important;
+      }
+
+      .apply-form-modern .form-checkbox input[type="checkbox"] {
+        width: 18px !important;
+        height: 18px !important;
+        background: rgba(255, 255, 255, 0.05) !important;
+        border: 1px solid rgba(255, 255, 255, 0.3) !important;
+        border-radius: 4px !important;
+        cursor: pointer;
+        accent-color: var(--c-magenta);
+        flex-shrink: 0;
+        margin: 0 !important;
+      }
+
+      .apply-form-modern .form-checkbox label {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 13px !important;
+        color: rgba(255, 255, 255, 0.75) !important;
+        margin: 0 !important;
+        cursor: pointer;
+      }
+
+      /* Botão submit */
+      .apply-form-modern .btn-submit-modern {
+        background: var(--gradient-cta-btn) !important;
+        border: none !important;
+        border-radius: 8px !important;
+        padding: 14px 24px !important;
+        height: 51px !important;
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 16px !important;
+        color: var(--fg-primary) !important;
+        cursor: pointer;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: auto !important;
+        align-self: flex-start;
+        margin: 0 !important;
+        box-shadow: 0 4px 14px rgba(211, 37, 131, 0.25);
+        transition: all 0.3s ease;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .apply-form-modern .btn-submit-modern:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(211, 37, 131, 0.35);
+      }
+
+      /* ===== APPLY INFO (sidebar) ===== */
+      .apply-info-modern {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 16px !important;
+        width: 369px;
+        justify-content: space-between;
+      }
+
+      .apply-info-modern .info-header h3 {
+        font-family: "Space Grotesk", "Inter", sans-serif !important;
+        font-weight: 500 !important;
+        font-size: 22px !important;
+        color: #fff !important;
+        margin: 0 0 6px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .apply-info-modern .info-header p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        color: rgba(255, 255, 255, 0.65) !important;
+        margin: 0 !important;
+      }
+
+      .apply-info-modern .info-cards {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+        margin: 16px 0 0 !important;
+        width: 100%;
+      }
+
+      .apply-info-modern .info-card {
+        background: rgba(28, 28, 30, 0.5) !important;
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-radius: 14px !important;
+        padding: 20px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 16px !important;
+        align-items: stretch !important;
+        text-align: left !important;
+      }
+
+      /* Icon ocupa toda a largura, altura 44px */
+      .apply-info-modern .info-icon {
+        width: 100% !important;
+        height: 44px !important;
+        border-radius: 10px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-size: 20px !important;
+      }
+
+      .apply-info-modern .info-card:nth-child(1) .info-icon {
+        background: rgba(177, 190, 76, 0.18) !important;
+        border: 1px solid rgba(177, 190, 76, 0.4) !important;
+        color: #b1be4c !important;
+      }
+      .apply-info-modern .info-card:nth-child(2) .info-icon {
+        background: rgba(159, 76, 190, 0.18) !important;
+        border: 1px solid rgba(159, 76, 190, 0.4) !important;
+        color: #9f4cbe !important;
+      }
+      .apply-info-modern .info-card:nth-child(3) .info-icon {
+        background: rgba(79, 105, 196, 0.18) !important;
+        border: 1px solid rgba(79, 105, 196, 0.4) !important;
+        color: #4f69c4 !important;
+      }
+
+      .apply-info-modern .info-content h4 {
+        font-family: "Inter", sans-serif !important;
+        font-weight: 600 !important;
+        font-size: 16px !important;
+        color: #fff !important;
+        margin: 0 0 4px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .apply-info-modern .info-content p {
+        font-family: "Nunito Sans", "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 14px !important;
+        color: rgba(255, 255, 255, 0.65) !important;
+        margin: 0 !important;
+      }
+
+      /* Apply direct (envio direto - email) */
+      .apply-direct {
+        background: rgba(79, 105, 196, 0.1) !important;
+        border: 1px solid rgba(79, 105, 196, 0.4) !important;
+        border-radius: 16px !important;
+        padding: 24px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 16px !important;
+        margin-top: 16px;
+      }
+
+      .apply-direct .direct-header h4 {
+        font-family: "Inter", sans-serif !important;
+        font-weight: 600 !important;
+        font-size: 16px !important;
+        color: #fff !important;
+        margin: 0 0 4px !important;
+        text-transform: none !important;
+        letter-spacing: 0 !important;
+      }
+
+      .apply-direct .direct-header p {
+        font-family: "Inter", sans-serif !important;
+        font-weight: 400 !important;
+        font-size: 13px !important;
+        color: rgba(255, 255, 255, 0.65) !important;
+        margin: 0 !important;
+      }
+
+      .apply-direct .email-link {
+        background: var(--c-blue) !important;
+        border-radius: 10px !important;
+        padding: 12px 16px !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 8px !important;
+        font-family: "Inter", sans-serif !important;
+        font-weight: 600 !important;
+        font-size: 14px !important;
+        color: #fff !important;
+        text-decoration: none !important;
+        width: auto;
+        align-self: flex-start;
+        transition: all 0.3s ease;
+      }
+
+      .apply-direct .email-link:hover {
+        background: #3d57b3 !important;
+        transform: translateY(-1px);
+      }
+
+      .apply-direct .email-link svg {
+        width: 14px;
+        height: 14px;
+      }
+
+      /* ===== FOOTER ===== */
+      .footer {
+        background: rgba(28, 28, 30, 0.6) !important;
+        padding: 56px 0 32px !important;
+      }
+
+      .footer h4 {
+        font-family: "Inter", sans-serif !important;
+        color: var(--fg-primary) !important;
+        font-weight: 600 !important;
+      }
+
+      .footer p,
+      .footer a,
+      .footer ul li a {
+        color: var(--fg-tertiary) !important;
+        font-family: "Inter", sans-serif !important;
+      }
+
+      .footer-section a:hover {
+        color: var(--fg-primary) !important;
+      }
+
+      /* ===== RESPONSIVO ===== */
+      @media (max-width: 1100px) {
+        .values-grid {
+          grid-template-columns: repeat(2, 1fr) !important;
+        }
+
+        .benefits-grid-modern {
+          grid-template-columns: repeat(2, 1fr) !important;
+        }
+
+        .positions-grid {
+          grid-template-columns: 1fr !important;
+        }
+
+        .culture-content-modern {
+          grid-template-columns: 1fr !important;
+        }
+
+        .apply-grid-modern {
+          grid-template-columns: 1fr !important;
+        }
+
+        .apply-info-modern {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .careers-hero h1 {
+          font-size: clamp(2rem, 9vw, 3rem) !important;
+        }
+
+        .values-grid,
+        .benefits-grid-modern {
+          grid-template-columns: 1fr !important;
+        }
+
+        .apply-section-modern .container {
+          width: 100% !important;
+          padding: 0 16px !important;
+        }
+
+        .apply-grid-modern {
+          margin: 0 !important;
+          max-width: 100% !important;
+        }
+
+        .apply-form-modern .form-row {
+          grid-template-columns: 1fr !important;
+        }
+
+        .apply-form-modern {
+          padding: 20px !important;
+        }
+
+        .apply-info-modern {
+          padding: 20px !important;
+        }
+
+        .position-card-modern {
+          padding: 24px !important;
+        }
+
+        .section-header h2,
+        .section-header-modern h2 {
+          font-size: 32px !important;
+          line-height: 40px !important;
+        }
+
+        .position-filters {
+          gap: 6px !important;
+        }
+
+        .position-filters .filter-btn {
+          font-size: 14px !important;
+          padding: 4px 10px !important;
+        }
+
+        .value-card .value-icon::after {
+          width: 160px;
+        }
+
+        .gather-workspace .gather-image {
+          height: 240px;
+        }
+
+        .gather-workspace .gather-image::after {
+          top: 80px;
+          width: 240px;
+          height: 60px;
+          font-size: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body class="modern-nav">
+    <!-- Dot Mesh Background -->
+    <canvas id="dot-grid" aria-hidden="true"></canvas>
+
+    <!-- Careers Hero -->
+    <section class="careers-hero">
+      <div class="container">
+        <div class="section-header">
+          <div class="hero-logo-badge">
+            <img
+              src="../img/logo-nooma-branco.svg"
+              alt="Nooma Digital"
+              class="hero-logo-img"
+            />
+          </div>
+          <h1>Construa Sistemas que Importam</h1>
+          <p>
+            Junte-se a especialistas que desenvolvem soluções digitais robustas
+            para empresas exigentes
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Como Trabalhamos</h2>
+          <p>Princípios que guiam nossa abordagem técnica e humana</p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">
+              <img src="../img/carreiras/01.webp" alt="Excelência Técnica" />
+            </div>
+            <h3>Excelência Técnica</h3>
+            <p>
+              Construímos sistemas com arquitetura sólida e código bem
+              estruturado
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <img src="../img/carreiras/02.webp" alt="Responsabilidade" />
+            </div>
+            <h3>Responsabilidade</h3>
+            <p>
+              Assumimos compromisso com a qualidade e a confiabilidade dos
+              sistemas
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <img src="../img/carreiras/03.webp" alt="Aprendizado Contínuo" />
+            </div>
+            <h3>Aprendizado Contínuo</h3>
+            <p>
+              Evolução técnica constante para acompanhar as melhores práticas
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">
+              <img src="../img/carreiras/04.webp" alt="Eficiência" />
+            </div>
+            <h3>Eficiência</h3>
+            <p>
+              Entregamos valor real sem comprometer estabilidade ou segurança
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section-modern">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Benefícios</span>
+          </div>
+          <h2>Cuidamos do nosso time</h2>
+          <p class="section-subtitle">
+            Oferecemos um ambiente de trabalho que valoriza crescimento,
+            flexibilidade e inovação
+          </p>
+        </div>
+
+        <div class="benefits-grid-modern">
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-mouse3"></i>
+            </div>
+            <h3>Trabalho 100% remoto</h3>
+            <p>
+              Liberdade total para trabalhar de onde você se sente mais
+              produtivo
+            </p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-briefcase"></i>
+            </div>
+            <h3>Horário flexível</h3>
+            <p>
+              Organize sua rotina de acordo com seu ritmo e necessidades
+              pessoais
+            </p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-code-square"></i>
+            </div>
+            <h3>Projetos desafiadores</h3>
+            <p>
+              Trabalhe em sistemas complexos que fazem diferença real no mercado
+            </p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-hdd"></i>
+            </div>
+            <h3>Tecnologias de ponta</h3>
+            <p>
+              Sempre trabalhando com as melhores ferramentas e frameworks atuais
+            </p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-rocket-takeoff"></i>
+            </div>
+            <h3>Crescimento acelerado</h3>
+            <p>Oportunidades reais de evolução técnica e profissional</p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-cup-hot"></i>
+            </div>
+            <h3>Ambiente colaborativo</h3>
+            <p>Time unido que compartilha conhecimento e se apoia mutuamente</p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-caret-up-square"></i>
+            </div>
+            <h3>Treinamento contínuo</h3>
+            <p>
+              Investimento constante em cursos, certificações e desenvolvimento
+            </p>
+          </div>
+
+          <div class="benefit-card-modern">
+            <div class="benefit-icon-modern">
+              <i class="bi bi-person-fill-up"></i>
+            </div>
+            <h3>Participação nos resultados</h3>
+            <p>Compartilhamos o sucesso dos projetos com toda a equipe</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Positions -->
+    <section class="positions-section-modern">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Vagas</span>
+          </div>
+          <h2>Oportunidades abertas</h2>
+          <p class="section-subtitle">
+            Encontre a vaga perfeita para impulsionar sua carreira
+          </p>
+        </div>
+
+        <!-- Position Filters -->
+        <div class="position-filters">
+          <button class="filter-btn active" data-filter="all">Todas</button>
+          <button class="filter-btn" data-filter="dev">Desenvolvimento</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="arquitetura">
+            Arquitetura
+          </button>
+        </div>
+
+        <!-- Positions Grid -->
+        <div class="positions-grid">
+          <div class="position-card-modern" data-category="dev">
+            <div class="position-header-modern">
+              <div class="position-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <div class="position-level">Pleno/Sênior</div>
+            </div>
+            <h3>Engenheiro de Software</h3>
+            <p>
+              Desenvolvimento de sistemas robustos com arquitetura sólida e
+              tecnologias modernas. Foco em qualidade, escalabilidade e
+              manutenibilidade.
+            </p>
+            <div class="position-skills">
+              <span class="skill-tag skill-tag--dev">Desenvolvimento</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Docker</span>
+            </div>
+            <div class="position-details">
+              <div class="detail-item">
+                <span class="detail-label">Local:</span>
+                <span>Híbrido - Porto Alegre e regiões</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Regime:</span>
+                <span>A combinar</span>
+              </div>
+            </div>
+            <button
+              class="btn-apply-modern"
+              data-position="development"
+              data-position-name="Engenheiro de Software"
+            >
+              <span>Aplicar agora</span>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7,7 17,7 17,17"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="position-card-modern" data-category="arquitetura">
+            <div class="position-header-modern">
+              <div class="position-icon">
+                <i class="bi bi-braces-asterisk"></i>
+              </div>
+              <div class="position-level">Júnior/Pleno</div>
+            </div>
+            <h3>Arquiteto de Soluções</h3>
+            <p>
+              Diagnóstico de necessidades e desenho de arquiteturas para
+              sistemas empresariais. Trabalhe com tecnologias de ponta e IA.
+            </p>
+            <div class="position-skills">
+              <span class="skill-tag skill-tag--arquitetura">Arquitetura</span>
+              <span class="skill-tag">Cloud AWS</span>
+              <span class="skill-tag">Microserviços</span>
+              <span class="skill-tag">DevOps</span>
+              <span class="skill-tag">IA/ML</span>
+            </div>
+            <div class="position-details">
+              <div class="detail-item">
+                <span class="detail-label">Local:</span>
+                <span>Híbrido - Porto Alegre e regiões</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Regime:</span>
+                <span>A combinar</span>
+              </div>
+            </div>
+            <button
+              class="btn-apply-modern"
+              data-position="arquitetura"
+              data-position-name="Arquiteto de Soluções"
+            >
+              <span>Aplicar agora</span>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7,7 17,7 17,17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="positions-empty" id="positions-empty" style="display: none">
+          <p class="positions-empty__title">
+            Não temos vagas nesta categoria (ainda)
+          </p>
+          <p class="positions-empty__sub">Veja outras pelo filtro acima.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section class="culture-section-modern section-brand-accent">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Cultura</span>
+          </div>
+          <h2>Ambiente de trabalho</h2>
+          <p class="section-subtitle">
+            Um espaço virtual colaborativo onde criamos soluções que transformam
+            negócios
+          </p>
+        </div>
+
+        <div class="culture-content-modern">
+          <div class="culture-info">
+            <div class="culture-highlight">
+              <h3>Projetos com propósito</h3>
+              <p>
+                Trabalhamos em sistemas que resolvem desafios reais de negócio.
+                Nossa equipe valoriza a qualidade técnica, a responsabilidade e
+                o impacto positivo das soluções que desenvolvemos.
+              </p>
+            </div>
+
+            <div class="culture-highlight">
+              <h3>Autonomia técnica</h3>
+              <p>
+                Oferecemos liberdade para tomar decisões técnicas e incentivamos
+                o aprofundamento em arquitetura, boas práticas e tecnologias que
+                realmente agregam valor.
+              </p>
+            </div>
+
+            <div class="culture-highlight">
+              <h3>Sistemas de produção</h3>
+              <p>
+                Aqui você trabalhará em sistemas que precisam funcionar bem em
+                produção, com empresas que dependem da confiabilidade dessas
+                soluções.
+              </p>
+            </div>
+          </div>
+
+          <div class="culture-visual-modern">
+            <div class="gather-workspace">
+              <img
+                src="../img/gather_office.webp"
+                alt="Nosso escritório virtual no Gather"
+                class="gather-image"
+              />
+              <div class="workspace-overlay">
+                <div class="workspace-info">
+                  <h4>Escritório virtual no Gather</h4>
+                  <p>Colaboração em tempo real em um ambiente imersivo</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apply Section -->
+    <section class="apply-section-modern" id="junte-se-ao-time">
+      <div class="container">
+        <div class="section-header-modern">
+          <div class="section-badge">
+            <span>Carreira</span>
+          </div>
+          <h2>Junte-se ao nosso time</h2>
+          <p class="section-subtitle">
+            Compartilhe seu perfil e venha construir sistemas que transformam
+            negócios
+          </p>
+        </div>
+
+        <div class="apply-grid-modern">
+          <!-- Apply Form -->
+          <div class="apply-form-modern">
+            <div class="form-header">
+              <h3>Envie sua candidatura</h3>
+              <p>Preencha os dados abaixo e conte-nos sobre sua experiência</p>
+            </div>
+
+            <form
+              action="/pages/sucesso.html"
+              class="modern-form"
+              data-netlify="true"
+              enctype="multipart/form-data"
+              method="POST"
+              name="carreiras"
+            >
+              <!-- Anti-spam honeypot -->
+              <input type="hidden" name="form-name" value="carreiras" />
+              <p style="display: none">
+                <label
+                  >Don't fill this out if you're human: <input name="bot-field"
+                /></label>
+              </p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="career-name">Nome completo *</label>
+                  <input
+                    type="text"
+                    id="career-name"
+                    name="name"
+                    required
+                    placeholder="Nome completo"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="career-email">E-mail *</label>
+                  <input
+                    type="email"
+                    id="career-email"
+                    name="email"
+                    required
+                    placeholder="Seu melhor email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="career-phone">Telefone</label>
+                  <input
+                    type="tel"
+                    id="career-phone"
+                    name="phone"
+                    placeholder="(51) 99999-9999"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="career-linkedin">LinkedIn</label>
+                  <input
+                    type="url"
+                    id="career-linkedin"
+                    name="linkedin"
+                    placeholder="linkedin.com/in/seu-perfil"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="career-area">Área de interesse *</label>
+                  <select id="career-area" name="area" required>
+                    <option value="">Selecione uma área</option>
+                    <option value="development">Desenvolvimento</option>
+                    <option value="design">UX/UI Design</option>
+                    <option value="arquitetura">Arquitetura de Soluções</option>
+                    <option value="devops">DevOps</option>
+                    <option value="product">Produto</option>
+                    <option value="other">Outra</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="career-level">Nível de experiência</label>
+                  <select id="career-level" name="level">
+                    <option value="">Selecione o nível</option>
+                    <option value="junior">Júnior (0-2 anos)</option>
+                    <option value="pleno">Pleno (2-5 anos)</option>
+                    <option value="senior">Sênior (5+ anos)</option>
+                    <option value="lead">Lead/Arquiteto</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="career-message">Conte-nos sobre você</label>
+                <textarea
+                  id="career-message"
+                  name="message"
+                  placeholder="Experiência, projetos relevantes, tecnologias que domina..."
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="career-resume">Currículo *</label>
+                <input
+                  type="file"
+                  id="career-resume"
+                  name="resume"
+                  accept=".pdf,.doc,.docx"
+                  required
+                />
+                <small
+                  style="
+                    display: block;
+                    margin-top: 0.5rem;
+                    color: var(--text-muted);
+                    font-size: 0.875rem;
+                  "
+                >
+                  Formatos aceitos: PDF, DOC, DOCX (máx. 10MB)
+                </small>
+              </div>
+
+              <div class="form-checkbox">
+                <input
+                  type="checkbox"
+                  id="career-consent"
+                  name="consent"
+                  required
+                />
+                <label for="career-consent">
+                  Autorizo o contato da NOOMA para fins de processo seletivo.
+                </label>
+              </div>
+
+              <button type="submit" class="btn-submit-modern">
+                <span>Enviar candidatura</span>
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7,7 17,7 17,17"></polyline>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <!-- Apply Info -->
+          <div class="apply-info-modern">
+            <div class="info-header">
+              <h3>Por que trabalhar conosco?</h3>
+              <p>Junte-se a especialistas que valorizam qualidade e impacto</p>
+            </div>
+
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="bi bi-lightning-charge"></i>
+                </div>
+                <div class="info-content">
+                  <h4>Projetos Desafiadores</h4>
+                  <p>Trabalhe em sistemas complexos que fazem diferença real</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="bi bi-people"></i>
+                </div>
+                <div class="info-content">
+                  <h4>Time Colaborativo</h4>
+                  <p>Ambiente onde todos aprendem e crescem juntos</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon">
+                  <i class="bi bi-robot"></i>
+                </div>
+                <div class="info-content">
+                  <h4>Tecnologias de Ponta</h4>
+                  <p>Ferramentas modernas e stack atualizada</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="apply-direct">
+              <div class="direct-header">
+                <h4>Envio direto</h4>
+                <p>Prefere enviar seu currículo diretamente?</p>
+              </div>
+              <a
+                href="mailto:people@nooma.digital?subject=Candidatura - Carreiras Nooma"
+                class="email-link"
+              >
+                <span>people@nooma.digital</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7,7 17,7 17,17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-new">
+      <div class="footer-inner">
+        <div class="footer-card">
+          <div class="footer-top-row">
+            <div class="footer-left-group">
+              <nav class="footer-links-col" aria-label="Links do rodapé">
+                <a href="/">Home</a>
+                <a href="/pages/solucoes.html">Soluções</a>
+                <a href="/pages/blog.html">Blog</a>
+                <a href="/pages/carreiras.html">Carreiras</a>
+              </nav>
+
+              <div class="footer-contact-col">
+                <p class="footer-copyright">
+                  © <span class="current-year">2026</span> NOOMA Digital.
+                </p>
+                <div class="footer-contact-block">
+                  <p class="footer-contact-title">Contato</p>
+                  <p class="footer-contact-sub">
+                    Para oportunidades de carreira:
+                  </p>
+                </div>
+                <div class="footer-email-tag">
+                  <a href="mailto:people@nooma.digital">people@nooma.digital</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-social-col">
+              <a
+                href="https://instagram.com/nooma.digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4.5"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="rgba(235,234,234,0.75)"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/company/nooma-digital"
+                class="footer-social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn da Nooma Digital"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="2"
+                    y="9"
+                    width="4"
+                    height="13"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="4"
+                    cy="4"
+                    r="2"
+                    stroke="rgba(235,234,234,0.75)"
+                    stroke-width="1.7"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-wordmark" aria-hidden="true">
+            <img src="../img/logo-nooma.svg" alt="nooma" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modern Navigation -->
+    <div class="cmd-wrapper">
+      <div class="cmd-trigger" data-label="Menu">
+        <span>Menu</span>
+      </div>
+      <div class="cmd-palette" id="cmdPalette">
+        <div class="cmd-results">
+          <div class="cmd-item" onclick="window.location.href = '/'">
+            <i class="bi bi-house"></i>
+            Página Inicial
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/solucoes.html'"
+          >
+            <i class="bi bi-lightbulb"></i>
+            Soluções
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/blog.html'"
+          >
+            <i class="bi bi-journals"></i>
+            Blog
+          </div>
+          <div
+            class="cmd-item cmd-item--active"
+            onclick="window.location.href = '/pages/carreiras.html'"
+          >
+            <i class="bi bi-briefcase"></i>
+            Carreiras
+          </div>
+          <div
+            class="cmd-item"
+            onclick="window.location.href = '/pages/contato.html'"
+          >
+            <i class="bi bi-phone"></i>
+            Contato
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="../js/gsap-careers-animations.js"></script>
+    <script>
+      document
+        .querySelectorAll(".position-filters .filter-btn")
+        .forEach((btn) => {
+          btn.addEventListener("click", () => {
+            document
+              .querySelectorAll(".position-filters .filter-btn")
+              .forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+
+            const filter = btn.dataset.filter;
+            let visible = 0;
+            document
+              .querySelectorAll(".position-card-modern")
+              .forEach((card) => {
+                const show =
+                  filter === "all" || card.dataset.category === filter;
+                card.classList.toggle("position-hidden", !show);
+                if (show) visible++;
+              });
+
+            document.getElementById("positions-empty").style.display =
+              visible === 0 ? "block" : "none";
+          });
+        });
+
+      document.querySelectorAll(".btn-apply-modern").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          lenis.scrollTo(document.getElementById("junte-se-ao-time"));
+        });
+      });
+    </script>
+  </body>
+</html>
